@@ -25,6 +25,7 @@ class Niche:
     youtube: dict = field(default_factory=dict)
     facebook: dict = field(default_factory=dict)
     research: dict = field(default_factory=dict)
+    edit: dict = field(default_factory=dict)
 
     def platform(self, p: str) -> dict:
         return getattr(self, p) or {}
@@ -79,5 +80,6 @@ def load(path: Path = CONFIG_PATH) -> Config:
             youtube=n.get("youtube") or {},
             facebook=n.get("facebook") or {},
             research=n.get("research") or {},
+            edit=n.get("edit") or {},
         )
     return Config(raw=raw, niches=niches)

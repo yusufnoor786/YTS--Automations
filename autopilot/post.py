@@ -14,7 +14,7 @@ import shutil
 import sys
 from pathlib import Path
 
-from . import captions, growth, media
+from . import health, captions, growth, media
 from .config import Config, Niche, load
 from .drive import Drive
 from .facebook import FBError, client_for as fb_client
@@ -94,13 +94,15 @@ class Poster:
             self.ledger.mark(md5, platform, None)  # never went live → eligible again
 
     # ── candidate selection ──────────────────────────────────
-    def candidates(self, folders: dict) -> list[dict]:
+    def candidates(self, folders: dict, niche: Niche | None = None) -> list[dict]:
         files = []
         for where in ("inbox", "_posted"):
             for f in self.drive.list_videos(folders[where]):
                 f["_where"] = where
                 files.append(f)
-        return sorted(files, key=lambda f: f.get("createdTime", ""))
+        pen = health.penalty(self.ledger, niche.key) if niche else (lambda _n: 0)
+        # videos from sources Instagram keeps refusing to show go to the back of the queue
+        return sorted(files, key=lambda f: (pen(f.get("name", "")), f.get("createdTime", "")))
 
     def stock(self, niche: Niche, folders: dict) -> int:
         return self.inventory(niche, folders)["new"]
@@ -178,7 +180,7 @@ class Poster:
     def post_one(self, niche: Niche, platform: str, client, folders: dict) -> None:
         max_att = int(self.cfg.get("max_attempts", 3))
         skips = 0
-        for f in self.candidates(folders):
+        for f in self.candidates(folders, niche):
             md5 = f.get("md5Checksum")
             if not md5:
                 continue
@@ -275,7 +277,13 @@ class Poster:
 
         if not out.exists():
             try:
-                media.normalize(src, out, info, float(self.cfg.get("max_video_seconds", 180)))
+                ed = niche.edit or {}
+                max_s = float(ed.get("max_seconds") or self.cfg.get("max_video_seconds", 180))
+                hook = (cap.get("screen_hook") or cap.get("yt_title", "").replace("#shorts", "")) \
+                    if ed.get("hook_text", True) else None
+                media.normalize(src, out, info, max_s, hook=hook)
+                rec["variant"]["edit"] = {"max_s": max_s, "hook": media.clean_hook(hook or "") or None,
+                                          "trimmed": info["duration"] > max_s}
             except media.MediaError as e:
                 raise VideoProblem(f"conversion failed: {e}") from e
 

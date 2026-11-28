@@ -109,7 +109,8 @@ def collect_post_metrics(cfg, ledger: Ledger, max_age_days: int = 8) -> int:
             if v["niche"] != niche.key:
                 continue
             for p, pd in v["platforms"].items():
-                if pd.get("status") == "posted" and pd.get("id") and pd.get("views_48h") is None:
+                need = pd.get("views_48h") is None or (p == "instagram" and "reach" not in pd)
+                if pd.get("status") == "posted" and pd.get("id") and need:
                     age = growth._age_hours(pd.get("at", ""))
                     if age <= max_age_days * 24:
                         posts.setdefault(p, []).append((pd, age))
@@ -140,7 +141,15 @@ def collect_post_metrics(cfg, ledger: Ledger, max_age_days: int = 8) -> int:
             for pd, age in items:
                 try:
                     if p == "instagram":
-                        views = c.media_views(pd["id"])
+                        st = c.reel_stats(pd["id"])
+                        for k in ("reach", "watch_s", "skip", "shares", "saved"):
+                            if k in st:
+                                pd[k] = st[k]
+                        views = st.get("views")
+                        if age >= 24 and pd.get("reach") is not None:
+                            pd["dead"] = pd["reach"] < 10   # Instagram didn't show it to anyone
+                            if pd["dead"]:
+                                pd.setdefault("dead_at", now_iso())
                     elif p == "facebook":
                         views = c.reel_plays(pd["id"])
                     else:
@@ -151,7 +160,7 @@ def collect_post_metrics(cfg, ledger: Ledger, max_age_days: int = 8) -> int:
                     continue
                 pd["views"] = int(views)
                 pd["views_checked"] = now_iso()
-                if age >= after:
+                if age >= after and pd.get("views_48h") is None:
                     pd["views_48h"] = int(views)
                 updated += 1
     ledger.save()

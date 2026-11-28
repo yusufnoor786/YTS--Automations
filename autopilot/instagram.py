@@ -75,6 +75,29 @@ class Instagram:
             return None
 
     # ── publish ──────────────────────────────────────────────
+    def reel_stats(self, media_id: str) -> dict:
+        """views, reach, avg watch seconds and skip rate (% who swiped away in the first ~3s)."""
+        names = ["views", "reach", "ig_reels_avg_watch_time", "reels_skip_rate", "shares", "saved"]
+        out: dict = {}
+        try:
+            d = self._req("GET", f"{media_id}/insights", metric=",".join(names))
+            vals = {m["name"]: (m.get("values") or [{}])[0].get("value") for m in d.get("data", [])}
+        except Exception:  # noqa: BLE001 — fall back to views only
+            v = self.media_views(media_id)
+            return {"views": v} if v is not None else {}
+        if vals.get("views") is not None:
+            out["views"] = int(vals["views"])
+        if vals.get("reach") is not None:
+            out["reach"] = int(vals["reach"])
+        if isinstance(vals.get("ig_reels_avg_watch_time"), (int, float)):
+            out["watch_s"] = round(vals["ig_reels_avg_watch_time"] / 1000, 1)
+        if isinstance(vals.get("reels_skip_rate"), (int, float)):
+            out["skip"] = round(float(vals["reels_skip_rate"]), 1)
+        for k in ("shares", "saved"):
+            if vals.get(k) is not None:
+                out[k] = int(vals[k])
+        return out
+
     def create_container(self, caption: str) -> str:
         d = self._req("POST", f"{self.ig}/media", media_type="REELS", upload_type="resumable",
                       caption=caption, share_to_feed="true")

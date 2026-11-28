@@ -52,6 +52,9 @@ niches:
     label: "Bliss n Glow — aesthetic girl reels"
     enabled: true
     posts_per_day: 2
+    edit:            # aesthetic loops: short = people watch to the end and replay
+      max_seconds: 12
+      hook_text: true
     style: >
       Soft, dreamy, feminine "that girl" aesthetic. Short poetic or relatable
       caption, 1-2 lines, gentle emojis (✨🤍🌸). Vibe: glow-up, self-love,
@@ -79,6 +82,9 @@ niches:
     label: "Wanted Level — GTA 6"
     enabled: true
     posts_per_day: 2
+    edit:
+      max_seconds: 60
+      hook_text: true
     style: >
       Hype gaming page about GTA 6 / Vice City. Punchy hook in the first line,
       gamer slang, a question to drive comments ("would you do this?"). 🔥🎮🚔
@@ -105,6 +111,9 @@ niches:
     label: "Darr Diaries — horror"
     enabled: true
     posts_per_day: 2
+    edit:
+      max_seconds: 45
+      hook_text: true
     style: >
       Creepy, suspenseful horror page ("Darr" = fear). Short eerie hook,
       cliff-hanger feel, Hinglish allowed. Ask viewers if they'd survive. 👻🕯️😱

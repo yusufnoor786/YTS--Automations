@@ -91,7 +91,7 @@ def niche_posts(ledger, stats: dict, niche: str, platform: str, n: int = 8) -> l
         text = (cap.get("yt_title") if platform == "youtube" else (cap.get("ig_caption") or "").split("\n")[0]) or v["name"]
         key = pd.get("url") or pd.get("id") or v["name"]
         items[key] = {"url": pd.get("url"), "at": pd.get("at", ""), "text": text, "views": pd.get("views"),
-                      "likes": None, "file": v["name"]}
+                      "likes": None, "file": v["name"], "skip": pd.get("skip"), "dead": pd.get("dead")}
     for it in stats.get("recent", {}).get(f"{niche}/{platform}", []):
         url = it.get("url")
         match = next((k for k, x in items.items() if url and x.get("url") and
@@ -126,7 +126,9 @@ def posts_board(cfg, ledger, stats: dict) -> str:
                 f'<li><a href="{escape(x["url"] or "#")}" target="_blank">{escape((x["text"] or "")[:70])}</a>'
                 f'<div class="pmeta">{_when(x["at"]) if x["at"] else ""}'
                 f'{" · 👁 " + fmt(x["views"]) if x["views"] is not None else ""}'
-                f'{" · ♥ " + fmt(x["likes"]) if x.get("likes") is not None else ""}</div></li>'
+                f'{" · ♥ " + fmt(x["likes"]) if x.get("likes") is not None else ""}'
+                f'{" · skip " + str(round(x["skip"])) + "%" if x.get("skip") is not None else ""}'
+                f'{" · <b style=color:var(--yt)>no reach</b>" if x.get("dead") else ""}</div></li>'
                 for x in posts)
             if not rows:
                 rows = ('<li class="mut">waiting for API audit</li>' if p == "youtube" and not cfg.get("youtube_api_audited")
@@ -225,6 +227,48 @@ def trend_board(cfg, ledger, tstate: dict, gs: dict) -> str:
                        for c in log_items) or "<li>No research changes yet.</li>"
     return (f'<div class="accts">{"".join(cards)}</div>'
             f'<h2 style="margin-top:14px">What the bot changed from research</h2><ul class="mut">{log_html}</ul>')
+
+
+def health_board(cfg, ledger) -> str:
+    from . import health
+    cards = []
+    for niche in cfg.niches.values():
+        if not niche.enabled:
+            continue
+        rows = health.reel_rows(ledger, niche.key)
+        checked = [r for r in rows if r["dead"] is not None]
+        dead = [r for r in checked if r["dead"]]
+        shown = [r for r in checked if not r["dead"]]
+        skips = [r["skip"] for r in shown if r["skip"] is not None]
+        watch = [r["watch_s"] for r in shown if r["watch_s"] is not None]
+        stats = health.source_stats(ledger, niche.key)
+        src_rows = []
+        for k, st in sorted(stats.items(), key=lambda kv: -kv[1]["posts"]):
+            dead_txt = "—" if st["dead_rate"] is None else f"{st['dead']}/{st['checked']} ({st['dead_rate'] * 100:.0f}%)"
+            views_txt = fmt(round(st["avg_views"])) if st["avg_views"] is not None else "—"
+            status = ('<b style="color:var(--yt)">blocked often → posted last</b>' if st["bad"]
+                      else ("ok" if st["checked"] else "checking"))
+            src_rows.append(f"<tr><td>{escape(k)}</td><td>{st['posts']}</td><td>{dead_txt}</td>"
+                            f"<td>{views_txt}</td><td>{status}</td></tr>")
+        src_rows = "".join(src_rows)
+        if checked:
+            verdict = (f"<b>{len(shown)}</b> of {len(checked)} reels were shown to people · "
+                       f"<b style='color:var(--yt)'>{len(dead)}</b> got no reach (Instagram treated them as copies)")
+        else:
+            verdict = '<span class="mut">first numbers after reels are 24h old</span>'
+        avg_skip = f"{sum(skips) / len(skips):.0f}%" if skips else "—"
+        avg_watch = f"{sum(watch) / len(watch):.1f}s" if watch else "—"
+        tip = ""
+        if skips and sum(skips) / len(skips) > 70:
+            tip = "<li>Most viewers swipe away in the first seconds → hook text + shorter clips are now on.</li>"
+        if checked and len(dead) / len(checked) > 0.4:
+            tip += "<li>Many reels get zero reach → these clips already exist on Instagram. Add original clips (own gameplay, licensed stock).</li>"
+        cards.append(f"""<div class="acct"><b>{escape(niche.label)}</b>
+<div style="margin:6px 0">{verdict}</div>
+<div class="mut">when shown: skip rate <b>{avg_skip}</b> · avg watch <b>{avg_watch}</b></div>
+<div class="scroll"><table><tr><th>video source</th><th>reels</th><th>no reach</th><th>avg views</th><th>status</th></tr>{src_rows}</table></div>
+{('<ul class="tight">' + tip + '</ul>') if tip else ''}</div>""")
+    return f'<div class="accts">{"".join(cards)}</div>'
 
 
 def build(cfg, ledger, stats: dict) -> None:
@@ -434,6 +478,10 @@ left to post = videos each platform still hasn't posted · days left = how long 
 <p class="mut">Twice a week the bot studies the most-viewed new Shorts and Instagram hashtags in each niche, then tests
 the best ideas on your pages. Full report: <a href="https://github.com/yusufnoor786/YTS--Automations/blob/main/TRENDS.md" target="_blank">TRENDS.md</a></p>
 <div class="accts">{trends_html}</div></section>
+<section class="card"><h2>🩺 Reel health <span class="pill">Instagram</span></h2>
+<p class="mut">"No reach" = Instagram showed the reel to fewer than 10 people in 24h (usually because the clip is
+already on Instagram). Skip rate = % who swiped away in the first seconds — lower is better.</p>
+{health_board(cfg, ledger)}</section>
 <section class="card"><h2>🔥 Trends followed &amp; results <span class="pill ok">auto-applied</span></h2>
 <p class="mut">Everything below was picked by the bot from its own research and is applied to new posts automatically.
 Each trend is compared with the page's other posts; a trend that loses is dropped by the Growth Lab.</p>

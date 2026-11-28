@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import base64
 import json
+import re
 import subprocess
 from pathlib import Path
 
@@ -74,19 +75,77 @@ def preview_frames(path: Path, duration: float, n: int = 3) -> list[str]:
     return frames
 
 
-def normalize(src: Path, dst: Path, info: dict, max_seconds: float) -> Path:
+FONTS = ["/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+         "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf",
+         "/usr/share/fonts/TTF/DejaVuSans-Bold.ttf", "/System/Library/Fonts/Supplemental/Arial Bold.ttf",
+         "C:/Windows/Fonts/arialbd.ttf"]
+
+
+def _font() -> str | None:
+    return next((f for f in FONTS if Path(f).exists()), None)
+
+
+def clean_hook(text: str, max_words: int = 7) -> str:
+    """On-screen hook: plain Latin text only (the font has no emoji), max ~7 words."""
+    t = re.sub(r"#\w+", "", text or "")
+    t = "".join(c for c in t if ord(c) < 0x2000 and (c.isalnum() or c in " ?!.,'’-:&"))
+    t = re.sub(r"\s+", " ", t).strip(" .,-:")
+    return " ".join(t.split()[:max_words]).upper()
+
+
+def _wrap(text: str, width: int = 16) -> str:
+    lines, cur = [], ""
+    for w_ in text.split():
+        if cur and len(cur) + 1 + len(w_) > width:
+            lines.append(cur)
+            cur = w_
+        else:
+            cur = (cur + " " + w_).strip()
+    if cur:
+        lines.append(cur)
+    return "\n".join(lines[:3])
+
+
+def _ffmpeg_has_text_align() -> bool:
+    try:
+        out = subprocess.run(["ffmpeg", "-hide_banner", "-h", "filter=drawtext"], capture_output=True,
+                             text=True, timeout=20).stdout
+        return "text_align" in out
+    except Exception:  # noqa: BLE001
+        return False
+
+
+_TEXT_ALIGN = _ffmpeg_has_text_align()
+
+
+def _hook_filter(hook: str, workdir: Path, seconds: float = 2.8) -> str | None:
+    font = _font()
+    hook = clean_hook(hook)
+    if not font or not hook:
+        return None
+    tf = workdir / "hook.txt"
+    tf.write_text(_wrap(hook), encoding="utf-8")
+    fade = f"if(lt(t,{seconds - 0.4}),1,max(0,({seconds}-t)/0.4))"
+    return (f"drawtext=fontfile='{font}':textfile='{tf.as_posix()}':reload=0:fontsize=78:fontcolor=white:"
+            f"line_spacing=14:borderw=7:bordercolor=black@0.85:box=1:boxcolor=black@0.35:boxborderw=26:"
+            f"x=(w-text_w)/2:y=h*0.20:alpha='{fade}':enable='lt(t,{seconds})'" + (":text_align=C" if _TEXT_ALIGN else ""))
+
+
+def normalize(src: Path, dst: Path, info: dict, max_seconds: float, hook: str | None = None) -> Path:
     """Convert to 1080×1920 H.264/AAC MP4 that both Instagram Reels and YouTube Shorts accept.
-    Non-vertical clips get a blurred background instead of black bars."""
+    Non-vertical clips get a blurred background instead of black bars. An optional hook line is shown
+    big on screen for the first ~3 seconds (that's when viewers decide to stay or scroll)."""
     w, h = info["width"], info["height"]
     vertical = abs((w / h) - (W / H)) < 0.02
+    draw = _hook_filter(hook, dst.parent) if hook else None
     if vertical:
-        vf = f"scale={W}:{H}:flags=lanczos,setsar=1"
+        vf = f"scale={W}:{H}:flags=lanczos,setsar=1" + (f",{draw}" if draw else "")
         fc = None
     else:
         fc = (f"[0:v]split=2[a][b];"
               f"[a]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},boxblur=20:2[bg];"
               f"[b]scale={W}:{H}:force_original_aspect_ratio=decrease[fg];"
-              f"[bg][fg]overlay=(W-w)/2:(H-h)/2,setsar=1[v]")
+              f"[bg][fg]overlay=(W-w)/2:(H-h)/2,setsar=1" + (f",{draw}" if draw else "") + "[v]")
     cmd = ["ffmpeg", "-y", "-v", "error", "-i", str(src)]
     if not info["has_audio"]:
         cmd += ["-f", "lavfi", "-i", "anullsrc=channel_layout=stereo:sample_rate=44100"]

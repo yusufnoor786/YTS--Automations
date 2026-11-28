@@ -664,6 +664,36 @@ def test_trend_tracking_and_clean_captions():
     assert "▲ 107% vs normal" in html and "#ghost" in html and "horror: x" in html
 
 
+def test_hook_text_trim_and_reel_health():
+    from autopilot import health, media
+    assert media.clean_hook("Wait for the ending 💀🔥 #gta6") == "WAIT FOR THE ENDING"
+    assert media._wrap("WAIT FOR THE ENDING NOBODY SAW") == "WAIT FOR THE\nENDING NOBODY\nSAW"
+    assert health.source_key("scaryshowcase_reel_8_21_2024.mp4") == "scaryshowcase"
+    assert health.source_key("Assetsgalaxy (687).mp4") == "assetsgalaxy"
+    assert health.source_key("NICOLE~1.MP4") == "nicole"
+    ledger = Ledger(TMP / "ledger_health.json")
+    for i in range(5):
+        md5 = f"a{i:031d}"
+        ledger.ensure(md5, f"f{i}", f"copysrc_{i}.mp4", "horror")
+        ledger.mark(md5, "instagram", "posted", id=str(i), url=f"u{i}", views=1, reach=1, dead=True)
+    md5 = "b" * 32
+    ledger.ensure(md5, "g", "mygameplay_1.mp4", "horror")
+    ledger.mark(md5, "instagram", "posted", id="x", url="ux", views=500, reach=400, dead=False, skip=30.0)
+    st = health.source_stats(ledger, "horror")
+    assert st["copysrc"]["bad"] and not st["mygameplay"]["bad"]
+    pen = health.penalty(ledger, "horror")
+    assert pen("copysrc_99.mp4") == 1 and pen("mygameplay_2.mp4") == 0 and pen("new.mp4") == 0
+    # real render: hook burned in + trimmed to the niche limit
+    import subprocess
+    src, dst = TMP / "hk_src.mp4", TMP / "hk_out.mp4"
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", "testsrc2=size=640x360:rate=25:duration=6",
+                    "-f", "lavfi", "-i", "sine=duration=6", "-shortest", str(src)], check=True)
+    media.normalize(src, dst, media.probe(src), 3, hook="Nobody saw this coming")
+    info = media.probe(dst)
+    assert (info["width"], info["height"]) == (1080, 1920) and abs(info["duration"] - 3) < 0.2
+    assert (TMP / "hook.txt").read_text() == "NOBODY SAW THIS\nCOMING"
+
+
 if __name__ == "__main__":
     for name, fn in list(globals().items()):
         if name.startswith("test_"):

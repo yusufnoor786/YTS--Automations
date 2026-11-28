@@ -64,8 +64,9 @@ def _finish(niche, data: dict, n_tags: int = 12) -> dict:
     desc = re.sub(r"[<>]", "", (data.get("yt_description") or ig_caption).strip())
     yt_tags = _clean_tags(list(data.get("yt_tags") or []) + base_tags + ["shorts"], 15)
     desc = (desc + "\n\n" + " ".join("#" + t for t in yt_tags[:5]))[:4900]
+    hook = (data.get("screen_hook") or "").strip() or (data.get("yt_title") or ig_caption).split("\n")[0]
     return {"ig_caption": ig_full, "yt_title": title, "yt_description": desc, "yt_tags": yt_tags,
-            "source": data.get("_source", "gemini")}
+            "screen_hook": hook[:80], "source": data.get("_source", "gemini")}
 
 
 def fallback(niche, md5: str, n_tags: int = 12, extra_tags=()) -> dict:
@@ -113,6 +114,8 @@ Caption style for this post (follow it): {variant.get("style_hint", "your best v
 No fake claims, no clickbait lies, don't mention "frames" or "video clip". Max 2 emojis per line.
 Never mention file names, websites, apps, watermarks or where the clip was downloaded from.
 Return ONLY JSON with these keys:
+  "screen_hook": 3-6 punchy words shown BIG on screen in the first 2 seconds so people stop scrolling
+                 (plain words, no emojis, no hashtags, must fit the clip — e.g. "WAIT FOR THE ENDING"),
   "ig_caption": 1-3 short lines, ends with a question or call to comment, NO hashtags,
   "hashtags": {max(n_tags, 3)} relevant niche hashtags without '#', most specific first,
   "yt_title": max 70 characters, curiosity hook, no hashtags,
