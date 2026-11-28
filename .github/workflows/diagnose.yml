@@ -1,0 +1,29 @@
+name: Diagnose reels
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  diagnose:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      IG_ID_AESTHETIC: ${{ secrets.IG_ID_AESTHETIC }}
+      IG_TOKEN_AESTHETIC: ${{ secrets.IG_TOKEN_AESTHETIC }}
+      IG_ID_GTA: ${{ secrets.IG_ID_GTA }}
+      IG_TOKEN_GTA: ${{ secrets.IG_TOKEN_GTA }}
+      IG_ID_HORROR: ${{ secrets.IG_ID_HORROR }}
+      IG_TOKEN_HORROR: ${{ secrets.IG_TOKEN_HORROR }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -q -r requirements.txt
+      - run: python -m autopilot.diagnose
