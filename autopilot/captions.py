@@ -73,7 +73,7 @@ def _finish(niche, data: dict, n_tags: int = 12) -> dict:
         best_start = 0.0
     return {"ig_caption": ig_full, "yt_title": title, "yt_description": desc, "yt_tags": yt_tags,
             "screen_hook": hook[:80], "summary": str(data.get("summary") or "")[:200], "best_start": best_start,
-            "source": data.get("_source", "gemini")}
+            "source": data.get("_source", "gemini"), "v": PROMPT_V}
 
 
 def fallback(niche, md5: str, n_tags: int = 12, extra_tags=()) -> dict:
@@ -84,6 +84,7 @@ def fallback(niche, md5: str, n_tags: int = 12, extra_tags=()) -> dict:
 
 
 FILES = "https://generativelanguage.googleapis.com"
+PROMPT_V = 2  # bump when the prompt improves: prepared-but-unposted videos get re-written once
 
 
 def upload_video(path: Path) -> tuple[str, str] | None:
@@ -144,6 +145,7 @@ def generate(niche, md5: str, file_name: str, description: str | None, frames_b6
     if not has_secret("GEMINI_API_KEY"):
         return fallback(niche, md5, n_tags, extra)
     hint = " ".join(x for x in [(description or "").strip(), _hint_from_name(file_name)] if x)
+    recent_hooks = ", ".join(f'"{h}"' for h in (variant.get("recent_hooks") or [])[:6]) or "none"
     prompt = f"""You write viral short-video captions for an Instagram Reels page and its matching YouTube Shorts channel.
 Page: {niche.label}
 Voice and style: {niche.style}
@@ -156,8 +158,12 @@ Caption style for this post (follow it): {variant.get("style_hint", "your best v
 No fake claims, no clickbait lies, don't mention "frames" or "video clip". Max 2 emojis per line.
 Never mention file names, websites, apps, watermarks or where the clip was downloaded from.
 Return ONLY JSON with these keys:
-  "screen_hook": 3-6 punchy words shown BIG on screen in the first 2 seconds so people stop scrolling
-                 (plain words, no emojis, no hashtags, must fit the clip — e.g. "WAIT FOR THE ENDING"),
+  "screen_hook": 3-6 punchy words shown BIG on screen in the first 2 seconds so people stop scrolling.
+                 RULES: plain words, no emojis/hashtags; name the SPECIFIC thing in this clip (the object, place,
+                 action or feeling) — e.g. "GREEN LIGHTS OVER THE CLOUDS", "HE CRASHED IN 2 SECONDS";
+                 it must be TRUE to the clip: never promise an ending, twist or reveal that isn't in it
+                 (no "wait for the ending"/"watch till the end" unless the best part really comes late);
+                 don't start with the same words as these recent hooks: {recent_hooks},
   "ig_caption": 1-3 short lines, ends with a question or call to comment, NO hashtags,
   "hashtags": {max(n_tags, 3)} relevant niche hashtags without '#', most specific first,
   "yt_title": max 70 characters, curiosity hook, no hashtags,
@@ -173,7 +179,7 @@ Return ONLY JSON with these keys:
                                    "WATCH THE WHOLE VIDEO (with sound). Find what actually happens and the most "
                                    "surprising / satisfying moment; build the hook and caption on that.")
                     .replace("Return ONLY JSON with these keys:", """Return ONLY JSON with these keys:
-  "summary": one sentence: what happens in the video,
+  "summary": one sentence: what happens in the video (write this FIRST, then make the hook and caption match it),
   "best_start": second (number) where the most gripping part starts — 0 if the video is best from the start,""")
                     .replace("Look at the frames to understand the clip.", ""))
     with_video = ([{"file_data": {"mime_type": "video/mp4", "file_uri": uploaded[0]}}, {"text": video_prompt}]

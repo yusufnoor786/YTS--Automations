@@ -261,8 +261,11 @@ class Poster:
                 return "skip"
             self.ledger.save()
 
-        if not rec.get("caption"):
+        stale = (rec.get("caption") and int(rec["caption"].get("v", 1)) < captions.PROMPT_V
+                 and not any(p.get("status") == POSTED for p in rec.get("platforms", {}).values()))
+        if not rec.get("caption") or stale:
             variant = growth.choose_caption_variant(self.cfg, self.gs, niche, md5)
+            variant["recent_hooks"] = self.recent_hooks(niche.key)
             frames = media.preview_frames(src, info["duration"])
             video = None
             try:
@@ -278,6 +281,12 @@ class Poster:
             log.info("🧠 %s: %s | hook: %s", f["name"], rec["caption"].get("summary") or "—",
                      rec["caption"].get("screen_hook"))
         return src, info
+
+    def recent_hooks(self, niche_key: str, n: int = 6) -> list[str]:
+        """Hooks of the page's latest posts, so the AI doesn't repeat itself."""
+        recs = sorted((v for v in self.ledger.videos.values() if v["niche"] == niche_key and v.get("caption")),
+                      key=lambda v: v.get("prepared_at") or v.get("created", ""), reverse=True)
+        return [v["caption"]["screen_hook"] for v in recs if v["caption"].get("screen_hook")][:n]
 
     def next_candidate(self, niche, folders):
         """The video the next slot will post (same rules as post_one)."""
@@ -306,7 +315,7 @@ class Poster:
             if not f:
                 return
             rec = self.ledger.get(md5)
-            if rec and rec.get("caption"):
+            if rec and rec.get("caption") and int(rec["caption"].get("v", 1)) >= captions.PROMPT_V:
                 return
             rec = self.ledger.ensure(md5, f["id"], f["name"], niche.key)
             try:
