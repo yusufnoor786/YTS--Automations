@@ -109,6 +109,12 @@ def collect_post_metrics(cfg, ledger: Ledger, max_age_days: int = 8) -> int:
             if v["niche"] != niche.key:
                 continue
             for p, pd in v["platforms"].items():
+                # FB reels posted while the Meta app was in Development mode were invisible (0 views frozen):
+                # re-check them once now that the app is Live
+                if p == "facebook" and pd.get("views_48h") == 0 and pd.get("at", "") < "2026-11-28T18:10" \
+                        and not pd.get("rechecked_live"):
+                    pd["views_48h"] = None
+                    pd["rechecked_live"] = True
                 need = pd.get("views_48h") is None or (p == "instagram" and "reach" not in pd)
                 if pd.get("status") == "posted" and pd.get("id") and need:
                     age = growth._age_hours(pd.get("at", ""))
