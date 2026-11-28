@@ -744,6 +744,18 @@ def test_instagram_retries_with_fresh_container():
     assert made == ["c0", "c1"] and uploads == ["c0", "c1"] and seen == ["c0", "c1"]
 
 
+def test_posted_video_is_never_marked_failed():
+    led = Ledger(TMP / "ledger_heal.json")
+    led.ensure("c" * 32, "f", "v.mp4", "gta")
+    led.mark("c" * 32, "instagram", "posted", id="1", url="https://ig/1")
+    assert led.fail("c" * 32, "instagram", "Broken pipe") == 0
+    assert led.get("c" * 32)["platforms"]["instagram"]["status"] == "posted"
+    # an old broken entry (failed but live) heals on load
+    led.get("c" * 32)["platforms"]["instagram"]["status"] = "failed"
+    led.save()
+    assert Ledger(TMP / "ledger_heal.json").get("c" * 32)["platforms"]["instagram"]["status"] == "posted"
+
+
 if __name__ == "__main__":
     for name, fn in list(globals().items()):
         if name.startswith("test_"):

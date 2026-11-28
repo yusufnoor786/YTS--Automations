@@ -173,8 +173,13 @@ class Poster:
                 self._move(f, folders["_duplicates"])
 
     def _move(self, f: dict, folder_id: str) -> None:
-        if not self.dry:
+        """Tidy the Drive folders. Never fatal: the ledger (not the folder) decides what is posted."""
+        if self.dry:
+            return
+        try:
             self.drive.move(f["id"], folder_id)
+        except Exception as e:  # noqa: BLE001
+            log.warning("Drive move of %s failed (will retry next run): %s", f.get("name"), e)
 
     # ── main per-platform step ───────────────────────────────
     def post_one(self, niche: Niche, platform: str, client, folders: dict) -> None:

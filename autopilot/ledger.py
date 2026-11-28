@@ -39,6 +39,16 @@ class Ledger:
             self.data = {"version": 1, "videos": {}, "runs": []}
         self.data.setdefault("videos", {})
         self.data.setdefault("runs", [])
+        self._heal()
+
+    def _heal(self) -> None:
+        """A platform entry that has a live post id + URL is posted, whatever a later error said."""
+        for v in self.data["videos"].values():
+            for p in (v.get("platforms") or {}).values():
+                if p.get("status") == FAILED and p.get("id") and p.get("url") and p.get("at"):
+                    p["status"] = POSTED
+                    p["last_error_after_post"] = p.pop("error", None)
+                    p["attempts"] = 0
 
     # ── persistence ──────────────────────────────────────────
     def save(self) -> None:
@@ -90,6 +100,10 @@ class Ledger:
 
     def fail(self, md5: str, platform: str, error: str) -> int:
         p = self.plat(md5, platform)
+        if p.get("status") == POSTED:   # it is live — never mark a posted video as failed (would re-post it)
+            p["last_error_after_post"] = str(error)[:300]
+            self.save()
+            return 0
         p["attempts"] = int(p.get("attempts", 0)) + 1
         p["status"] = FAILED
         p["error"] = str(error)[:500]
