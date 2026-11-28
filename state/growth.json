@@ -104,57 +104,62 @@
    "hour": {
     "22": {
      "n": 4,
-     "sum": -0.276,
-     "mean": -0.069
+     "sum": -0.065,
+     "mean": -0.016
     },
     "12": {
      "n": 2,
-     "sum": 0.105,
-     "mean": 0.053
+     "sum": 0.21,
+     "mean": 0.105
     },
     "15": {
      "n": 2,
-     "sum": 0.427,
-     "mean": 0.213
+     "sum": 0.532,
+     "mean": 0.266
+    },
+    "19": {
+     "n": 2,
+     "sum": -2.63,
+     "mean": -1.315
     }
    },
    "style": {
     "trend": {
-     "n": 2,
-     "sum": -0.17,
-     "mean": -0.085
+     "n": 4,
+     "sum": -2.695,
+     "mean": -0.674
     },
     "relatable": {
      "n": 2,
-     "sum": -0.105,
-     "mean": -0.053
+     "sum": 0.0,
+     "mean": 0.0
     },
     "short": {
      "n": 2,
-     "sum": 0.105,
-     "mean": 0.053
+     "sum": 0.21,
+     "mean": 0.105
     },
     "story": {
      "n": 2,
-     "sum": 0.427,
-     "mean": 0.213
+     "sum": 0.532,
+     "mean": 0.266
     }
    },
    "tags": {
     "5": {
      "n": 4,
-     "sum": -0.065,
-     "mean": -0.016
+     "sum": 0.145,
+     "mean": 0.036
     },
     "6": {
      "n": 2,
-     "sum": -0.105,
-     "mean": -0.053
+     "sum": 0.0,
+     "mean": 0.0
     },
     "10": {
-     "n": 2,
-     "sum": 0.427,
-     "mean": 0.213
+     "n": 4,
+     "sum": -2.098,
+     "mean": -0.524
     }
    }
   },
@@ -258,7 +263,8 @@
  "leaders": {
   "aesthetic": {
    "hour": "22",
-   "tags": "5"
+   "tags": "5",
+   "style": "trend"
   },
   "gta": {
    "tags": "5",
@@ -360,6 +366,10 @@
   {
    "at": "2026-11-28T18:03:29+05:30",
    "text": "[auto from research] horror: new 'trend' caption style → Fear-Baiting: End every caption with a direct, chilling question challenging the viewer's bravery to force comment"
+  },
+  {
+   "at": "2026-11-28T19:09:08+05:30",
+   "text": "aesthetic: best style is now **trend** (score -0.67, 4 posts)"
   }
  ],
  "daily": {
@@ -429,7 +439,7 @@
     "horror/instagram": 2,
     "horror/facebook": 153
    },
-   "posts": 8
+   "posts": 12
   }
  },
  "last_weekly": "2026-11-24T21:44:04+05:30"

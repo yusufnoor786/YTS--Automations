@@ -922,14 +922,15 @@
      "id": "18183845971429121",
      "url": "https://www.instagram.com/reel/DgNOLqlPMfI/",
      "views": 7,
-     "views_checked": "2026-11-28T18:47:34+05:30",
+     "views_checked": "2026-11-28T19:08:44+05:30",
      "reach": 7,
      "watch_s": 3.7,
      "skip": 100.0,
      "shares": 0,
      "saved": 0,
      "dead": true,
-     "dead_at": "2026-11-28T18:12:46+05:30"
+     "dead_at": "2026-11-28T18:12:46+05:30",
+     "views_48h": 7
     },
     "facebook": {
      "status": "posted",
@@ -942,7 +943,8 @@
      "id": "2209820229885170",
      "url": "https://www.facebook.com/reel/2209820229885170/",
      "views": 0,
-     "views_checked": "2026-11-28T18:47:35+05:30"
+     "views_checked": "2026-11-28T19:08:50+05:30",
+     "views_48h": 0
     }
    },
    "variant": {
@@ -1006,7 +1008,7 @@
      "id": "17937883563420444",
      "url": "https://www.instagram.com/reel/DgNcHeYqhXX/",
      "views": 2,
-     "views_checked": "2026-11-28T18:47:36+05:30",
+     "views_checked": "2026-11-28T19:08:53+05:30",
      "reach": 1,
      "watch_s": 6.9,
      "skip": 0.0,
@@ -1026,7 +1028,7 @@
      "id": "1496478465955484",
      "url": "https://www.facebook.com/reel/1496478465955484/",
      "views": 0,
-     "views_checked": "2026-11-28T18:47:37+05:30"
+     "views_checked": "2026-11-28T19:08:58+05:30"
     }
    },
    "variant": {
@@ -1085,7 +1087,7 @@
      "id": "18107704673455717",
      "url": "https://www.instagram.com/reel/DgNclMPK1vS/",
      "views": 171,
-     "views_checked": "2026-11-28T18:47:38+05:30",
+     "views_checked": "2026-11-28T19:09:01+05:30",
      "reach": 110,
      "watch_s": 5.4,
      "skip": 45.9,
@@ -1104,7 +1106,7 @@
      "id": "2185157155419540",
      "url": "https://www.facebook.com/reel/2185157155419540/",
      "views": 0,
-     "views_checked": "2026-11-28T18:47:40+05:30"
+     "views_checked": "2026-11-28T19:09:06+05:30"
     }
    },
    "variant": {
@@ -1166,7 +1168,7 @@
      "id": "18231444028334279",
      "url": "https://www.instagram.com/reel/DgPJ8aoRwy7/",
      "views": 2,
-     "views_checked": "2026-11-28T18:47:39+05:30",
+     "views_checked": "2026-11-28T19:09:02+05:30",
      "reach": 1,
      "watch_s": 17.7,
      "skip": 0.0,
@@ -1186,7 +1188,7 @@
      "id": "1463260821859784",
      "url": "https://www.facebook.com/reel/1463260821859784/",
      "views": 1,
-     "views_checked": "2026-11-28T18:47:40+05:30"
+     "views_checked": "2026-11-28T19:09:07+05:30"
     }
    },
    "variant": {
@@ -1248,7 +1250,7 @@
      "id": "18349321156285739",
      "url": "https://www.instagram.com/reel/DgPlX_ilgVh/",
      "views": 0,
-     "views_checked": "2026-11-28T18:47:36+05:30",
+     "views_checked": "2026-11-28T19:08:54+05:30",
      "reach": 0,
      "watch_s": 15.6,
      "skip": 0.0,
@@ -1268,7 +1270,7 @@
      "id": "2201735010416445",
      "url": "https://www.facebook.com/reel/2201735010416445/",
      "views": 0,
-     "views_checked": "2026-11-28T18:47:37+05:30"
+     "views_checked": "2026-11-28T19:08:58+05:30"
     }
    },
    "variant": {
@@ -1328,12 +1330,13 @@
      "id": "18642144505055067",
      "url": "https://www.instagram.com/reel/DgPzCTgzW-z/",
      "views": 169,
-     "views_checked": "2026-11-28T18:47:37+05:30",
+     "views_checked": "2026-11-28T19:08:56+05:30",
      "reach": 130,
      "watch_s": 26.2,
      "skip": 17.3,
      "shares": 0,
-     "saved": 0
+     "saved": 0,
+     "dead": false
     },
     "facebook": {
      "status": "posted",
@@ -1346,7 +1349,7 @@
      "id": "2345590389523205",
      "url": "https://www.facebook.com/reel/2345590389523205/",
      "views": 0,
-     "views_checked": "2026-11-28T18:47:38+05:30"
+     "views_checked": "2026-11-28T19:08:58+05:30"
     }
    },
    "variant": {
@@ -1411,7 +1414,7 @@
      "id": "18121574465023016",
      "url": "https://www.instagram.com/reel/DgP6BJoy2wO/",
      "views": 105,
-     "views_checked": "2026-11-28T18:47:35+05:30",
+     "views_checked": "2026-11-28T19:08:46+05:30",
      "reach": 102,
      "watch_s": 1.5,
      "skip": 92.1,
@@ -1429,7 +1432,7 @@
      "id": "1891666255345480",
      "url": "https://www.facebook.com/reel/1891666255345480/",
      "views": 0,
-     "views_checked": "2026-11-28T18:47:35+05:30"
+     "views_checked": "2026-11-28T19:08:50+05:30"
     }
    },
    "variant": {
@@ -1493,7 +1496,7 @@
      "id": "18162446608508646",
      "url": "https://www.instagram.com/reel/DgP6SbVShB2/",
      "views": 144,
-     "views_checked": "2026-11-28T18:47:40+05:30",
+     "views_checked": "2026-11-28T19:09:04+05:30",
      "reach": 110,
      "watch_s": 4.1,
      "skip": 55.5,
@@ -1511,7 +1514,7 @@
      "id": "2236687633876200",
      "url": "https://www.facebook.com/reel/2236687633876200/",
      "views": 0,
-     "views_checked": "2026-11-28T18:47:41+05:30"
+     "views_checked": "2026-11-28T19:09:07+05:30"
     }
    },
    "variant": {
@@ -1574,7 +1577,7 @@
      "id": "18128049254314036",
      "url": "https://www.instagram.com/reel/DgQO8E2Oq1v/",
      "views": 111,
-     "views_checked": "2026-11-28T18:47:35+05:30",
+     "views_checked": "2026-11-28T19:08:47+05:30",
      "reach": 107,
      "watch_s": 1.2,
      "skip": 94.4,
@@ -1592,7 +1595,7 @@
      "id": "1990948478948872",
      "url": "https://www.facebook.com/reel/1990948478948872/",
      "views": 0,
-     "views_checked": "2026-11-28T18:47:36+05:30"
+     "views_checked": "2026-11-28T19:08:51+05:30"
     }
    },
    "variant": {
@@ -1651,7 +1654,7 @@
      "id": "18071829257789216",
      "url": "https://www.instagram.com/reel/DgRaHUSNU76/",
      "views": 0,
-     "views_checked": "2026-11-28T18:47:37+05:30",
+     "views_checked": "2026-11-28T19:08:57+05:30",
      "reach": 0,
      "watch_s": 21.4,
      "skip": 0.0,
@@ -1669,7 +1672,7 @@
      "id": "980404194818757",
      "url": "https://www.facebook.com/reel/980404194818757/",
      "views": 0,
-     "views_checked": "2026-11-28T18:47:38+05:30"
+     "views_checked": "2026-11-28T19:08:59+05:30"
     }
    },
    "variant": {
@@ -1734,7 +1737,7 @@
      "id": "18098833427671254",
      "url": "https://www.instagram.com/reel/DgRnweINw6j/",
      "views": 2,
-     "views_checked": "2026-11-28T18:47:40+05:30",
+     "views_checked": "2026-11-28T19:09:05+05:30",
      "reach": 1,
      "watch_s": 3.2,
      "skip": 100.0,
@@ -1752,7 +1755,7 @@
      "id": "2349276832515886",
      "url": "https://www.facebook.com/reel/2349276832515886/",
      "views": 0,
-     "views_checked": "2026-11-28T18:47:41+05:30"
+     "views_checked": "2026-11-28T19:09:08+05:30"
     }
    },
    "variant": {
@@ -1812,10 +1815,10 @@
      "id": "18190570546371774",
      "url": "https://www.instagram.com/reel/DgRu0DRN5lu/",
      "views": 238,
-     "views_checked": "2026-11-28T18:47:37+05:30",
-     "reach": 188,
-     "watch_s": 19.7,
-     "skip": 17.9,
+     "views_checked": "2026-11-28T19:08:57+05:30",
+     "reach": 191,
+     "watch_s": 19.9,
+     "skip": 18.4,
      "shares": 0,
      "saved": 0
     },
@@ -1830,7 +1833,7 @@
      "id": "5020976194789242",
      "url": "https://www.facebook.com/reel/5020976194789242/",
      "views": 0,
-     "views_checked": "2026-11-28T18:47:38+05:30"
+     "views_checked": "2026-11-28T19:09:00+05:30"
     }
    },
    "variant": {
@@ -1916,8 +1919,8 @@
      "day": "2026-11-28",
      "id": "2196900944512424",
      "url": "https://www.facebook.com/reel/2196900944512424/",
-     "views": 15,
-     "views_checked": "2026-11-28T18:47:36+05:30"
+     "views": 21,
+     "views_checked": "2026-11-28T19:08:51+05:30"
     },
     "instagram": {
      "status": "posted",
@@ -1928,11 +1931,11 @@
      "day": "2026-11-28",
      "id": "18125392552967543",
      "url": "https://www.instagram.com/reel/DgSBVmtOpjP/",
-     "views": 11,
-     "views_checked": "2026-11-28T18:47:35+05:30",
+     "views": 13,
+     "views_checked": "2026-11-28T19:08:48+05:30",
      "reach": 10,
      "watch_s": 0.8,
-     "skip": 100.0,
+     "skip": 84.6,
      "shares": 0,
      "saved": 0
     }
@@ -1951,34 +1954,183 @@
      "research": "2026-11-25"
     }
    }
+  },
+  "69b58dd0cd164febf4f096db4c42cacf": {
+   "file_id": "1BQ301it6kT7jLCxZRDvDC5-mDTTvTKAn",
+   "name": "BYEMMA~1.MP4",
+   "niche": "aesthetic",
+   "first_seen": "2026-11-28T19:02:08+05:30",
+   "phash": [
+    12908254780591728640,
+    121933097328484352,
+    4503411676352766727
+   ],
+   "caption": {
+    "ig_caption": "Making your phone look like a dream aesthetic is the best kind of self-care ✨🤍\n\nWhat theme is your current phone background? 🌸\n.\n.\n#aestheticphone #thatgirl #phonemakeover",
+    "yt_title": "How to make your phone look aesthetic ✨ (easy guide) #shorts",
+    "yt_description": "Transform your phone screen into a dreamy aesthetic space with these simple styling tips. Watch to learn how to elevate your everyday tech routine!\n\n#phoneaesthetic #thatgirlroutine #phonemakeover #aesthetichomescreen #widgetsmithideas",
+    "yt_tags": [
+     "phoneaesthetic",
+     "thatgirlroutine",
+     "phonemakeover",
+     "aesthetichomescreen",
+     "widgetsmithideas",
+     "softlife",
+     "customicons",
+     "ioscustomization",
+     "girlytech",
+     "selfcare",
+     "aesthetic",
+     "thatgirl",
+     "glowup",
+     "aestheticvibes",
+     "reels"
+    ],
+    "screen_hook": "DESIGN YOUR DREAM HOME SCREEN",
+    "source": "gemini"
+   },
+   "duplicate_of": null,
+   "platforms": {
+    "instagram": {
+     "status": "posted",
+     "attempts": 0,
+     "updated": "2026-11-28T19:03:44+05:30",
+     "container_id": "17923005081529906",
+     "at": "2026-11-28T19:03:44+05:30",
+     "day": "2026-11-28",
+     "id": "18658480645057364",
+     "url": "https://www.instagram.com/reel/DgSXwXnIvPy/",
+     "reach": 0,
+     "watch_s": 0.0,
+     "skip": 0.0,
+     "shares": 0,
+     "saved": 0,
+     "views": 0,
+     "views_checked": "2026-11-28T19:08:50+05:30"
+    },
+    "facebook": {
+     "status": "posted",
+     "attempts": 0,
+     "updated": "2026-11-28T19:04:17+05:30",
+     "video_id": "1461283825434180",
+     "finished": true,
+     "at": "2026-11-28T19:04:17+05:30",
+     "day": "2026-11-28",
+     "id": "1461283825434180",
+     "url": "https://www.facebook.com/reel/1461283825434180/",
+     "views": 0,
+     "views_checked": "2026-11-28T19:08:52+05:30"
+    }
+   },
+   "variant": {
+    "style": "question",
+    "tags": 3,
+    "hour": 19,
+    "trend": {
+     "tags": [],
+     "style": false,
+     "hour": false,
+     "tag_count": false,
+     "research": "2026-11-28"
+    },
+    "edit": {
+     "max_s": 12.0,
+     "hook": "DESIGN YOUR DREAM HOME SCREEN",
+     "trimmed": true
+    }
+   }
+  },
+  "ca3e913c93e250059d5e89d8c5b5ea17": {
+   "file_id": "1oCCrXKPd8xoYfuNgobSR8WLkCIGBcor8",
+   "name": "ufosmoments_reel_10_28_2024_8_33_59 PM3488886475831980598.mp4",
+   "niche": "horror",
+   "first_seen": "2026-11-28T19:04:33+05:30",
+   "phash": [
+    3157184070287360,
+    3209823726338048,
+    3175258198638592
+   ],
+   "caption": {
+    "ig_caption": "doorbell camera captured this unearthly visitor outside the house.\nWould you dare to open this door alone?\n.\n.\n#paranormal #ghost #scarystories #bhoot #darr #hindihorror #bhootwala #horror #alien #creepy",
+    "yt_title": "What is standing outside this front door? #shorts",
+    "yt_description": "A terrifying entity was caught on a home security camera in the middle of the night. Would you survive this encounter?\n\n#aliensighting #scarydoorcamera #paranormal #ghost #horror",
+    "yt_tags": [
+     "aliensighting",
+     "scarydoorcamera",
+     "paranormal",
+     "ghost",
+     "horror",
+     "darr",
+     "bhoot",
+     "creepyencounter",
+     "hindihorror",
+     "scarystories",
+     "scary",
+     "creepy",
+     "horrorstories",
+     "shorts"
+    ],
+    "screen_hook": "SOMETHING IS AT THE DOOR",
+    "source": "gemini"
+   },
+   "duplicate_of": null,
+   "platforms": {
+    "instagram": {
+     "status": "posted",
+     "attempts": 0,
+     "updated": "2026-11-28T19:07:27+05:30",
+     "container_id": "17868523806696997",
+     "at": "2026-11-28T19:07:27+05:30",
+     "day": "2026-11-28",
+     "id": "17939144199410479",
+     "url": "https://www.instagram.com/reel/DgSYMAwoJBj/",
+     "reach": 0,
+     "watch_s": 0.0,
+     "skip": 0.0,
+     "shares": 0,
+     "saved": 0,
+     "views": 0,
+     "views_checked": "2026-11-28T19:09:06+05:30"
+    },
+    "facebook": {
+     "status": "posted",
+     "attempts": 0,
+     "updated": "2026-11-28T19:07:57+05:30",
+     "video_id": "1145853561569769",
+     "finished": true,
+     "at": "2026-11-28T19:07:57+05:30",
+     "day": "2026-11-28",
+     "id": "1145853561569769",
+     "url": "https://www.facebook.com/reel/1145853561569769/",
+     "views": 0,
+     "views_checked": "2026-11-28T19:09:08+05:30"
+    }
+   },
+   "variant": {
+    "style": "trend",
+    "tags": 10,
+    "hour": 19,
+    "trend": {
+     "tags": [
+      "ghost",
+      "scarystories",
+      "hindihorror",
+      "bhootwala"
+     ],
+     "style": true,
+     "hour": false,
+     "tag_count": false,
+     "research": "2026-11-28"
+    },
+    "edit": {
+     "max_s": 45.0,
+     "hook": "SOMETHING IS AT THE DOOR",
+     "trimmed": false
+    }
+   }
   }
  },
  "runs": [
-  {
-   "type": "post",
-   "errors": 0,
-   "rows": [
-    [
-     "aesthetic",
-     "all",
-     "—",
-     "nothing due — next slot 7pm (today: 3pm, 7pm)"
-    ],
-    [
-     "gta",
-     "all",
-     "—",
-     "nothing due — next slot 9pm (today: 8am, 9pm)"
-    ],
-    [
-     "horror",
-     "all",
-     "—",
-     "nothing due — next slot 9pm (today: 5pm, 9pm)"
-    ]
-   ],
-   "at": "2026-11-26T18:02:10+05:30"
-  },
   {
    "type": "post",
    "errors": 0,
@@ -7049,34 +7201,71 @@
     ]
    ],
    "at": "2026-11-28T18:47:13+05:30"
+  },
+  {
+   "type": "post",
+   "errors": 0,
+   "rows": [
+    [
+     "aesthetic",
+     "instagram",
+     "BYEMMA~1.MP4",
+     "✅ https://www.instagram.com/reel/DgSXwXnIvPy/"
+    ],
+    [
+     "aesthetic",
+     "facebook",
+     "BYEMMA~1.MP4",
+     "✅ https://www.facebook.com/reel/1461283825434180/"
+    ],
+    [
+     "gta",
+     "all",
+     "—",
+     "daily limit reached (2)"
+    ],
+    [
+     "horror",
+     "instagram",
+     "ufosmoments_reel_10_28_2024_8_33_59 PM3488886475831980598.mp4",
+     "✅ https://www.instagram.com/reel/DgSYMAwoJBj/"
+    ],
+    [
+     "horror",
+     "facebook",
+     "ufosmoments_reel_10_28_2024_8_33_59 PM3488886475831980598.mp4",
+     "✅ https://www.facebook.com/reel/1145853561569769/"
+    ]
+   ],
+   "at": "2026-11-28T19:07:59+05:30"
   }
  ],
  "stock": {
-  "aesthetic": 2032,
+  "aesthetic": 2031,
   "gta": 599,
-  "horror": 858
+  "horror": 857
  },
  "inventory": {
   "aesthetic": {
-   "at": "2026-11-28T18:47:17+05:30",
+   "at": "2026-11-28T19:08:07+05:30",
    "in_drive": 2041,
-   "inbox": 2032,
-   "posted_folder": 8,
+   "inbox": 2031,
+   "posted_folder": 9,
    "duplicates": 0,
    "failed": 1,
-   "new": 2032,
+   "new": 2031,
    "left": {
-    "instagram": 2032,
-    "facebook": 2032
+    "instagram": 2031,
+    "facebook": 2031
    },
    "posted": {
-    "instagram": 8,
-    "facebook": 8,
+    "instagram": 9,
+    "facebook": 9,
     "youtube": 0
    },
    "posted_today": {
-    "instagram": 1,
-    "facebook": 1,
+    "instagram": 2,
+    "facebook": 2,
     "youtube": 0
    },
    "per_day": 2,
@@ -7084,16 +7273,16 @@
     "instagram",
     "facebook"
    ],
-   "days_left": 1016,
+   "days_left": 1015,
    "plan_today": [
     15,
     19
    ],
-   "next_hour": 19,
+   "next_hour": null,
    "due_now": false
   },
   "gta": {
-   "at": "2026-11-28T18:47:19+05:30",
+   "at": "2026-11-28T19:08:10+05:30",
    "in_drive": 617,
    "inbox": 608,
    "posted_folder": 9,
@@ -7128,25 +7317,25 @@
    "due_now": false
   },
   "horror": {
-   "at": "2026-11-28T18:47:20+05:30",
+   "at": "2026-11-28T19:08:14+05:30",
    "in_drive": 866,
-   "inbox": 859,
-   "posted_folder": 7,
+   "inbox": 858,
+   "posted_folder": 8,
    "duplicates": 1,
    "failed": 0,
-   "new": 858,
+   "new": 857,
    "left": {
-    "instagram": 858,
-    "facebook": 858
+    "instagram": 857,
+    "facebook": 857
    },
    "posted": {
-    "instagram": 7,
-    "facebook": 7,
+    "instagram": 8,
+    "facebook": 8,
     "youtube": 0
    },
    "posted_today": {
-    "instagram": 1,
-    "facebook": 1,
+    "instagram": 2,
+    "facebook": 2,
     "youtube": 0
    },
    "per_day": 2,
@@ -7154,12 +7343,12 @@
     "instagram",
     "facebook"
    ],
-   "days_left": 429,
+   "days_left": 428,
    "plan_today": [
     12,
     19
    ],
-   "next_hour": 19,
+   "next_hour": null,
    "due_now": false
   }
  }
