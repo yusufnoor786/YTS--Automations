@@ -353,9 +353,8 @@ class Poster:
             if client.quota_left() <= 0:
                 self.rows.append((niche.key, platform, f["name"], "IG daily API limit reached"))
                 return "done"
-            cid = client.create_container(cap["ig_caption"])
-            self.ledger.mark(md5, platform, PUBLISHING, container_id=cid)
-            client.upload_file(cid, out)
+            cid = client.upload_fresh(out, cap["ig_caption"], on_container=lambda c: self.ledger.mark(
+                md5, platform, PUBLISHING, container_id=c))
             try:
                 client.wait_ready(cid)
             except IGError as e:

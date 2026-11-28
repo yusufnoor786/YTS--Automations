@@ -102,6 +102,13 @@ class FakeIG:
     def post_story(self, path):
         self.stories = getattr(self, "stories", 0) + 1
         return f"story{self.stories}"
+
+    def upload_fresh(self, path, caption=None, story=False, on_container=None):
+        cid = self.create_container(caption or "")
+        if on_container:
+            on_container(cid)
+        self.upload_file(cid, path)
+        return cid
     def container_status(self, cid): return self.containers.get(cid, "IN_PROGRESS")
 
     def create_container(self, caption):
@@ -719,6 +726,22 @@ def test_story_and_prepare_next():
     f, md5 = p.next_candidate(cfg.niches["gta"], folders)
     assert ledger.get(md5)["caption"]["screen_hook"]
     assert any(r[1] == "next" for r in p.rows)
+
+
+def test_instagram_retries_with_fresh_container():
+    from autopilot import instagram as igmod
+    ig = igmod.Instagram("IGID", "tok")
+    made, uploads = [], []
+    ig.create_container = lambda caption: (made.append(f"c{len(made)}"), made[-1])[1]
+    def up(cid, path, tries=3):
+        uploads.append(cid)
+        if len(uploads) == 1:
+            raise igmod.IGError("video upload to Meta failed: 400 ProcessingFailedError")
+    ig.upload_file = up
+    igmod.time.sleep = lambda s: None
+    seen = []
+    assert ig.upload_fresh(TMP / "x.mp4", "cap", on_container=seen.append) == "c1"
+    assert made == ["c0", "c1"] and uploads == ["c0", "c1"] and seen == ["c0", "c1"]
 
 
 if __name__ == "__main__":

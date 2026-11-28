@@ -103,16 +103,33 @@ class Instagram:
                       caption=caption, share_to_feed="true")
         return d["id"]
 
+    def upload_fresh(self, path: Path, caption: str | None = None, story: bool = False, on_container=None) -> str:
+        """Create a container and upload the video; if Meta fails while receiving it, start over with a
+        NEW container (a failed container can't take the upload again). Returns the ready container id."""
+        last = None
+        for attempt in range(3):
+            cid = (self._req("POST", f"{self.ig}/media", media_type="STORIES", upload_type="resumable")["id"]
+                   if story else self.create_container(caption or ""))
+            if on_container:
+                on_container(cid)
+            try:
+                self.upload_file(cid, path, tries=1)
+                return cid
+            except IGError as e:
+                last = e
+                log.warning("IG upload failed (try %d/3) — retrying with a fresh container: %s", attempt + 1, e)
+                time.sleep(20 * (attempt + 1))
+        raise last or IGError("upload failed")
+
     def post_story(self, path: Path) -> str:
         """Publish a video Story (business accounts). Returns the story media id."""
-        cid = self._req("POST", f"{self.ig}/media", media_type="STORIES", upload_type="resumable")["id"]
-        self.upload_file(cid, path)
+        cid = self.upload_fresh(path, story=True)
         self.wait_ready(cid, timeout=600)
         return self.publish(cid)["id"]
 
-    def upload_file(self, container_id: str, path: Path) -> None:
+    def upload_file(self, container_id: str, path: Path, tries: int = 3) -> None:
         size = path.stat().st_size
-        for attempt in range(3):
+        for attempt in range(tries):
             with open(path, "rb") as fh:
                 r = requests.post(f"{RUPLOAD}/{container_id}", data=fh, timeout=900, headers={
                     "Authorization": f"OAuth {self.token}", "offset": "0", "file_size": str(size)})
