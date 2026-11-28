@@ -2,6 +2,8 @@
 from __future__ import annotations
 
 import json
+from pathlib import Path
+import time
 import re
 
 import requests
@@ -65,8 +67,13 @@ def _finish(niche, data: dict, n_tags: int = 12) -> dict:
     yt_tags = _clean_tags(list(data.get("yt_tags") or []) + base_tags + ["shorts"], 15)
     desc = (desc + "\n\n" + " ".join("#" + t for t in yt_tags[:5]))[:4900]
     hook = (data.get("screen_hook") or "").strip() or (data.get("yt_title") or ig_caption).split("\n")[0]
+    try:
+        best_start = max(0.0, float(data.get("best_start") or 0))
+    except (TypeError, ValueError):
+        best_start = 0.0
     return {"ig_caption": ig_full, "yt_title": title, "yt_description": desc, "yt_tags": yt_tags,
-            "screen_hook": hook[:80], "source": data.get("_source", "gemini")}
+            "screen_hook": hook[:80], "summary": str(data.get("summary") or "")[:200], "best_start": best_start,
+            "source": data.get("_source", "gemini")}
 
 
 def fallback(niche, md5: str, n_tags: int = 12, extra_tags=()) -> dict:
@@ -76,6 +83,41 @@ def fallback(niche, md5: str, n_tags: int = 12, extra_tags=()) -> dict:
                            "hashtags": list(extra_tags)[:4]}, n_tags)
 
 
+FILES = "https://generativelanguage.googleapis.com"
+
+
+def upload_video(path: Path) -> tuple[str, str] | None:
+    """Upload a clip to the Gemini Files API so the model can watch it. Returns (uri, name)."""
+    key = secret("GEMINI_API_KEY")
+    size = path.stat().st_size
+    r = requests.post(f"{FILES}/upload/v1beta/files", timeout=60, headers={
+        "x-goog-api-key": key, "X-Goog-Upload-Protocol": "resumable", "X-Goog-Upload-Command": "start",
+        "X-Goog-Upload-Header-Content-Length": str(size), "X-Goog-Upload-Header-Content-Type": "video/mp4",
+        "Content-Type": "application/json"}, json={"file": {"display_name": "clip"}})
+    r.raise_for_status()
+    url = r.headers["X-Goog-Upload-URL"]
+    with open(path, "rb") as fh:
+        r = requests.post(url, data=fh, timeout=300, headers={
+            "Content-Length": str(size), "X-Goog-Upload-Offset": "0", "X-Goog-Upload-Command": "upload, finalize"})
+    r.raise_for_status()
+    f = r.json()["file"]
+    for _ in range(40):  # wait until Google has processed the video
+        if f.get("state") == "ACTIVE":
+            return f["uri"], f["name"]
+        if f.get("state") == "FAILED":
+            return None
+        time.sleep(3)
+        f = requests.get(f"{FILES}/v1beta/{f['name']}", headers={"x-goog-api-key": key}, timeout=30).json()
+    return None
+
+
+def delete_video(name: str) -> None:
+    try:
+        requests.delete(f"{FILES}/v1beta/{name}", headers={"x-goog-api-key": secret("GEMINI_API_KEY")}, timeout=30)
+    except Exception:  # noqa: BLE001
+        pass
+
+
 @retry(times=3, wait=15)
 def _call(model: str, parts: list[dict]) -> dict:
     r = requests.post(
@@ -83,7 +125,7 @@ def _call(model: str, parts: list[dict]) -> dict:
         headers={"x-goog-api-key": secret("GEMINI_API_KEY"), "Content-Type": "application/json"},
         json={"contents": [{"role": "user", "parts": parts}],
               "generationConfig": {"responseMimeType": "application/json"}},
-        timeout=90,
+        timeout=180,
     )
     if r.status_code in (429, 500, 503):
         raise requests.RequestException(f"Gemini {r.status_code}")
@@ -95,7 +137,7 @@ def _call(model: str, parts: list[dict]) -> dict:
 
 
 def generate(niche, md5: str, file_name: str, description: str | None, frames_b64: list[str],
-             model: str = "gemini-flash-latest", variant: dict | None = None) -> dict:
+             model: str = "gemini-flash-latest", variant: dict | None = None, video: Path | None = None) -> dict:
     variant = variant or {}
     n_tags = int(variant.get("tags", 12))
     extra = variant.get("trend_tags") or []
@@ -121,17 +163,37 @@ Return ONLY JSON with these keys:
   "yt_title": max 70 characters, curiosity hook, no hashtags,
   "yt_description": 1-2 sentences,
   "yt_tags": 8-12 search keywords."""
+    uploaded = None
+    if video is not None:
+        try:
+            uploaded = upload_video(video)
+        except Exception as e:  # noqa: BLE001
+            log.warning("could not upload the clip for the AI to watch: %s", e)
+    video_prompt = (prompt.replace("Look at the attached frames from the video.",
+                                   "WATCH THE WHOLE VIDEO (with sound). Find what actually happens and the most "
+                                   "surprising / satisfying moment; build the hook and caption on that.")
+                    .replace("Return ONLY JSON with these keys:", """Return ONLY JSON with these keys:
+  "summary": one sentence: what happens in the video,
+  "best_start": second (number) where the most gripping part starts — 0 if the video is best from the start,""")
+                    .replace("Look at the frames to understand the clip.", ""))
+    with_video = ([{"file_data": {"mime_type": "video/mp4", "file_uri": uploaded[0]}}, {"text": video_prompt}]
+                  if uploaded else None)
     with_frames = [{"text": prompt}] + [{"inline_data": {"mime_type": "image/jpeg", "data": f}} for f in frames_b64]
     text_only = [{"text": prompt.replace("Look at the attached frames from the video. ", "")
                   .replace("Look at the frames to understand the clip.", "Write a caption that fits the page.")}]
-    attempts = [(m, with_frames) for m in dict.fromkeys([model, "gemini-flash-lite-latest"])]
+    attempts = [(m, with_video) for m in dict.fromkeys([model, "gemini-flash-lite-latest"])] if with_video else []
+    attempts += [(m, with_frames) for m in dict.fromkeys([model, "gemini-flash-lite-latest"])]
     attempts += [(m, text_only) for m in dict.fromkeys(["gemini-flash-lite-latest", model])]
-    for m, parts in attempts:
-        try:
-            out = _finish(niche, _call(m, parts), n_tags)
-            if parts is text_only:
-                out["source"] = "gemini-text"
-            return out
-        except Exception as e:  # noqa: BLE001
-            log.warning("Gemini (%s, %s) caption failed: %s", m, "frames" if parts is with_frames else "text", e)
-    return fallback(niche, md5, n_tags, extra)
+    try:
+        for m, parts in attempts:
+            kind = "video" if parts is with_video else "frames" if parts is with_frames else "text"
+            try:
+                out = _finish(niche, _call(m, parts), n_tags)
+                out["source"] = {"video": "gemini-video", "frames": "gemini", "text": "gemini-text"}[kind]
+                return out
+            except Exception as e:  # noqa: BLE001
+                log.warning("Gemini (%s, %s) caption failed: %s", m, kind, e)
+        return fallback(niche, md5, n_tags, extra)
+    finally:
+        if uploaded:
+            delete_video(uploaded[1])

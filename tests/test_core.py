@@ -99,6 +99,9 @@ class FakeIG:
 
     def check_username(self, u): ...
     def quota_left(self): return 50
+    def post_story(self, path):
+        self.stories = getattr(self, "stories", 0) + 1
+        return f"story{self.stories}"
     def container_status(self, cid): return self.containers.get(cid, "IN_PROGRESS")
 
     def create_container(self, caption):
@@ -692,6 +695,30 @@ def test_hook_text_trim_and_reel_health():
     info = media.probe(dst)
     assert (info["width"], info["height"]) == (1080, 1920) and abs(info["duration"] - 3) < 0.2
     assert (TMP / "hook.txt").read_text() == "NOBODY SAW THIS\nCOMING"
+
+
+def test_story_and_prepare_next():
+    setup_env()
+    cfg = load()
+    ledger = Ledger(TMP / "ledger_story.json")
+    drive = FakeDrive()
+    folders = drive.niche_folders(cfg.drive_root_folder_id, "gta")
+    patterns = ["testsrc2", "mandelbrot", "life"]
+    for i in range(3):
+        drive.add(folders["inbox"], make_video(f"story{i}.mp4", 720, 1280, 4 + i, pattern=patterns[i]))
+    ig = FakeIG()
+    p = postmod.Poster(cfg, ledger, drive, dry_run=False)
+    p.post_one(cfg.niches["gta"], "instagram", ig, folders)
+    posted = [v for v in ledger.videos.values() if v["platforms"].get("instagram", {}).get("status") == "posted"]
+    assert len(posted) == 1 and posted[0]["platforms"]["instagram"]["story_id"] == "story1"
+    # once the first clip is done everywhere, the NEXT video is analysed ahead of its slot
+    first = [k for k, v in ledger.videos.items() if v["platforms"].get("instagram", {}).get("status") == "posted"][0]
+    for plat in cfg.active_platforms(cfg.niches["gta"]):
+        ledger.mark(first, plat, "posted", id="x")
+    p.prepare_next(cfg.niches["gta"], folders)
+    f, md5 = p.next_candidate(cfg.niches["gta"], folders)
+    assert ledger.get(md5)["caption"]["screen_hook"]
+    assert any(r[1] == "next" for r in p.rows)
 
 
 if __name__ == "__main__":

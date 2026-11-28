@@ -103,6 +103,13 @@ class Instagram:
                       caption=caption, share_to_feed="true")
         return d["id"]
 
+    def post_story(self, path: Path) -> str:
+        """Publish a video Story (business accounts). Returns the story media id."""
+        cid = self._req("POST", f"{self.ig}/media", media_type="STORIES", upload_type="resumable")["id"]
+        self.upload_file(cid, path)
+        self.wait_ready(cid, timeout=600)
+        return self.publish(cid)["id"]
+
     def upload_file(self, container_id: str, path: Path) -> None:
         size = path.stat().st_size
         for attempt in range(3):

@@ -230,9 +230,10 @@ class Poster:
         log.info("No new video left for %s/%s — refill the Drive folder!", niche.key, platform)
         self.rows.append((niche.key, platform, "—", "⚠️ no new videos in Drive"))
 
-    def _process(self, niche, platform, client, folders, f, md5, rec) -> str:
+    def _analyze(self, niche, folders, f, md5, rec):
+        """Download → checks → near-duplicate test → AI watches the clip and writes hook/caption/hashtags.
+        Returns (src, info) or "skip". Safe to call ahead of time (see prepare_next)."""
         src = WORK / md5 / "source"
-        out = WORK / md5 / "post.mp4"
         if not src.exists():
             log.info("Downloading %s (%s MB)", f["name"], round(int(f.get("size", 0)) / 1e6, 1))
             self.drive.download(f["id"], src)
@@ -258,11 +259,66 @@ class Poster:
         if not rec.get("caption"):
             variant = growth.choose_caption_variant(self.cfg, self.gs, niche, md5)
             frames = media.preview_frames(src, info["duration"])
+            video = None
+            try:
+                video = media.proxy(src, WORK / md5 / "ai.mp4")
+            except Exception as e:  # noqa: BLE001
+                log.warning("AI preview copy failed (%s) — using frames", e)
             rec["caption"] = captions.generate(niche, md5, f["name"], f.get("description"), frames,
                                                model=self.cfg.get("gemini_model", "gemini-flash-latest"),
-                                               variant=variant)
+                                               variant=variant, video=video)
             rec["variant"] = {"style": variant["style"], "tags": variant["tags"]}
+            rec["prepared_at"] = growth.now_iso()
             self.ledger.save()
+            log.info("🧠 %s: %s | hook: %s", f["name"], rec["caption"].get("summary") or "—",
+                     rec["caption"].get("screen_hook"))
+        return src, info
+
+    def next_candidate(self, niche, folders):
+        """The video the next slot will post (same rules as post_one)."""
+        active = self.cfg.active_platforms(niche)
+        max_att = int(self.cfg.get("max_attempts", 3))
+        for f in self.candidates(folders, niche):
+            md5 = f.get("md5Checksum")
+            if not md5:
+                continue
+            rec = self.ledger.get(md5)
+            if rec and (rec.get("duplicate_of") or rec["niche"] != niche.key):
+                continue
+            todo = [p for p in active if not (rec and self.ledger.is_posted(md5, p))
+                    and not (rec and rec["platforms"].get(p, {}).get("status") == FAILED
+                             and int(rec["platforms"][p].get("attempts", 0)) >= max_att)]
+            if todo:
+                return f, md5
+        return None, None
+
+    def prepare_next(self, niche, folders) -> None:
+        """Let the AI watch the next video before its slot, so the post goes out instantly with a better hook."""
+        if self.dry or not self.cfg.active_platforms(niche):
+            return
+        for _ in range(3):  # skip past duplicates found while preparing
+            f, md5 = self.next_candidate(niche, folders)
+            if not f:
+                return
+            rec = self.ledger.get(md5)
+            if rec and rec.get("caption"):
+                return
+            rec = self.ledger.ensure(md5, f["id"], f["name"], niche.key)
+            try:
+                if self._analyze(niche, folders, f, md5, rec) != "skip":
+                    self.rows.append((niche.key, "next", f["name"], "🧠 AI watched it — hook: "
+                                      + str(rec["caption"].get("screen_hook"))[:60]))
+                    return
+            except Exception as e:  # noqa: BLE001
+                log.warning("prepare_next %s failed: %s", f["name"], e)
+                return
+
+    def _process(self, niche, platform, client, folders, f, md5, rec) -> str:
+        out = WORK / md5 / "post.mp4"
+        got = self._analyze(niche, folders, f, md5, rec)
+        if got == "skip":
+            return "skip"
+        src, info = got
         rec.setdefault("variant", {})
         if rec["variant"].get("hour") is None and not self.dry:
             rec["variant"]["hour"] = growth.now().hour
@@ -281,7 +337,7 @@ class Poster:
                 max_s = float(ed.get("max_seconds") or self.cfg.get("max_video_seconds", 180))
                 hook = (cap.get("screen_hook") or cap.get("yt_title", "").replace("#shorts", "")) \
                     if ed.get("hook_text", True) else None
-                media.normalize(src, out, info, max_s, hook=hook)
+                media.normalize(src, out, info, max_s, hook=hook, start=float(cap.get("best_start") or 0))
                 rec["variant"]["edit"] = {"max_s": max_s, "hook": media.clean_hook(hook or "") or None,
                                           "trimmed": info["duration"] > max_s}
             except media.MediaError as e:
@@ -329,6 +385,18 @@ class Poster:
         self.ledger.mark(md5, platform, POSTED, id=res["id"], url=res.get("url"))
         log.info("✓ Posted %s to %s/%s → %s", f["name"], niche.key, platform, res.get("url"))
         self.rows.append((niche.key, platform, f["name"], f"✅ {res.get('url') or res['id']}"))
+        if platform in ("instagram", "facebook") and (niche.edit or {}).get("stories", True):
+            try:  # also share it as a Story (best effort — never fails the reel)
+                story = WORK / md5 / "story.mp4"
+                if not story.exists():
+                    media.story_version(out, story)
+                sid = client.post_story(story)
+                self.ledger.plat(md5, platform)["story_id"] = sid
+                self.ledger.save()
+                self.rows.append((niche.key, platform + " story", f["name"], "✅ shared to Story"))
+            except Exception as e:  # noqa: BLE001
+                log.warning("Story on %s failed: %s", platform, e)
+                self.rows.append((niche.key, platform + " story", f["name"], f"⚠️ story failed: {str(e)[:80]}"))
         if f["_where"] == "inbox":
             self._move(f, folders["_posted"])
             f["_where"] = "_posted"
@@ -388,6 +456,10 @@ class Poster:
                 self.rows.append((niche.key, "drive", "—", f"❌ Drive: {str(e)[:150]}"))
                 continue
             self._post_niche(niche, folders)
+            try:
+                self.prepare_next(niche, folders)
+            except Exception:  # noqa: BLE001
+                log.exception("prepare_next failed for %s", niche.key)
             try:  # exact counts for the dashboard — every run, even when nothing was due
                 inv = self.inventory(niche, folders)
                 if inv["new"] <= int(self.cfg.get("low_stock_warning", 5)):

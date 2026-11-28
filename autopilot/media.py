@@ -131,7 +131,31 @@ def _hook_filter(hook: str, workdir: Path, seconds: float = 2.8) -> str | None:
             f"x=(w-text_w)/2:y=h*0.20:alpha='{fade}':enable='lt(t,{seconds})'" + (":text_align=C" if _TEXT_ALIGN else ""))
 
 
-def normalize(src: Path, dst: Path, info: dict, max_seconds: float, hook: str | None = None) -> Path:
+def proxy(src: Path, dst: Path, max_seconds: float = 90) -> Path:
+    """Small 480p copy (with sound) for the AI to watch — a few MB instead of the full file."""
+    _run(["ffmpeg", "-y", "-v", "error", "-i", str(src), "-t", str(max_seconds),
+          "-vf", "scale=-2:480,fps=15", "-c:v", "libx264", "-preset", "veryfast", "-crf", "32",
+          "-c:a", "aac", "-b:a", "64k", "-ac", "1", "-movflags", "+faststart", str(dst)])
+    return dst
+
+
+def story_version(src: Path, dst: Path, max_seconds: float = 59) -> Path:
+    """The posted reel as a Story: same video + a 'new reel' banner at the bottom, max 59s."""
+    font = _font()
+    vf = "null"
+    if font:
+        tf = dst.parent / "story.txt"
+        tf.write_text("NEW REEL ON MY PROFILE", encoding="utf-8")
+        vf = (f"drawtext=fontfile='{font}':textfile='{tf.as_posix()}':fontsize=56:fontcolor=white:"
+              f"box=1:boxcolor=black@0.55:boxborderw=24:x=(w-text_w)/2:y=h*0.82")
+    _run(["ffmpeg", "-y", "-v", "error", "-i", str(src), "-t", str(max_seconds), "-vf", vf,
+          "-c:v", "libx264", "-preset", "veryfast", "-crf", "22", "-pix_fmt", "yuv420p",
+          "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", str(dst)])
+    return dst
+
+
+def normalize(src: Path, dst: Path, info: dict, max_seconds: float, hook: str | None = None,
+              start: float = 0.0) -> Path:
     """Convert to 1080×1920 H.264/AAC MP4 that both Instagram Reels and YouTube Shorts accept.
     Non-vertical clips get a blurred background instead of black bars. An optional hook line is shown
     big on screen for the first ~3 seconds (that's when viewers decide to stay or scroll)."""
@@ -146,7 +170,8 @@ def normalize(src: Path, dst: Path, info: dict, max_seconds: float, hook: str | 
               f"[a]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},boxblur=20:2[bg];"
               f"[b]scale={W}:{H}:force_original_aspect_ratio=decrease[fg];"
               f"[bg][fg]overlay=(W-w)/2:(H-h)/2,setsar=1" + (f",{draw}" if draw else "") + "[v]")
-    cmd = ["ffmpeg", "-y", "-v", "error", "-i", str(src)]
+    start = max(0.0, min(float(start or 0), info["duration"] - max_seconds)) if info["duration"] > max_seconds else 0.0
+    cmd = ["ffmpeg", "-y", "-v", "error"] + (["-ss", f"{start:.2f}"] if start > 0.05 else []) + ["-i", str(src)]
     if not info["has_audio"]:
         cmd += ["-f", "lavfi", "-i", "anullsrc=channel_layout=stereo:sample_rate=44100"]
     if fc:

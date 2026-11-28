@@ -125,6 +125,13 @@ class Facebook:
         return None
 
     # ── publish ──────────────────────────────────────────────
+    def post_story(self, path: Path) -> str:
+        """Publish a video Story on the Page. Returns the story post id."""
+        vid = self._req("POST", f"{self.page}/video_stories", upload_phase="start")["video_id"]
+        self.upload_file(vid, path)
+        d = self._req("POST", f"{self.page}/video_stories", upload_phase="finish", video_id=vid)
+        return str(d.get("post_id") or vid)
+
     def start(self) -> str:
         d = self._req("POST", f"{self.page}/video_reels", upload_phase="start")
         return d["video_id"]
