@@ -104,62 +104,67 @@
    "hour": {
     "22": {
      "n": 4,
-     "sum": 1.033,
-     "mean": 0.258
+     "sum": 1.08,
+     "mean": 0.27
     },
     "12": {
      "n": 2,
-     "sum": 0.21,
-     "mean": 0.105
+     "sum": 0.233,
+     "mean": 0.117
     },
     "15": {
      "n": 2,
-     "sum": 0.532,
-     "mean": 0.266
+     "sum": 0.555,
+     "mean": 0.278
     },
     "19": {
      "n": 2,
-     "sum": -2.63,
-     "mean": -1.315
+     "sum": -2.607,
+     "mean": -1.304
+    },
+    "20": {
+     "n": 2,
+     "sum": -0.023,
+     "mean": -0.012
     }
    },
    "style": {
     "trend": {
      "n": 4,
-     "sum": -2.695,
-     "mean": -0.674
+     "sum": -2.649,
+     "mean": -0.662
     },
     "relatable": {
      "n": 2,
-     "sum": 1.099,
-     "mean": 0.549
+     "sum": 1.122,
+     "mean": 0.561
     },
     "short": {
      "n": 2,
-     "sum": 0.21,
-     "mean": 0.105
+     "sum": 0.233,
+     "mean": 0.117
     },
     "story": {
-     "n": 2,
+     "n": 4,
      "sum": 0.532,
-     "mean": 0.266
+     "mean": 0.133
     }
    },
    "tags": {
     "5": {
      "n": 4,
-     "sum": 0.145,
-     "mean": 0.036
+     "sum": 0.191,
+     "mean": 0.048
     },
     "6": {
      "n": 2,
-     "sum": 1.099,
-     "mean": 0.549
+     "sum": 1.122,
+     "mean": 0.561
     },
     "10": {
-     "n": 4,
-     "sum": -2.098,
-     "mean": -0.524
+     "n": 6,
+     "sum": -2.075,
+     "mean": -0.346
     }
    }
   },
@@ -245,67 +250,77 @@
    "hour": {
     "0": {
      "n": 2,
-     "sum": 0.693,
-     "mean": 0.347
+     "sum": 0.347,
+     "mean": 0.173
     },
     "20": {
-     "n": 2,
-     "sum": -0.405,
-     "mean": -0.203
+     "n": 4,
+     "sum": 2.78,
+     "mean": 0.695
     },
     "17": {
      "n": 2,
-     "sum": 0.0,
-     "mean": 0.0
+     "sum": -0.347,
+     "mean": -0.173
     },
     "21": {
      "n": 2,
-     "sum": 4.049,
-     "mean": 2.024
+     "sum": 3.702,
+     "mean": 1.851
     },
     "13": {
      "n": 2,
-     "sum": 0.693,
-     "mean": 0.347
+     "sum": 0.347,
+     "mean": 0.173
     }
    },
    "style": {
     "short": {
      "n": 2,
-     "sum": 0.693,
-     "mean": 0.347
+     "sum": 0.347,
+     "mean": 0.173
     },
     "story": {
      "n": 2,
-     "sum": -0.405,
-     "mean": -0.203
+     "sum": -0.752,
+     "mean": -0.376
     },
     "curiosity": {
      "n": 2,
-     "sum": 0.0,
-     "mean": 0.0
+     "sum": -0.347,
+     "mean": -0.173
     },
     "question": {
      "n": 4,
-     "sum": 4.742,
-     "mean": 1.186
+     "sum": 4.049,
+     "mean": 1.012
+    },
+    "relatable": {
+     "n": 2,
+     "sum": 3.532,
+     "mean": 1.766
     }
    },
    "tags": {
     "6": {
      "n": 4,
-     "sum": 0.693,
-     "mean": 0.173
+     "sum": 0.0,
+     "mean": 0.0
     },
     "3": {
      "n": 2,
-     "sum": -0.405,
-     "mean": -0.203
+     "sum": -0.752,
+     "mean": -0.376
     },
     "10": {
      "n": 4,
-     "sum": 4.742,
-     "mean": 1.186
+     "sum": 4.049,
+     "mean": 1.012
+    },
+    "5": {
+     "n": 2,
+     "sum": 3.532,
+     "mean": 1.766
     }
    }
   }
@@ -314,7 +329,7 @@
   "aesthetic": {
    "hour": "22",
    "tags": "5",
-   "style": "trend"
+   "style": "story"
   },
   "gta": {
    "tags": "5",
@@ -323,7 +338,8 @@
   },
   "horror": {
    "tags": "10",
-   "style": "question"
+   "style": "question",
+   "hour": "20"
   }
  },
  "changes": [
@@ -434,6 +450,14 @@
   {
    "at": "2026-11-29T13:18:06+05:30",
    "text": "horror: best tags is now **10 hashtags** (score +1.19, 4 posts) — was 6 hashtags"
+  },
+  {
+   "at": "2026-11-29T20:11:57+05:30",
+   "text": "aesthetic: best style is now **story** (score +0.13, 4 posts) — was trend"
+  },
+  {
+   "at": "2026-11-29T20:11:57+05:30",
+   "text": "horror: best hour is now **8pm** (score +0.69, 4 posts)"
   }
  ],
  "daily": {
@@ -517,7 +541,7 @@
     "horror/instagram": 2,
     "horror/facebook": 153
    },
-   "posts": 6
+   "posts": 8
   }
  },
  "last_weekly": "2026-11-24T21:44:04+05:30"
