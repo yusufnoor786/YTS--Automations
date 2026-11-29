@@ -200,7 +200,7 @@
   "2026-11-29": {
    "aesthetic/instagram": {
     "followers": 2,
-    "posts": 18,
+    "posts": 19,
     "username": "bliss_nglow"
    },
    "aesthetic/facebook": {
@@ -242,9 +242,9 @@
  "latest": {
   "aesthetic/instagram": {
    "followers": 2,
-   "posts": 18,
+   "posts": 19,
    "username": "bliss_nglow",
-   "at": "2026-11-29T22:47:27+05:30",
+   "at": "2026-11-29T23:07:31+05:30",
    "ok": true
   },
   "aesthetic/youtube": {
@@ -253,14 +253,14 @@
    "videos": 0,
    "handle": "@blissnglowshorts",
    "title": "Bliss N Glow",
-   "at": "2026-11-29T22:47:32+05:30",
+   "at": "2026-11-29T23:07:34+05:30",
    "ok": true
   },
   "gta/instagram": {
    "followers": 7,
    "posts": 14,
    "username": "wanted_level_yts",
-   "at": "2026-11-29T22:47:37+05:30",
+   "at": "2026-11-29T23:07:39+05:30",
    "ok": true
   },
   "gta/youtube": {
@@ -269,7 +269,7 @@
    "videos": 0,
    "handle": "@wantedlevel-yts",
    "title": "Wanted Level",
-   "at": "2026-11-29T22:47:42+05:30",
+   "at": "2026-11-29T23:07:42+05:30",
    "ok": true
   },
   "horror/youtube": {
@@ -278,46 +278,54 @@
    "videos": 0,
    "handle": "@darrdiaries-yts",
    "title": "Darr Diaries",
-   "at": "2026-11-29T22:47:52+05:30",
+   "at": "2026-11-29T23:07:49+05:30",
    "ok": true
   },
   "aesthetic/facebook": {
    "followers": 0,
    "name": "Bliss N Glow",
    "url": "https://www.facebook.com/1363246033549819",
-   "at": "2026-11-29T22:47:32+05:30",
+   "at": "2026-11-29T23:07:34+05:30",
    "ok": true
   },
   "gta/facebook": {
    "followers": 0,
    "name": "Wanted Level",
    "url": "https://www.facebook.com/1381962041676039",
-   "at": "2026-11-29T22:47:42+05:30",
+   "at": "2026-11-29T23:07:42+05:30",
    "ok": true
   },
   "horror/instagram": {
    "followers": 2,
    "posts": 10,
    "username": "darrdiaries_yts",
-   "at": "2026-11-29T22:47:47+05:30",
+   "at": "2026-11-29T23:07:45+05:30",
    "ok": true
   },
   "horror/facebook": {
    "followers": 153,
    "name": "Darr Diaries",
    "url": "https://www.facebook.com/728218937273915",
-   "at": "2026-11-29T22:47:52+05:30",
+   "at": "2026-11-29T23:07:48+05:30",
    "ok": true
   }
  },
  "recent": {
   "aesthetic/instagram": [
    {
+    "url": "https://www.instagram.com/reel/DgVX5sDApel/",
+    "at": "2026-11-29T17:32:36+0000",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "caption": "Soft colors and quiet confidence for today ✨🤍\nWhat is your go-to outfit color?\n."
+   },
+   {
     "url": "https://www.instagram.com/reel/DgUuu6wu6JY/",
     "at": "2026-11-29T11:32:51+0000",
     "likes": 0,
     "comments": 0,
-    "views": 12,
+    "views": 14,
     "caption": "Slow mornings and coffee runs. What's in your cup today? ✨🤍\n.\n.\n#aesthetic #that"
    },
    {
@@ -399,14 +407,6 @@
     "comments": 0,
     "views": 12,
     "caption": "I really Love myself \n.\n.\n.\n.\n.\n.\n.\n.\n.\n#lifestyle #model #instagramreels #daily"
-   },
-   {
-    "url": "https://www.instagram.com/reel/DYR7sEwyfKf/",
-    "at": "2026-05-13T13:18:00+0000",
-    "likes": 2,
-    "comments": 0,
-    "views": 4,
-    "caption": "Cat are 😍 \n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.#dailylife #instagramreels #model #lifestyle #ca"
    }
   ],
   "aesthetic/youtube": [],
@@ -416,7 +416,7 @@
     "at": "2026-11-29T14:32:47+0000",
     "likes": 0,
     "comments": 0,
-    "views": 40,
+    "views": 41,
     "caption": "POV: you're just trying to survive the night in Vice City streets. Would you sur"
    },
    {
@@ -511,6 +511,14 @@
   "gta/youtube": [],
   "horror/youtube": [],
   "aesthetic/facebook": [
+   {
+    "url": "https://www.facebook.com/reel/2447745896053894/",
+    "at": "2026-11-29T17:33:34+0000",
+    "views": 0,
+    "likes": null,
+    "comments": null,
+    "caption": "Soft colors and quiet confidence for today ✨🤍\nWhat is your go-to outfit color?\n."
+   },
    {
     "url": "https://www.facebook.com/reel/1875173706821862/",
     "at": "2026-11-29T11:33:32+0000",
@@ -776,7 +784,7 @@
    {
     "url": "https://www.facebook.com/reel/1771667760587454/",
     "at": "2026-11-29T16:33:32+0000",
-    "views": 0,
+    "views": 2,
     "likes": null,
     "comments": null,
     "caption": "Glowing orbs shifting shapes above the dark horizon. Would you step outside alon"
@@ -855,5 +863,5 @@
    }
   ]
  },
- "updated": "2026-11-29T22:47:52+05:30"
+ "updated": "2026-11-29T23:07:49+05:30"
 }
