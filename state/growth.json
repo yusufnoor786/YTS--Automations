@@ -225,62 +225,67 @@
    "hour": {
     "0": {
      "n": 2,
-     "sum": 0.347,
-     "mean": 0.173
+     "sum": 0.693,
+     "mean": 0.347
     },
     "20": {
      "n": 2,
-     "sum": -0.752,
-     "mean": -0.376
+     "sum": -0.405,
+     "mean": -0.203
     },
     "17": {
      "n": 2,
-     "sum": -0.347,
-     "mean": -0.173
+     "sum": 0.0,
+     "mean": 0.0
     },
     "21": {
      "n": 2,
-     "sum": 3.702,
-     "mean": 1.851
+     "sum": 4.049,
+     "mean": 2.024
+    },
+    "13": {
+     "n": 2,
+     "sum": 0.693,
+     "mean": 0.347
     }
    },
    "style": {
     "short": {
      "n": 2,
-     "sum": 0.347,
-     "mean": 0.173
+     "sum": 0.693,
+     "mean": 0.347
     },
     "story": {
      "n": 2,
-     "sum": -0.752,
-     "mean": -0.376
+     "sum": -0.405,
+     "mean": -0.203
     },
     "curiosity": {
      "n": 2,
-     "sum": -0.347,
-     "mean": -0.173
+     "sum": 0.0,
+     "mean": 0.0
     },
     "question": {
-     "n": 2,
-     "sum": 3.702,
-     "mean": 1.851
+     "n": 4,
+     "sum": 4.742,
+     "mean": 1.186
     }
    },
    "tags": {
     "6": {
      "n": 4,
-     "sum": 0.0,
-     "mean": 0.0
+     "sum": 0.693,
+     "mean": 0.173
     },
     "3": {
      "n": 2,
-     "sum": -0.752,
-     "mean": -0.376
+     "sum": -0.405,
+     "mean": -0.203
     },
     "10": {
-     "n": 2,
-     "sum": 3.702,
-     "mean": 1.851
+     "n": 4,
+     "sum": 4.742,
+     "mean": 1.186
     }
    }
   }
@@ -297,7 +302,8 @@
    "hour": "21"
   },
   "horror": {
-   "tags": "6"
+   "tags": "10",
+   "style": "question"
   }
  },
  "changes": [
@@ -400,6 +406,14 @@
   {
    "at": "2026-11-28T21:17:58+05:30",
    "text": "gta: best hour is now **9pm** (score -0.07, 4 posts)"
+  },
+  {
+   "at": "2026-11-29T13:18:06+05:30",
+   "text": "horror: best style is now **question** (score +1.19, 4 posts)"
+  },
+  {
+   "at": "2026-11-29T13:18:06+05:30",
+   "text": "horror: best tags is now **10 hashtags** (score +1.19, 4 posts) — was 6 hashtags"
   }
  ],
  "daily": {
