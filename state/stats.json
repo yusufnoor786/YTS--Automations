@@ -241,7 +241,7 @@
   "2026-11-30": {
    "aesthetic/instagram": {
     "followers": 2,
-    "posts": 20,
+    "posts": 21,
     "username": "bliss_nglow"
    },
    "aesthetic/facebook": {
@@ -283,9 +283,9 @@
  "latest": {
   "aesthetic/instagram": {
    "followers": 2,
-   "posts": 20,
+   "posts": 21,
    "username": "bliss_nglow",
-   "at": "2026-11-30T12:47:22+05:30",
+   "at": "2026-11-30T13:06:50+05:30",
    "ok": true
   },
   "aesthetic/youtube": {
@@ -294,14 +294,14 @@
    "videos": 0,
    "handle": "@blissnglowshorts",
    "title": "Bliss N Glow",
-   "at": "2026-11-30T12:47:28+05:30",
+   "at": "2026-11-30T13:06:53+05:30",
    "ok": true
   },
   "gta/instagram": {
    "followers": 7,
    "posts": 14,
    "username": "wanted_level_yts",
-   "at": "2026-11-30T12:47:34+05:30",
+   "at": "2026-11-30T13:06:56+05:30",
    "ok": true
   },
   "gta/youtube": {
@@ -310,7 +310,7 @@
    "videos": 0,
    "handle": "@wantedlevel-yts",
    "title": "Wanted Level",
-   "at": "2026-11-30T12:47:42+05:30",
+   "at": "2026-11-30T13:06:59+05:30",
    "ok": true
   },
   "horror/youtube": {
@@ -319,46 +319,54 @@
    "videos": 0,
    "handle": "@darrdiaries-yts",
    "title": "Darr Diaries",
-   "at": "2026-11-30T12:47:51+05:30",
+   "at": "2026-11-30T13:07:06+05:30",
    "ok": true
   },
   "aesthetic/facebook": {
    "followers": 0,
    "name": "Bliss N Glow",
    "url": "https://www.facebook.com/1363246033549819",
-   "at": "2026-11-30T12:47:27+05:30",
+   "at": "2026-11-30T13:06:53+05:30",
    "ok": true
   },
   "gta/facebook": {
    "followers": 0,
    "name": "Wanted Level",
    "url": "https://www.facebook.com/1381962041676039",
-   "at": "2026-11-30T12:47:42+05:30",
+   "at": "2026-11-30T13:06:59+05:30",
    "ok": true
   },
   "horror/instagram": {
    "followers": 2,
    "posts": 10,
    "username": "darrdiaries_yts",
-   "at": "2026-11-30T12:47:47+05:30",
+   "at": "2026-11-30T13:07:02+05:30",
    "ok": true
   },
   "horror/facebook": {
    "followers": 153,
    "name": "Darr Diaries",
    "url": "https://www.facebook.com/728218937273915",
-   "at": "2026-11-30T12:47:50+05:30",
+   "at": "2026-11-30T13:07:05+05:30",
    "ok": true
   }
  },
  "recent": {
   "aesthetic/instagram": [
    {
+    "url": "https://www.instagram.com/reel/DgW4FKCN2TG/",
+    "at": "2026-11-30T07:32:52+0000",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "caption": "Soft mornings and city strolls ✨🤍\nWhat is your go-to outfit for running errands?"
+   },
+   {
     "url": "https://www.instagram.com/reel/DgWjbRwxiPj/",
     "at": "2026-11-30T04:32:23+0000",
     "likes": 0,
     "comments": 0,
-    "views": 78,
+    "views": 96,
     "caption": "Walking into my soft girl era like... ✨🤍\nWhat is your go-to comfort outfit for r"
    },
    {
@@ -440,14 +448,6 @@
     "comments": 0,
     "views": 110,
     "caption": "POV: you finally romanticized your daily city walk ✨🤍\n\nWhere is your favorite pl"
-   },
-   {
-    "url": "https://www.instagram.com/reel/DgIY4n7ALuq/",
-    "at": "2026-11-24T16:31:03+0000",
-    "likes": 2,
-    "comments": 0,
-    "views": 104,
-    "caption": "Wait for the little detail nobody noticed at first... 🤎✨\nHow would you style thi"
    }
   ],
   "aesthetic/youtube": [],
@@ -553,6 +553,14 @@
   "horror/youtube": [],
   "aesthetic/facebook": [
    {
+    "url": "https://www.facebook.com/reel/2337389017104533/",
+    "at": "2026-11-30T07:33:35+0000",
+    "views": 0,
+    "likes": null,
+    "comments": null,
+    "caption": "Soft mornings and city strolls ✨🤍\nWhat is your go-to outfit for running errands?"
+   },
+   {
     "url": "https://www.facebook.com/reel/1886569155854389/",
     "at": "2026-11-30T04:33:12+0000",
     "views": 0,
@@ -639,14 +647,6 @@
     "likes": null,
     "comments": null,
     "caption": "POV: you finally romanticized your daily city walk ✨🤍\n\nWhere is your favorite pl"
-   },
-   {
-    "url": "https://www.facebook.com/reel/1040816592366573/",
-    "at": "2026-11-24T16:31:17+0000",
-    "views": 0,
-    "likes": null,
-    "comments": null,
-    "caption": "Wait for the little detail nobody noticed at first... 🤎✨\nHow would you style thi"
    }
   ],
   "gta/facebook": [
@@ -912,5 +912,5 @@
    }
   ]
  },
- "updated": "2026-11-30T12:47:51+05:30"
+ "updated": "2026-11-30T13:07:06+05:30"
 }
