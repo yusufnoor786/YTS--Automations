@@ -254,7 +254,7 @@
    },
    "gta/instagram": {
     "followers": 7,
-    "posts": 15,
+    "posts": 16,
     "username": "wanted_level_yts"
    },
    "gta/facebook": {
@@ -285,7 +285,7 @@
    "followers": 2,
    "posts": 21,
    "username": "bliss_nglow",
-   "at": "2026-11-30T21:47:56+05:30",
+   "at": "2026-11-30T22:06:18+05:30",
    "ok": true
   },
   "aesthetic/youtube": {
@@ -294,14 +294,14 @@
    "videos": 0,
    "handle": "@blissnglowshorts",
    "title": "Bliss N Glow",
-   "at": "2026-11-30T21:47:59+05:30",
+   "at": "2026-11-30T22:06:23+05:30",
    "ok": true
   },
   "gta/instagram": {
    "followers": 7,
-   "posts": 15,
+   "posts": 16,
    "username": "wanted_level_yts",
-   "at": "2026-11-30T21:48:01+05:30",
+   "at": "2026-11-30T22:06:28+05:30",
    "ok": true
   },
   "gta/youtube": {
@@ -310,7 +310,7 @@
    "videos": 0,
    "handle": "@wantedlevel-yts",
    "title": "Wanted Level",
-   "at": "2026-11-30T21:48:03+05:30",
+   "at": "2026-11-30T22:06:34+05:30",
    "ok": true
   },
   "horror/youtube": {
@@ -319,35 +319,35 @@
    "videos": 0,
    "handle": "@darrdiaries-yts",
    "title": "Darr Diaries",
-   "at": "2026-11-30T21:48:08+05:30",
+   "at": "2026-11-30T22:06:44+05:30",
    "ok": true
   },
   "aesthetic/facebook": {
    "followers": 0,
    "name": "Bliss N Glow",
    "url": "https://www.facebook.com/1363246033549819",
-   "at": "2026-11-30T21:47:58+05:30",
+   "at": "2026-11-30T22:06:23+05:30",
    "ok": true
   },
   "gta/facebook": {
    "followers": 0,
    "name": "Wanted Level",
    "url": "https://www.facebook.com/1381962041676039",
-   "at": "2026-11-30T21:48:03+05:30",
+   "at": "2026-11-30T22:06:33+05:30",
    "ok": true
   },
   "horror/instagram": {
    "followers": 2,
    "posts": 11,
    "username": "darrdiaries_yts",
-   "at": "2026-11-30T21:48:06+05:30",
+   "at": "2026-11-30T22:06:38+05:30",
    "ok": true
   },
   "horror/facebook": {
    "followers": 153,
    "name": "Darr Diaries",
    "url": "https://www.facebook.com/728218937273915",
-   "at": "2026-11-30T21:48:08+05:30",
+   "at": "2026-11-30T22:06:44+05:30",
    "ok": true
   }
  },
@@ -453,11 +453,19 @@
   "aesthetic/youtube": [],
   "gta/instagram": [
    {
+    "url": "https://www.instagram.com/reel/DgX12xJSwQN/",
+    "at": "2026-11-30T16:32:49+0000",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "caption": "POV: you and your friend finally start the side hustle in Vice City. Would you t"
+   },
+   {
     "url": "https://www.instagram.com/reel/DgXwzC1g3re/",
     "at": "2026-11-30T15:48:44+0000",
     "likes": 0,
     "comments": 0,
-    "views": 11,
+    "views": 40,
     "caption": "Bro is really trying to doordash breakfast in Vice City while the chat roasts hi"
    },
    {
@@ -539,14 +547,6 @@
     "comments": 0,
     "views": 2,
     "caption": "Some people will say it's just a game but for gamers it's an experience and a mo"
-   },
-   {
-    "url": "https://www.instagram.com/reel/DgMCwiOTiy3/",
-    "at": "2026-11-26T02:35:05+0000",
-    "likes": 0,
-    "comments": 0,
-    "views": 0,
-    "caption": "Nobody noticed this crazy route 🎮\nTrying full stealth in Vice City vibes hits co"
    }
   ],
   "gta/youtube": [],
@@ -651,9 +651,17 @@
   ],
   "gta/facebook": [
    {
+    "url": "https://www.facebook.com/reel/1015482478267987/",
+    "at": "2026-11-30T16:33:36+0000",
+    "views": 0,
+    "likes": null,
+    "comments": null,
+    "caption": "POV: you and your friend finally start the side hustle in Vice City. Would you t"
+   },
+   {
     "url": "https://www.facebook.com/reel/1107465138992756/",
     "at": "2026-11-30T14:37:09+0000",
-    "views": 20,
+    "views": 25,
     "likes": null,
     "comments": null,
     "caption": "Bro is really trying to doordash breakfast in Vice City while the chat roasts hi"
@@ -737,14 +745,6 @@
     "likes": null,
     "comments": null,
     "caption": "Nobody noticed this crazy route 🎮\nTrying full stealth in Vice City vibes hits co"
-   },
-   {
-    "url": "https://www.facebook.com/reel/2143385473218381/",
-    "at": "2026-11-25T15:36:03+0000",
-    "views": 0,
-    "likes": null,
-    "comments": null,
-    "caption": "GTA 6 hits different 🎮\n.\n.\n#gta6 #gaming #funny #vicecity #gta"
    }
   ],
   "horror/instagram": [
@@ -928,5 +928,5 @@
    }
   ]
  },
- "updated": "2026-11-30T21:48:08+05:30"
+ "updated": "2026-11-30T22:06:44+05:30"
 }
