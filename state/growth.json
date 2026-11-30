@@ -211,9 +211,9 @@
      "mean": -0.347
     },
     "19": {
-     "n": 2,
-     "sum": 3.75,
-     "mean": 1.875
+     "n": 3,
+     "sum": 9.129,
+     "mean": 3.043
     },
     "10": {
      "n": 2,
@@ -246,6 +246,11 @@
      "n": 8,
      "sum": 1.852,
      "mean": 0.232
+    },
+    "relatable": {
+     "n": 1,
+     "sum": 5.38,
+     "mean": 5.38
     }
    },
    "tags": {
@@ -255,9 +260,9 @@
      "mean": 1.046
     },
     "3": {
-     "n": 2,
-     "sum": -0.288,
-     "mean": -0.144
+     "n": 3,
+     "sum": 5.092,
+     "mean": 1.697
     },
     "6": {
      "n": 4,
@@ -372,9 +377,9 @@
    "style": "question"
   },
   "gta": {
-   "tags": "5",
+   "tags": "3",
    "style": "story",
-   "hour": "21"
+   "hour": "19"
   },
   "horror": {
    "tags": "10",
@@ -510,6 +515,14 @@
   {
    "at": "2026-11-30T19:18:27+05:30",
    "text": "aesthetic: best tags is now **3 hashtags** (score +2.07, 4 posts) — was 5 hashtags"
+  },
+  {
+   "at": "2026-11-30T19:48:19+05:30",
+   "text": "gta: best hour is now **7pm** (score +3.04, 3 posts) — was 9pm"
+  },
+  {
+   "at": "2026-11-30T19:48:19+05:30",
+   "text": "gta: best tags is now **3 hashtags** (score +1.70, 3 posts) — was 5 hashtags"
   }
  ],
  "daily": {
