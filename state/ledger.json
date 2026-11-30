@@ -2338,7 +2338,7 @@
      "shares": 0,
      "saved": 0,
      "views": 183,
-     "views_checked": "2026-11-30T21:07:49+05:30",
+     "views_checked": "2026-11-30T21:25:45+05:30",
      "dead": false
     },
     "facebook": {
@@ -2353,7 +2353,7 @@
      "url": "https://www.facebook.com/reel/1875173706821862/",
      "story_id": "1650810746525987",
      "views": 0,
-     "views_checked": "2026-11-30T21:07:51+05:30"
+     "views_checked": "2026-11-30T21:25:46+05:30"
     }
    },
    "variant": {
@@ -2429,7 +2429,7 @@
      "shares": 0,
      "saved": 0,
      "views": 0,
-     "views_checked": "2026-11-30T21:07:56+05:30"
+     "views_checked": "2026-11-30T21:25:49+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -2443,7 +2443,7 @@
      "url": "https://www.facebook.com/reel/1771667760587454/",
      "story_id": "4359194347704818",
      "views": 26,
-     "views_checked": "2026-11-30T21:07:58+05:30"
+     "views_checked": "2026-11-30T21:25:50+05:30"
     }
    },
    "variant": {
@@ -2620,7 +2620,7 @@
      "shares": 0,
      "saved": 0,
      "views": 0,
-     "views_checked": "2026-11-30T21:07:53+05:30",
+     "views_checked": "2026-11-30T21:25:47+05:30",
      "dead": true,
      "dead_at": "2026-11-30T12:02:50+05:30"
     },
@@ -2636,7 +2636,7 @@
      "url": "https://www.facebook.com/reel/2403209943758328/",
      "story_id": "1478255137585046",
      "views": 0,
-     "views_checked": "2026-11-30T21:07:54+05:30"
+     "views_checked": "2026-11-30T21:25:48+05:30"
     }
    },
    "variant": {
@@ -2713,7 +2713,7 @@
      "shares": 0,
      "saved": 0,
      "views": 1,
-     "views_checked": "2026-11-30T21:07:57+05:30",
+     "views_checked": "2026-11-30T21:25:49+05:30",
      "dead": true,
      "dead_at": "2026-11-30T12:18:18+05:30"
     },
@@ -2729,7 +2729,7 @@
      "url": "https://www.facebook.com/reel/1725977195767331/",
      "story_id": "2473530626787123",
      "views": 1,
-     "views_checked": "2026-11-30T21:07:58+05:30"
+     "views_checked": "2026-11-30T21:25:50+05:30"
     }
    },
    "variant": {
@@ -2805,7 +2805,7 @@
      "shares": 0,
      "saved": 0,
      "views": 141,
-     "views_checked": "2026-11-30T21:07:54+05:30",
+     "views_checked": "2026-11-30T21:25:48+05:30",
      "dead": false
     },
     "facebook": {
@@ -2820,7 +2820,7 @@
      "url": "https://www.facebook.com/reel/1110950351954786/",
      "story_id": "1705933977563717",
      "views": 212,
-     "views_checked": "2026-11-30T21:07:55+05:30"
+     "views_checked": "2026-11-30T21:25:48+05:30"
     }
    },
    "variant": {
@@ -2947,7 +2947,7 @@
      "shares": 0,
      "saved": 0,
      "views": 104,
-     "views_checked": "2026-11-30T21:07:50+05:30"
+     "views_checked": "2026-11-30T21:25:45+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -2961,7 +2961,7 @@
      "url": "https://www.facebook.com/reel/2447745896053894/",
      "story_id": "2977924485919112",
      "views": 202,
-     "views_checked": "2026-11-30T21:07:52+05:30"
+     "views_checked": "2026-11-30T21:25:46+05:30"
     }
    },
    "variant": {
@@ -3023,10 +3023,21 @@
    "duplicate_of": null,
    "platforms": {
     "instagram": {
-     "status": "publishing",
+     "status": "posted",
      "attempts": 0,
-     "updated": "2026-11-30T21:05:17+05:30",
-     "container_id": "17960965611259364"
+     "updated": "2026-11-30T21:18:50+05:30",
+     "container_id": "17960966832259364",
+     "at": "2026-11-30T21:18:50+05:30",
+     "day": "2026-11-30",
+     "id": "18097368227282488",
+     "url": "https://www.instagram.com/reel/DgXwzC1g3re/",
+     "reach": 0,
+     "watch_s": 0.0,
+     "skip": 0.0,
+     "shares": 0,
+     "saved": 0,
+     "views": 0,
+     "views_checked": "2026-11-30T21:25:48+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -3039,8 +3050,8 @@
      "id": "1107465138992756",
      "url": "https://www.facebook.com/reel/1107465138992756/",
      "story_id": "1532139405417380",
-     "views": 5,
-     "views_checked": "2026-11-30T21:07:55+05:30"
+     "views": 10,
+     "views_checked": "2026-11-30T21:25:49+05:30"
     }
    },
    "variant": {
@@ -3119,7 +3130,7 @@
      "shares": 0,
      "saved": 0,
      "views": 1,
-     "views_checked": "2026-11-30T21:07:57+05:30"
+     "views_checked": "2026-11-30T21:25:50+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -3133,7 +3144,7 @@
      "url": "https://www.facebook.com/reel/28995809396767682/",
      "story_id": "1712994860575100",
      "views": 0,
-     "views_checked": "2026-11-30T21:07:58+05:30"
+     "views_checked": "2026-11-30T21:25:50+05:30"
     }
    },
    "variant": {
@@ -3212,7 +3223,7 @@
      "shares": 0,
      "saved": 0,
      "views": 122,
-     "views_checked": "2026-11-30T21:07:50+05:30"
+     "views_checked": "2026-11-30T21:25:46+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -3226,7 +3237,7 @@
      "url": "https://www.facebook.com/reel/1886569155854389/",
      "story_id": "1920725095956507",
      "views": 0,
-     "views_checked": "2026-11-30T21:07:52+05:30"
+     "views_checked": "2026-11-30T21:25:47+05:30"
     }
    },
    "variant": {
@@ -3304,7 +3315,7 @@
      "shares": 0,
      "saved": 0,
      "views": 182,
-     "views_checked": "2026-11-30T21:07:51+05:30"
+     "views_checked": "2026-11-30T21:25:46+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -3318,7 +3329,7 @@
      "url": "https://www.facebook.com/reel/2337389017104533/",
      "story_id": "2619426355230640",
      "views": 1,
-     "views_checked": "2026-11-30T21:07:52+05:30"
+     "views_checked": "2026-11-30T21:25:47+05:30"
     }
    },
    "variant": {
@@ -3431,40 +3442,51 @@
     "tags": 3
    },
    "prepared_at": "2026-11-30T18:08:02+05:30"
+  },
+  "dfe68531c2b9b2e691e0e4efd1dff9c5": {
+   "file_id": "1d1ONWanE4WRlOI2oR2WrN4kciNL7iHRn",
+   "name": "Assetsgalaxy (509).mp4",
+   "niche": "gta",
+   "first_seen": "2026-11-30T21:23:33+05:30",
+   "phash": [
+    14254440243082094776,
+    14254439360860579880,
+    14254404258903375972
+   ],
+   "caption": {
+    "ig_caption": "POV: you and your friend finally start the side hustle in Vice City. Would you trust this captain? 🔥\n.\n.\n#gta6 #vicecity #gamingreels",
+    "yt_title": "Selling Whatever You Find in GTA 6! #shorts",
+    "yt_description": "We found the best side hustle in GTA 6! Would you trust this captain on the water?\n\n#gta6 #vicecity #gta6gameplay #gta6reaction #gamingreels",
+    "yt_tags": [
+     "gta6",
+     "vicecity",
+     "gta6gameplay",
+     "gta6reaction",
+     "gamingreels",
+     "ps5",
+     "rockstargames",
+     "gtaonline",
+     "gta",
+     "gaming",
+     "gamingshorts",
+     "shorts"
+    ],
+    "screen_hook": "SELLING WHATEVER YOU FIND",
+    "summary": "A gamer reacts in amusement while playing GTA 6 as two characters discuss selling whatever they find on a boat.",
+    "best_start": 0.0,
+    "source": "gemini-video",
+    "v": 2
+   },
+   "duplicate_of": null,
+   "platforms": {},
+   "variant": {
+    "style": "relatable",
+    "tags": 3
+   },
+   "prepared_at": "2026-11-30T21:25:05+05:30"
   }
  },
  "runs": [
-  {
-   "type": "post",
-   "errors": 0,
-   "rows": [
-    [
-     "aesthetic",
-     "all",
-     "—",
-     "daily limit reached (2)"
-    ],
-    [
-     "gta",
-     "all",
-     "—",
-     "daily limit reached (2)"
-    ],
-    [
-     "horror",
-     "all",
-     "—",
-     "daily limit reached (2)"
-    ],
-    [
-     "horror",
-     "next",
-     "scaryshowcase_reel_8_26_2024_8_49_59 PM3443234642131092416.mp4",
-     "🧠 AI watched it — hook: WHAT DROPPED FROM ABOVE"
-    ]
-   ],
-   "at": "2026-11-28T20:36:11+05:30"
-  },
   {
    "type": "post",
    "errors": 0,
@@ -8751,6 +8773,49 @@
     ]
    ],
    "at": "2026-11-30T21:07:07+05:30"
+  },
+  {
+   "type": "post",
+   "errors": 0,
+   "rows": [
+    [
+     "aesthetic",
+     "all",
+     "—",
+     "daily limit reached (2)"
+    ],
+    [
+     "gta",
+     "instagram",
+     "Assetsgalaxy (498).mp4",
+     "✅ https://www.instagram.com/reel/DgXwzC1g3re/"
+    ],
+    [
+     "gta",
+     "instagram story",
+     "Assetsgalaxy (498).mp4",
+     "⚠️ story failed: video upload to Meta failed: 400 {\"debug_info\":{\"retriable\":false,\"type\":\"Proces"
+    ],
+    [
+     "gta",
+     "facebook",
+     "—",
+     "next slot 10pm"
+    ],
+    [
+     "gta",
+     "next",
+     "Assetsgalaxy (509).mp4",
+     "🧠 AI watched it — hook: SELLING WHATEVER YOU FIND"
+    ],
+    [
+     "horror",
+     "all",
+     "—",
+     "nothing due — next slot 11pm (today: 6pm, 11pm)"
+    ]
+   ],
+   "at": "2026-11-30T21:25:10+05:30"
   }
  ],
  "stock": {
@@ -8760,7 +8825,7 @@
  },
  "inventory": {
   "aesthetic": {
-   "at": "2026-11-30T21:07:12+05:30",
+   "at": "2026-11-30T21:25:18+05:30",
    "in_drive": 2041,
    "inbox": 2027,
    "posted_folder": 13,
@@ -8795,7 +8860,7 @@
    "due_now": false
   },
   "gta": {
-   "at": "2026-11-30T21:07:14+05:30",
+   "at": "2026-11-30T21:25:22+05:30",
    "in_drive": 617,
    "inbox": 603,
    "posted_folder": 14,
@@ -8803,16 +8868,16 @@
    "failed": 0,
    "new": 594,
    "left": {
-    "instagram": 595,
+    "instagram": 594,
     "facebook": 594
    },
    "posted": {
-    "instagram": 13,
+    "instagram": 14,
     "facebook": 14,
     "youtube": 0
    },
    "posted_today": {
-    "instagram": 0,
+    "instagram": 1,
     "facebook": 1,
     "youtube": 0
    },
@@ -8826,11 +8891,11 @@
     20,
     22
    ],
-   "next_hour": 20,
-   "due_now": true
+   "next_hour": 22,
+   "due_now": false
   },
   "horror": {
-   "at": "2026-11-30T21:07:17+05:30",
+   "at": "2026-11-30T21:25:25+05:30",
    "in_drive": 866,
    "inbox": 855,
    "posted_folder": 11,
