@@ -319,6 +319,47 @@
     "views": 0,
     "posts": 0
    }
+  },
+  "2026-12-02": {
+   "aesthetic/instagram": {
+    "followers": 2,
+    "posts": 23,
+    "username": "bliss_nglow"
+   },
+   "aesthetic/facebook": {
+    "followers": 0
+   },
+   "aesthetic/youtube": {
+    "followers": 1,
+    "views": 10,
+    "posts": 0
+   },
+   "gta/instagram": {
+    "followers": 7,
+    "posts": 18,
+    "username": "wanted_level_yts"
+   },
+   "gta/facebook": {
+    "followers": 0
+   },
+   "gta/youtube": {
+    "followers": 0,
+    "views": 0,
+    "posts": 0
+   },
+   "horror/instagram": {
+    "followers": 2,
+    "posts": 14,
+    "username": "darrdiaries_yts"
+   },
+   "horror/facebook": {
+    "followers": 153
+   },
+   "horror/youtube": {
+    "followers": 2,
+    "views": 0,
+    "posts": 0
+   }
   }
  },
  "latest": {
@@ -326,7 +367,7 @@
    "followers": 2,
    "posts": 23,
    "username": "bliss_nglow",
-   "at": "2026-12-01T23:47:36+05:30",
+   "at": "2026-12-02T00:02:25+05:30",
    "ok": true
   },
   "aesthetic/youtube": {
@@ -335,14 +376,14 @@
    "videos": 0,
    "handle": "@blissnglowshorts",
    "title": "Bliss N Glow",
-   "at": "2026-12-01T23:47:39+05:30",
+   "at": "2026-12-02T00:02:30+05:30",
    "ok": true
   },
   "gta/instagram": {
    "followers": 7,
    "posts": 18,
    "username": "wanted_level_yts",
-   "at": "2026-12-01T23:47:42+05:30",
+   "at": "2026-12-02T00:02:34+05:30",
    "ok": true
   },
   "gta/youtube": {
@@ -351,7 +392,7 @@
    "videos": 0,
    "handle": "@wantedlevel-yts",
    "title": "Wanted Level",
-   "at": "2026-12-01T23:47:46+05:30",
+   "at": "2026-12-02T00:02:37+05:30",
    "ok": true
   },
   "horror/youtube": {
@@ -360,35 +401,35 @@
    "videos": 0,
    "handle": "@darrdiaries-yts",
    "title": "Darr Diaries",
-   "at": "2026-12-01T23:47:53+05:30",
+   "at": "2026-12-02T00:02:48+05:30",
    "ok": true
   },
   "aesthetic/facebook": {
    "followers": 0,
    "name": "Bliss N Glow",
    "url": "https://www.facebook.com/1363246033549819",
-   "at": "2026-12-01T23:47:39+05:30",
+   "at": "2026-12-02T00:02:29+05:30",
    "ok": true
   },
   "gta/facebook": {
    "followers": 0,
    "name": "Wanted Level",
    "url": "https://www.facebook.com/1381962041676039",
-   "at": "2026-12-01T23:47:45+05:30",
+   "at": "2026-12-02T00:02:37+05:30",
    "ok": true
   },
   "horror/instagram": {
    "followers": 2,
    "posts": 14,
    "username": "darrdiaries_yts",
-   "at": "2026-12-01T23:47:49+05:30",
+   "at": "2026-12-02T00:02:41+05:30",
    "ok": true
   },
   "horror/facebook": {
    "followers": 153,
    "name": "Darr Diaries",
    "url": "https://www.facebook.com/728218937273915",
-   "at": "2026-12-01T23:47:52+05:30",
+   "at": "2026-12-02T00:02:47+05:30",
    "ok": true
   }
  },
@@ -399,7 +440,7 @@
     "at": "2026-12-01T15:38:13+0000",
     "likes": 1,
     "comments": 0,
-    "views": 11,
+    "views": 12,
     "caption": "POV: stepping outside like you own the world today ✨🤍\nWho else loves a long coat"
    },
    {
@@ -498,7 +539,7 @@
     "at": "2026-12-01T12:35:54+0000",
     "likes": 0,
     "comments": 0,
-    "views": 135,
+    "views": 136,
     "caption": "POV: You boot up GTA 6 and your main mission is keeping Lucia happy. 💀\nSimping a"
    },
    {
@@ -890,7 +931,7 @@
    {
     "url": "https://www.facebook.com/reel/1619090063350960/",
     "at": "2026-12-01T16:36:21+0000",
-    "views": 25,
+    "views": 36,
     "likes": null,
     "comments": null,
     "caption": "My hands were shaking while recording this from my window.\nWould you stay and wa"
@@ -985,5 +1026,5 @@
    }
   ]
  },
- "updated": "2026-12-01T23:47:53+05:30"
+ "updated": "2026-12-02T00:02:48+05:30"
 }
