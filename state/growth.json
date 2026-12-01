@@ -128,9 +128,9 @@
      "mean": -0.023
     },
     "23": {
-     "n": 3,
-     "sum": -0.047,
-     "mean": -0.016
+     "n": 4,
+     "sum": 5.281,
+     "mean": 1.32
     },
     "17": {
      "n": 2,
@@ -160,9 +160,9 @@
      "mean": 0.122
     },
     "question": {
-     "n": 7,
-     "sum": 8.249,
-     "mean": 1.178
+     "n": 8,
+     "sum": 13.577,
+     "mean": 1.697
     },
     "curiosity": {
      "n": 2,
@@ -187,9 +187,9 @@
      "mean": -0.267
     },
     "3": {
-     "n": 7,
-     "sum": 8.751,
-     "mean": 1.25
+     "n": 8,
+     "sum": 14.079,
+     "mean": 1.76
     }
    }
   },
@@ -397,7 +397,7 @@
  },
  "leaders": {
   "aesthetic": {
-   "hour": "15",
+   "hour": "23",
    "tags": "3",
    "style": "question"
   },
@@ -564,6 +564,10 @@
   {
    "at": "2026-12-01T20:04:52+05:30",
    "text": "gta: best style is now **relatable** (score +2.77, 4 posts) — was story"
+  },
+  {
+   "at": "2026-12-01T23:18:04+05:30",
+   "text": "aesthetic: best hour is now **11pm** (score +1.32, 4 posts) — was 3pm"
   }
  ],
  "daily": {
