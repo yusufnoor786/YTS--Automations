@@ -216,9 +216,9 @@
      "mean": 0.983
     },
     "10": {
-     "n": 2,
+     "n": 3,
      "sum": -4.779,
-     "mean": -2.39
+     "mean": -1.593
     },
     "13": {
      "n": 2,
@@ -253,7 +253,7 @@
      "mean": 2.771
     },
     "trend": {
-     "n": 2,
+     "n": 3,
      "sum": 0.0,
      "mean": 0.0
     }
@@ -270,9 +270,9 @@
      "mean": 0.465
     },
     "6": {
-     "n": 4,
+     "n": 5,
      "sum": -3.259,
-     "mean": -0.815
+     "mean": -0.652
     },
     "10": {
      "n": 6,
@@ -383,7 +383,7 @@
   },
   "gta": {
    "tags": "3",
-   "style": "story",
+   "style": "trend",
    "hour": "19"
   },
   "horror": {
@@ -528,6 +528,10 @@
   {
    "at": "2026-11-30T19:48:19+05:30",
    "text": "gta: best tags is now **3 hashtags** (score +1.70, 3 posts) — was 5 hashtags"
+  },
+  {
+   "at": "2026-12-01T10:18:01+05:30",
+   "text": "gta: best style is now **trend** (score +0.00, 3 posts) — was story"
   }
  ],
  "daily": {
