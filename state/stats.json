@@ -282,7 +282,7 @@
   "2026-12-01": {
    "aesthetic/instagram": {
     "followers": 2,
-    "posts": 22,
+    "posts": 23,
     "username": "bliss_nglow"
    },
    "aesthetic/facebook": {
@@ -324,9 +324,9 @@
  "latest": {
   "aesthetic/instagram": {
    "followers": 2,
-   "posts": 22,
+   "posts": 23,
    "username": "bliss_nglow",
-   "at": "2026-12-01T20:47:57+05:30",
+   "at": "2026-12-01T21:11:02+05:30",
    "ok": true
   },
   "aesthetic/youtube": {
@@ -335,14 +335,14 @@
    "videos": 0,
    "handle": "@blissnglowshorts",
    "title": "Bliss N Glow",
-   "at": "2026-12-01T20:47:59+05:30",
+   "at": "2026-12-01T21:11:05+05:30",
    "ok": true
   },
   "gta/instagram": {
    "followers": 7,
    "posts": 18,
    "username": "wanted_level_yts",
-   "at": "2026-12-01T20:48:02+05:30",
+   "at": "2026-12-01T21:11:09+05:30",
    "ok": true
   },
   "gta/youtube": {
@@ -351,7 +351,7 @@
    "videos": 0,
    "handle": "@wantedlevel-yts",
    "title": "Wanted Level",
-   "at": "2026-12-01T20:48:05+05:30",
+   "at": "2026-12-01T21:11:13+05:30",
    "ok": true
   },
   "horror/youtube": {
@@ -360,46 +360,54 @@
    "videos": 0,
    "handle": "@darrdiaries-yts",
    "title": "Darr Diaries",
-   "at": "2026-12-01T20:48:10+05:30",
+   "at": "2026-12-01T21:11:22+05:30",
    "ok": true
   },
   "aesthetic/facebook": {
    "followers": 0,
    "name": "Bliss N Glow",
    "url": "https://www.facebook.com/1363246033549819",
-   "at": "2026-12-01T20:47:59+05:30",
+   "at": "2026-12-01T21:11:05+05:30",
    "ok": true
   },
   "gta/facebook": {
    "followers": 0,
    "name": "Wanted Level",
    "url": "https://www.facebook.com/1381962041676039",
-   "at": "2026-12-01T20:48:04+05:30",
+   "at": "2026-12-01T21:11:13+05:30",
    "ok": true
   },
   "horror/instagram": {
    "followers": 2,
    "posts": 13,
    "username": "darrdiaries_yts",
-   "at": "2026-12-01T20:48:07+05:30",
+   "at": "2026-12-01T21:11:17+05:30",
    "ok": true
   },
   "horror/facebook": {
    "followers": 153,
    "name": "Darr Diaries",
    "url": "https://www.facebook.com/728218937273915",
-   "at": "2026-12-01T20:48:10+05:30",
+   "at": "2026-12-01T21:11:22+05:30",
    "ok": true
   }
  },
  "recent": {
   "aesthetic/instagram": [
    {
+    "url": "https://www.instagram.com/reel/DgaUZXNoXpl/",
+    "at": "2026-12-01T15:38:13+0000",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "caption": "POV: stepping outside like you own the world today ✨🤍\nWho else loves a long coat"
+   },
+   {
     "url": "https://www.instagram.com/reel/DgZ_KkSICKz/",
     "at": "2026-12-01T12:32:41+0000",
     "likes": 0,
     "comments": 0,
-    "views": 102,
+    "views": 103,
     "caption": "Soft steps and winter layers. ✨🤍\n\nWhat is your go-to jacket for cold days?\n.\n.\n#"
    },
    {
@@ -481,14 +489,6 @@
     "comments": 0,
     "views": 188,
     "caption": "Stepping out into the crisp autumn breeze in my favorite neutral layers. 🧥✨\nWhat"
-   },
-   {
-    "url": "https://www.instagram.com/reel/DgJ5YAmzaq2/",
-    "at": "2026-11-25T06:34:14+0000",
-    "likes": 0,
-    "comments": 0,
-    "views": 137,
-    "caption": "City strolls and quiet moments ✨🤍\n\nWhere is your favorite place to unwind?\n.\n.\n#"
    }
   ],
   "aesthetic/youtube": [],
@@ -594,6 +594,14 @@
   "horror/youtube": [],
   "aesthetic/facebook": [
    {
+    "url": "https://www.facebook.com/reel/1511347027518461/",
+    "at": "2026-12-01T15:38:59+0000",
+    "views": 0,
+    "likes": null,
+    "comments": null,
+    "caption": "POV: stepping outside like you own the world today ✨🤍\nWho else loves a long coat"
+   },
+   {
     "url": "https://www.facebook.com/reel/2331535177634464/",
     "at": "2026-12-01T12:33:24+0000",
     "views": 0,
@@ -680,14 +688,6 @@
     "likes": null,
     "comments": null,
     "caption": "Stepping out into the crisp autumn breeze in my favorite neutral layers. 🧥✨\nWhat"
-   },
-   {
-    "url": "https://www.facebook.com/reel/1016203678196081/",
-    "at": "2026-11-25T06:34:25+0000",
-    "views": 0,
-    "likes": null,
-    "comments": null,
-    "caption": "City strolls and quiet moments ✨🤍\n\nWhere is your favorite place to unwind?\n.\n.\n#"
    }
   ],
   "gta/facebook": [
@@ -985,5 +985,5 @@
    }
   ]
  },
- "updated": "2026-12-01T20:48:10+05:30"
+ "updated": "2026-12-01T21:11:22+05:30"
 }
