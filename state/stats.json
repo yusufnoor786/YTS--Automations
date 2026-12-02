@@ -349,7 +349,7 @@
    },
    "horror/instagram": {
     "followers": 2,
-    "posts": 15,
+    "posts": 16,
     "username": "darrdiaries_yts"
    },
    "horror/facebook": {
@@ -367,7 +367,7 @@
    "followers": 2,
    "posts": 25,
    "username": "bliss_nglow",
-   "at": "2026-12-02T22:47:27+05:30",
+   "at": "2026-12-02T23:10:21+05:30",
    "ok": true
   },
   "aesthetic/youtube": {
@@ -376,14 +376,14 @@
    "videos": 0,
    "handle": "@blissnglowshorts",
    "title": "Bliss N Glow",
-   "at": "2026-12-02T22:47:30+05:30",
+   "at": "2026-12-02T23:10:24+05:30",
    "ok": true
   },
   "gta/instagram": {
    "followers": 7,
    "posts": 20,
    "username": "wanted_level_yts",
-   "at": "2026-12-02T22:47:33+05:30",
+   "at": "2026-12-02T23:10:28+05:30",
    "ok": true
   },
   "gta/youtube": {
@@ -392,7 +392,7 @@
    "videos": 0,
    "handle": "@wantedlevel-yts",
    "title": "Wanted Level",
-   "at": "2026-12-02T22:47:37+05:30",
+   "at": "2026-12-02T23:10:30+05:30",
    "ok": true
   },
   "horror/youtube": {
@@ -401,35 +401,35 @@
    "videos": 0,
    "handle": "@darrdiaries-yts",
    "title": "Darr Diaries",
-   "at": "2026-12-02T22:47:46+05:30",
+   "at": "2026-12-02T23:10:36+05:30",
    "ok": true
   },
   "aesthetic/facebook": {
    "followers": 0,
    "name": "Bliss N Glow",
    "url": "https://www.facebook.com/1363246033549819",
-   "at": "2026-12-02T22:47:30+05:30",
+   "at": "2026-12-02T23:10:24+05:30",
    "ok": true
   },
   "gta/facebook": {
    "followers": 0,
    "name": "Wanted Level",
    "url": "https://www.facebook.com/1381962041676039",
-   "at": "2026-12-02T22:47:37+05:30",
+   "at": "2026-12-02T23:10:30+05:30",
    "ok": true
   },
   "horror/instagram": {
    "followers": 2,
-   "posts": 15,
+   "posts": 16,
    "username": "darrdiaries_yts",
-   "at": "2026-12-02T22:47:42+05:30",
+   "at": "2026-12-02T23:10:33+05:30",
    "ok": true
   },
   "horror/facebook": {
    "followers": 153,
    "name": "Darr Diaries",
    "url": "https://www.facebook.com/728218937273915",
-   "at": "2026-12-02T22:47:45+05:30",
+   "at": "2026-12-02T23:10:35+05:30",
    "ok": true
   }
  },
@@ -440,7 +440,7 @@
     "at": "2026-12-02T12:32:42+0000",
     "likes": 0,
     "comments": 0,
-    "views": 30,
+    "views": 34,
     "caption": "Slow days are my favorite kind of luxury. 🤍✨\nWhere are we eating this weekend?\n."
    },
    {
@@ -831,6 +831,14 @@
   ],
   "horror/instagram": [
    {
+    "url": "https://www.instagram.com/reel/DgdGWN3qODL/",
+    "at": "2026-12-02T17:33:09+0000",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "caption": "Trapped with nowhere to run. 👻\nWould you survive this ride?\n.\n.\n#hindihorror #bh"
+   },
+   {
     "url": "https://www.instagram.com/reel/DgbhOuKve7e/",
     "at": "2026-12-02T02:49:35+0000",
     "likes": 0,
@@ -917,17 +925,17 @@
     "comments": 0,
     "views": 2,
     "caption": "Woh cheez insaan bilkul nahi hai... 🕯️\nWould you survive a night alone with it?\n"
-   },
-   {
-    "url": "https://www.instagram.com/reel/DgNclMPK1vS/",
-    "at": "2026-11-26T15:39:39+0000",
-    "likes": 2,
-    "comments": 0,
-    "views": 171,
-    "caption": "Never look back in the dark 🕯️\nSomething is watching from the shadows.\nWould you"
    }
   ],
   "horror/facebook": [
+   {
+    "url": "https://www.facebook.com/reel/1836386167407907/",
+    "at": "2026-12-02T17:38:02+0000",
+    "views": 0,
+    "likes": null,
+    "comments": null,
+    "caption": "Trapped with nowhere to run. 👻\nWould you survive this ride?\n.\n.\n#hindihorror #bh"
+   },
    {
     "url": "https://www.facebook.com/reel/1792347145357825/",
     "at": "2026-12-02T02:36:57+0000",
@@ -1015,16 +1023,8 @@
     "likes": null,
     "comments": null,
     "caption": "Woh cheez insaan bilkul nahi hai... 🕯️\nWould you survive a night alone with it?\n"
-   },
-   {
-    "url": "https://www.facebook.com/reel/2185157155419540/",
-    "at": "2026-11-26T15:39:47+0000",
-    "views": 0,
-    "likes": null,
-    "comments": null,
-    "caption": "Never look back in the dark 🕯️\nSomething is watching from the shadows.\nWould you"
    }
   ]
  },
- "updated": "2026-12-02T22:47:46+05:30"
+ "updated": "2026-12-02T23:10:36+05:30"
 }
