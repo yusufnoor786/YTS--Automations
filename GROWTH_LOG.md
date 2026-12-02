@@ -124,3 +124,7 @@ Details: [TRENDS.md](TRENDS.md)
 - 2026-12-01: gta: best style is now **story** (score +0.08, 4 posts) — was trend
 - 2026-12-01: horror: best tags is now **5 hashtags** (score +1.04, 4 posts) — was 10 hashtags
 - 2026-12-01: gta: best style is now **relatable** (score +2.77, 4 posts) — was story
+
+### 2026-12-02 — niche research
+aesthetic: Ultra-short clips between 6 and 11 seconds set to slowed aesthetic audio are driving massive reach, led by relatable glow-up and comfort the; gta: Short, humorous gameplay moments combined with relatable consumer struggles like buying a PS5 are dominating the algorithm right now. Fast-p; horror: Short, punchy Hinglish horror stories featuring uncanny family encounters or familiar settings are dominating views in India right now. Comb Applied automatically: aesthetic: hashtag pool updated → #aestheticreels #thatgirl #softlife #glowup #cozyhome #selfcare; aesthetic: new 'trend' caption style → Relatable Softness: Blend a gentle micro-affirmation with relatable self-care comfort in two airy, poetic sentences.; gta: hashtag pool updated → #gta6 #gtavi #gamingreels #vicecity #rockstargames #gtaonline; gta: new 'trend' caption style → ChaosHype: Write punchy, gamer-slang captions that start with a chaotic scenario and end by asking the chat a w; horror: hashtag pool updated → #bhoot #horror #bhootwala #darr #hindihorror #ghoststories; horror: new 'trend' caption style → Cliffhanger Dread: End every video description with a chilling question that forces viewers to comment whether they wou
+Details: [TRENDS.md](TRENDS.md)
