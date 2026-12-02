@@ -323,7 +323,7 @@
   "2026-12-02": {
    "aesthetic/instagram": {
     "followers": 2,
-    "posts": 23,
+    "posts": 24,
     "username": "bliss_nglow"
    },
    "aesthetic/facebook": {
@@ -365,9 +365,9 @@
  "latest": {
   "aesthetic/instagram": {
    "followers": 2,
-   "posts": 23,
+   "posts": 24,
    "username": "bliss_nglow",
-   "at": "2026-12-02T09:47:39+05:30",
+   "at": "2026-12-02T10:05:21+05:30",
    "ok": true
   },
   "aesthetic/youtube": {
@@ -376,14 +376,14 @@
    "videos": 0,
    "handle": "@blissnglowshorts",
    "title": "Bliss N Glow",
-   "at": "2026-12-02T09:47:45+05:30",
+   "at": "2026-12-02T10:05:23+05:30",
    "ok": true
   },
   "gta/instagram": {
    "followers": 7,
    "posts": 18,
    "username": "wanted_level_yts",
-   "at": "2026-12-02T09:47:48+05:30",
+   "at": "2026-12-02T10:05:26+05:30",
    "ok": true
   },
   "gta/youtube": {
@@ -392,7 +392,7 @@
    "videos": 0,
    "handle": "@wantedlevel-yts",
    "title": "Wanted Level",
-   "at": "2026-12-02T09:47:53+05:30",
+   "at": "2026-12-02T10:05:29+05:30",
    "ok": true
   },
   "horror/youtube": {
@@ -401,46 +401,54 @@
    "videos": 0,
    "handle": "@darrdiaries-yts",
    "title": "Darr Diaries",
-   "at": "2026-12-02T09:48:00+05:30",
+   "at": "2026-12-02T10:05:34+05:30",
    "ok": true
   },
   "aesthetic/facebook": {
    "followers": 0,
    "name": "Bliss N Glow",
    "url": "https://www.facebook.com/1363246033549819",
-   "at": "2026-12-02T09:47:45+05:30",
+   "at": "2026-12-02T10:05:23+05:30",
    "ok": true
   },
   "gta/facebook": {
    "followers": 0,
    "name": "Wanted Level",
    "url": "https://www.facebook.com/1381962041676039",
-   "at": "2026-12-02T09:47:52+05:30",
+   "at": "2026-12-02T10:05:28+05:30",
    "ok": true
   },
   "horror/instagram": {
    "followers": 2,
    "posts": 15,
    "username": "darrdiaries_yts",
-   "at": "2026-12-02T09:47:56+05:30",
+   "at": "2026-12-02T10:05:31+05:30",
    "ok": true
   },
   "horror/facebook": {
    "followers": 153,
    "name": "Darr Diaries",
    "url": "https://www.facebook.com/728218937273915",
-   "at": "2026-12-02T09:48:00+05:30",
+   "at": "2026-12-02T10:05:34+05:30",
    "ok": true
   }
  },
  "recent": {
   "aesthetic/instagram": [
    {
+    "url": "https://www.instagram.com/reel/DgbtA_8s7cH/",
+    "at": "2026-12-02T04:32:31+0000",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "caption": "Leaving negativity behind in style ✨🤍\nWho else is ready for cozy jacket season?\n"
+   },
+   {
     "url": "https://www.instagram.com/reel/DgaUZXNoXpl/",
     "at": "2026-12-01T15:38:13+0000",
     "likes": 1,
     "comments": 0,
-    "views": 33,
+    "views": 34,
     "caption": "POV: stepping outside like you own the world today ✨🤍\nWho else loves a long coat"
    },
    {
@@ -522,14 +530,6 @@
     "comments": 0,
     "views": 7,
     "caption": "Glowing skin is a gentle reminder to pause and care for yourself today ✨🤍 What i"
-   },
-   {
-    "url": "https://www.instagram.com/reel/DgMysqQPa_e/",
-    "at": "2026-11-26T09:33:24+0000",
-    "likes": 1,
-    "comments": 0,
-    "views": 188,
-    "caption": "Stepping out into the crisp autumn breeze in my favorite neutral layers. 🧥✨\nWhat"
    }
   ],
   "aesthetic/youtube": [],
@@ -635,6 +635,14 @@
   "horror/youtube": [],
   "aesthetic/facebook": [
    {
+    "url": "https://www.facebook.com/reel/1004741652695250/",
+    "at": "2026-12-02T04:33:10+0000",
+    "views": 0,
+    "likes": null,
+    "comments": null,
+    "caption": "Leaving negativity behind in style ✨🤍\nWho else is ready for cozy jacket season?\n"
+   },
+   {
     "url": "https://www.facebook.com/reel/1511347027518461/",
     "at": "2026-12-01T15:38:59+0000",
     "views": 0,
@@ -721,14 +729,6 @@
     "likes": null,
     "comments": null,
     "caption": "Glowing skin is a gentle reminder to pause and care for yourself today ✨🤍 What i"
-   },
-   {
-    "url": "https://www.facebook.com/reel/1170263182601113/",
-    "at": "2026-11-26T09:33:36+0000",
-    "views": 0,
-    "likes": null,
-    "comments": null,
-    "caption": "Stepping out into the crisp autumn breeze in my favorite neutral layers. 🧥✨\nWhat"
    }
   ],
   "gta/facebook": [
@@ -939,7 +939,7 @@
    {
     "url": "https://www.facebook.com/reel/1619090063350960/",
     "at": "2026-12-01T16:36:21+0000",
-    "views": 170,
+    "views": 173,
     "likes": null,
     "comments": null,
     "caption": "My hands were shaking while recording this from my window.\nWould you stay and wa"
@@ -1026,5 +1026,5 @@
    }
   ]
  },
- "updated": "2026-12-02T09:48:00+05:30"
+ "updated": "2026-12-02T10:05:34+05:30"
 }
