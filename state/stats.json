@@ -349,7 +349,7 @@
    },
    "horror/instagram": {
     "followers": 2,
-    "posts": 14,
+    "posts": 15,
     "username": "darrdiaries_yts"
    },
    "horror/facebook": {
@@ -367,7 +367,7 @@
    "followers": 2,
    "posts": 23,
    "username": "bliss_nglow",
-   "at": "2026-12-02T08:08:23+05:30",
+   "at": "2026-12-02T08:23:16+05:30",
    "ok": true
   },
   "aesthetic/youtube": {
@@ -376,14 +376,14 @@
    "videos": 0,
    "handle": "@blissnglowshorts",
    "title": "Bliss N Glow",
-   "at": "2026-12-02T08:08:26+05:30",
+   "at": "2026-12-02T08:23:20+05:30",
    "ok": true
   },
   "gta/instagram": {
    "followers": 7,
    "posts": 18,
    "username": "wanted_level_yts",
-   "at": "2026-12-02T08:08:28+05:30",
+   "at": "2026-12-02T08:23:25+05:30",
    "ok": true
   },
   "gta/youtube": {
@@ -392,7 +392,7 @@
    "videos": 0,
    "handle": "@wantedlevel-yts",
    "title": "Wanted Level",
-   "at": "2026-12-02T08:08:31+05:30",
+   "at": "2026-12-02T08:23:30+05:30",
    "ok": true
   },
   "horror/youtube": {
@@ -401,35 +401,35 @@
    "videos": 0,
    "handle": "@darrdiaries-yts",
    "title": "Darr Diaries",
-   "at": "2026-12-02T08:08:37+05:30",
+   "at": "2026-12-02T08:23:38+05:30",
    "ok": true
   },
   "aesthetic/facebook": {
    "followers": 0,
    "name": "Bliss N Glow",
    "url": "https://www.facebook.com/1363246033549819",
-   "at": "2026-12-02T08:08:25+05:30",
+   "at": "2026-12-02T08:23:20+05:30",
    "ok": true
   },
   "gta/facebook": {
    "followers": 0,
    "name": "Wanted Level",
    "url": "https://www.facebook.com/1381962041676039",
-   "at": "2026-12-02T08:08:31+05:30",
+   "at": "2026-12-02T08:23:29+05:30",
    "ok": true
   },
   "horror/instagram": {
    "followers": 2,
-   "posts": 14,
+   "posts": 15,
    "username": "darrdiaries_yts",
-   "at": "2026-12-02T08:08:34+05:30",
+   "at": "2026-12-02T08:23:34+05:30",
    "ok": true
   },
   "horror/facebook": {
    "followers": 153,
    "name": "Darr Diaries",
    "url": "https://www.facebook.com/728218937273915",
-   "at": "2026-12-02T08:08:36+05:30",
+   "at": "2026-12-02T08:23:37+05:30",
    "ok": true
   }
  },
@@ -831,6 +831,14 @@
   ],
   "horror/instagram": [
    {
+    "url": "https://www.instagram.com/reel/DgbhOuKve7e/",
+    "at": "2026-12-02T02:49:35+0000",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "caption": "She was too terrified to leave the ground... until the bear pushed her off. Woul"
+   },
+   {
     "url": "https://www.instagram.com/reel/Dgaa17-hzVA/",
     "at": "2026-12-01T16:34:29+0000",
     "likes": 0,
@@ -917,14 +925,6 @@
     "comments": 0,
     "views": 171,
     "caption": "Never look back in the dark 🕯️\nSomething is watching from the shadows.\nWould you"
-   },
-   {
-    "url": "https://www.instagram.com/reel/DgNAnTcAjGe/",
-    "at": "2026-11-26T11:35:12+0000",
-    "likes": 0,
-    "comments": 0,
-    "views": 2,
-    "caption": "Wait for what turns around… 🕯️\nWould you survive this dark night alone? 😱\n.\n.\n#g"
    }
   ],
   "horror/facebook": [
@@ -939,7 +939,7 @@
    {
     "url": "https://www.facebook.com/reel/1619090063350960/",
     "at": "2026-12-01T16:36:21+0000",
-    "views": 142,
+    "views": 143,
     "likes": null,
     "comments": null,
     "caption": "My hands were shaking while recording this from my window.\nWould you stay and wa"
@@ -1026,5 +1026,5 @@
    }
   ]
  },
- "updated": "2026-12-02T08:08:37+05:30"
+ "updated": "2026-12-02T08:23:38+05:30"
 }
