@@ -367,7 +367,7 @@
    "followers": 2,
    "posts": 24,
    "username": "bliss_nglow",
-   "at": "2026-12-02T15:09:12+05:30",
+   "at": "2026-12-02T15:22:26+05:30",
    "ok": true
   },
   "aesthetic/youtube": {
@@ -376,14 +376,15 @@
    "videos": 0,
    "handle": "@blissnglowshorts",
    "title": "Bliss N Glow",
-   "at": "2026-12-02T15:09:15+05:30",
-   "ok": true
+   "at": "2026-12-02T15:22:59+05:30",
+   "ok": false,
+   "error": "<HttpError 503 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=snippet%2Cstatistics%2CcontentDetails&mine=true&alt=json returned \"The service is currently unavailable.\". Detail"
   },
   "gta/instagram": {
    "followers": 7,
    "posts": 18,
    "username": "wanted_level_yts",
-   "at": "2026-12-02T15:09:17+05:30",
+   "at": "2026-12-02T15:23:02+05:30",
    "ok": true
   },
   "gta/youtube": {
@@ -392,7 +393,7 @@
    "videos": 0,
    "handle": "@wantedlevel-yts",
    "title": "Wanted Level",
-   "at": "2026-12-02T15:09:19+05:30",
+   "at": "2026-12-02T15:23:05+05:30",
    "ok": true
   },
   "horror/youtube": {
@@ -401,35 +402,35 @@
    "videos": 0,
    "handle": "@darrdiaries-yts",
    "title": "Darr Diaries",
-   "at": "2026-12-02T15:09:24+05:30",
+   "at": "2026-12-02T15:23:10+05:30",
    "ok": true
   },
   "aesthetic/facebook": {
    "followers": 0,
    "name": "Bliss N Glow",
    "url": "https://www.facebook.com/1363246033549819",
-   "at": "2026-12-02T15:09:14+05:30",
+   "at": "2026-12-02T15:22:29+05:30",
    "ok": true
   },
   "gta/facebook": {
    "followers": 0,
    "name": "Wanted Level",
    "url": "https://www.facebook.com/1381962041676039",
-   "at": "2026-12-02T15:09:19+05:30",
+   "at": "2026-12-02T15:23:05+05:30",
    "ok": true
   },
   "horror/instagram": {
    "followers": 2,
    "posts": 15,
    "username": "darrdiaries_yts",
-   "at": "2026-12-02T15:09:22+05:30",
+   "at": "2026-12-02T15:23:07+05:30",
    "ok": true
   },
   "horror/facebook": {
    "followers": 153,
    "name": "Darr Diaries",
    "url": "https://www.facebook.com/728218937273915",
-   "at": "2026-12-02T15:09:24+05:30",
+   "at": "2026-12-02T15:23:10+05:30",
    "ok": true
   }
  },
@@ -637,7 +638,7 @@
    {
     "url": "https://www.facebook.com/reel/1004741652695250/",
     "at": "2026-12-02T04:33:10+0000",
-    "views": 109,
+    "views": 112,
     "likes": null,
     "comments": null,
     "caption": "Leaving negativity behind in style ✨🤍\nWho else is ready for cozy jacket season?\n"
@@ -1026,5 +1027,5 @@
    }
   ]
  },
- "updated": "2026-12-02T15:09:24+05:30"
+ "updated": "2026-12-02T15:23:10+05:30"
 }
