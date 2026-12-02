@@ -347,6 +347,11 @@
      "n": 2,
      "sum": 2.197,
      "mean": 1.099
+    },
+    "18": {
+     "n": 2,
+     "sum": -0.405,
+     "mean": -0.203
     }
    },
    "style": {
@@ -376,9 +381,9 @@
      "mean": 1.041
     },
     "trend": {
-     "n": 4,
-     "sum": 3.584,
-     "mean": 0.896
+     "n": 6,
+     "sum": 3.178,
+     "mean": 0.53
     }
    },
    "tags": {
@@ -398,9 +403,9 @@
      "mean": 0.766
     },
     "5": {
-     "n": 6,
-     "sum": 6.363,
-     "mean": 1.061
+     "n": 8,
+     "sum": 5.958,
+     "mean": 0.745
     }
    }
   }
@@ -417,7 +422,7 @@
    "hour": "19"
   },
   "horror": {
-   "tags": "5",
+   "tags": "10",
    "style": "question",
    "hour": "20"
   }
@@ -602,6 +607,10 @@
   {
    "at": "2026-12-02T06:08:58+05:30",
    "text": "[auto from research] horror: new 'trend' caption style → Cliffhanger Dread: End every video description with a chilling question that forces viewers to comment whether they wou"
+  },
+  {
+   "at": "2026-12-02T18:10:54+05:30",
+   "text": "horror: best tags is now **10 hashtags** (score +0.77, 8 posts) — was 5 hashtags"
   }
  ],
  "daily": {
@@ -727,7 +736,7 @@
     "horror/instagram": 2,
     "horror/facebook": 153
    },
-   "posts": 6
+   "posts": 10
   }
  },
  "last_weekly": "2026-12-01T21:48:04+05:30"
