@@ -1,144 +1,144 @@
-# Niche Trends — updated 2026-12-02
+# Niche Trends — updated 2026-12-03
 
 What is getting views for other creators in each niche (last 7 days, India). The bot uses this to test new hashtags and a new caption style automatically.
 
 
 ## Bliss n Glow — aesthetic girl reels
 
-**In short:** Ultra-short clips between 6 and 11 seconds set to slowed aesthetic audio are driving massive reach, led by relatable glow-up and comfort themes. Viewers are engaging highest with soft-life visuals paired with relatable micro-moments and gentle interactive affirmations.
+**In short:** Short, highly relatable micro-reels under 12 seconds combined with soft aesthetic visuals are driving massive daily views in India. Combining nostalgic or humorous text overlays with dreamy, slowed audio creates the highest engagement.
 
 | top Shorts this week | channel | views/day | length |
 |---|---|---|---|
-| [#relatable 😂 #jumpstyle #aesthetic #shorts](https://youtube.com/shorts/d3scHu6MUwU) | ZentoFun 500K | 4,249,282 | 6s |
-| [Makeup solves everything 😭 #editzzz #mahroaesthetic #shorts ](https://youtube.com/shorts/5HRrJDToLPI) | Mahro Aesthetic | 4,226,332 | 32s |
-| [Flower In A Hurricane – GTA 6 / lyrics / aesthetic / WhatsAp](https://youtube.com/shorts/slMd_WUO7Ew) | LilyChirp | 2,835,840 | 9s |
-| [And you 🤧🤭?? #trending #aestheic #aesthetic #exams #shorts](https://youtube.com/shorts/qDgPDfXKE3E) | Cløudy_verse ♡ | 2,007,809 | 13s |
-| [#relatable 😂 #jumpstyle #aesthetic #shorts](https://youtube.com/shorts/1armuYGEVH4) | ZentoFun 500K | 1,915,425 | 6s |
-| [relatable 😭✨#aesthetic #trending #shorts #fyp #viral #funny ](https://youtube.com/shorts/pqF_au786Cw) | ♡ 𝑮𝒐𝒍𝒅𝒆𝒏 𝑨𝒖𝒓𝒂 ♡ | 1,191,235 | 11s |
+| [Makeup solves everything 😭 #editzzz #mahroaesthetic #shorts ](https://youtube.com/shorts/5HRrJDToLPI) | Mahro Aesthetic | 4,037,808 | 32s |
+| [Flower In A Hurricane – GTA 6 / lyrics / aesthetic / WhatsAp](https://youtube.com/shorts/slMd_WUO7Ew) | LilyChirp | 2,387,224 | 9s |
+| [#relatable 😂 #jumpstyle #aesthetic #shorts](https://youtube.com/shorts/d3scHu6MUwU) | ZentoFun 500K | 2,135,815 | 6s |
+| [#relatable 😂 #jumpstyle #aesthetic #shorts](https://youtube.com/shorts/1armuYGEVH4) | ZentoFun 500K | 1,560,442 | 6s |
+| [And you 🤧🤭?? #trending #aestheic #aesthetic #exams #shorts](https://youtube.com/shorts/qDgPDfXKE3E) | Cløudy_verse ♡ | 951,191 | 13s |
+| [relatable 😭✨#aesthetic #trending #shorts #fyp #viral #funny ](https://youtube.com/shorts/pqF_au786Cw) | ♡ 𝑮𝒐𝒍𝒅𝒆𝒏 𝑨𝒖𝒓𝒂 ♡ | 858,966 | 11s |
 
-**Hot YouTube hashtags:** #shorts #aesthetic #trending #relatable #edit #fypviral #viral #aestheic #capcut #aestheticedits
+**Hot YouTube hashtags:** #shorts #aesthetic #edit #viral #relatable #shortsfeed #capcut #aestheticedits #trending #aestheic
 **Typical length of top Shorts:** 11s
 
 | Instagram hashtag | avg engagement (top posts) | reels share |
 |---|---|---|
-| #aestheticreels | 28,563 | 0% |
-| #thatgirl | 15,272 | 0% |
-| #glowup | 6,383 | 0% |
-| #softlife | 6,215 | 0% |
-| #aesthetic | 2,814 | 0% |
-| #selfcare | 2,762 | 0% |
+| #aestheticreels | 41,706 | 0% |
+| #thatgirl | 15,571 | 0% |
+| #aesthetic | 9,048 | 0% |
+| #softlife | 4,168 | 0% |
+| #glowup | 3,979 | 0% |
+| #selfcare | 2,936 | 0% |
 
-**Instagram — when top posts go out (IST):** 10pm, 7pm, 11pm, 9pm
+**Instagram — when top posts go out (IST):** 10pm, 7pm, 12am, 9pm
 **Instagram — hashtags used by top posts:** about 5
-**Instagram — hashtags that appear with winners:** #fyp #explorepage #explore #selflove #instagood #fypppppppppppppppppppppppppppppppppppppp #viral #aesthetic #selfgrowth #relatable
+**Instagram — hashtags that appear with winners:** #fyp #explore #explorepage #instagood #viral #trending #foryou #wellness #viralreels #fypppppppppppppppppppppppppppppppppppppp
 
 **Instagram — opening lines of the most-liked posts:**
 - Back when life was simple and cartoons were everything — Oggy, Looney Tunes, Beyblade, Luc
+- Drop one "Like" if you like it <3 !! 🤍🌙
 - Life is good (I ordered something online) 🥨🥞🤎🍂🎞️
+- This Is What 32-Year-Olds Looked Like in the 80s.
 - Un amigo que ve todo tu contenido, pero nunca interactúa, es un envidioso.
-- Randommm 
-- Letting the sunlight find me on a quiet afternoon. ☀️
 
-**Applied automatically this week:** extra hashtag count tested: 5; hashtag pool: #aestheticreels #thatgirl #softlife #glowup #cozyhome #selfcare #relatable #selflove
+**Applied automatically this week:** extra hashtag count tested: 5; hashtag pool: #aesthetic #relatable #thatgirl #softlife #glowup #selfcare #aestheticreels #explore
 
 **Content ideas for this week:**
-- Macro aesthetic clips of an evening skincare ritual with glass dropper serum and warm bedside lighting.
-- Making iced matcha latte in soft morning sunlight with white linen curtains blowing in the breeze.
-- Cozy evening setup with a freshly lit vanilla candle, floral teacup, and an open journal.
-- Arranging fresh white peonies into a ceramic vase with a calm, slowed-down melody playing.
-- Unboxing a minimalist aesthetic delivery and styling it on a cozy bedside table.
+- A 9-second clip of pouring matcha on a rainy afternoon with text about romanticizing quiet moments 🍵✨
+- A relatable 11-second edit about ordering online just to feel something 🤎📦
+- A soft-life morning routine montage showing skincare and coffee brewing with a poetic caption 🌸☁️
+- A dreamy aesthetic video highlighting a small comfort win during a stressful exam week 🤍📚
+- A short loop of journaling by candlelight with a gentle self-love reminder ✨🌙
 
 **Hook / title patterns that win:**
-- [Daily ritual] solves everything 🤍✨
-- Life is peaceful (POV: [aesthetic micro-moment]) 🌸
-- Type 'yes' to claim this calm energy into your week ✨
+- Relatable 😭✨ #aesthetic #shorts
+- When you realize peace looks like this 🤍🌸 #shorts
+- And you 🤧🤭?? #relatable #aesthetic #shorts
 
-**Hashtags the bot will test:** #aestheticreels #thatgirl #softlife #glowup #cozyhome #selfcare #relatable #selflove
+**Hashtags the bot will test:** #aesthetic #relatable #thatgirl #softlife #glowup #shorts #selfcare #aestheticreels
 
-**New caption style being tested:** *Relatable Softness* — Blend a gentle micro-affirmation with relatable self-care comfort in two airy, poetic sentences.
+**New caption style being tested:** *Dreamy Relatable* — Write captions that blend soft, poetic self-love affirmations with deeply relatable everyday micro-humor.
 
 ## Wanted Level — GTA 6
 
-**In short:** Short, humorous gameplay moments combined with relatable consumer struggles like buying a PS5 are dominating the algorithm right now. Fast-paced comedy edits under 40 seconds are consistently pulling millions of daily views in the Indian market.
+**In short:** Meme-heavy, relatable family/comedy scenarios combined with Vice City gameplay trends are absolutely dominating short-form views in India. Short, snappy clips under 30 seconds with high engagement hooks drive massive algorithmic traction right now.
 
 | top Shorts this week | channel | views/day | length |
 |---|---|---|---|
-| [#家庭#搞笑#日常#医生#护士#gta #gta6 #shorts](https://youtube.com/shorts/vuZ3XO1i4JU) | 迷彩少女 | 16,421,017 | 24s |
-| [大家帮小狗做下选择。#GTA #GTA6 #shorts](https://youtube.com/shorts/oWINotoafIA) | GTA6 | 9,111,616 | 58s |
-| [#gta  #gta6  #shorts #kpop](https://youtube.com/shorts/nwSqIlnc_tA) | Mu Mu Life Diary | 7,769,658 | 19s |
-| [小狗又选择困难了？#GTA #GTA6 #shorts](https://youtube.com/shorts/4c7nm6-bjlU) | GTA6 | 5,998,035 | 60s |
-| [This is Why GTA 6 Sold 50 Million Copies in Just 7 Days](https://youtube.com/shorts/LFN-GGt4CNw) | TIMMATE | 4,767,301 | 11s |
-| [NickEh30 plays GTA 6! (Final Day)](https://youtube.com/shorts/nWgorYJ7jK0) | Nick Eh 30 Shorts | 4,146,560 | 0s |
+| [大家帮小狗做下选择。#GTA #GTA6 #shorts](https://youtube.com/shorts/oWINotoafIA) | GTA6 | 7,836,041 | 58s |
+| [Spiderman Funny Moments #5 #gtav #spiderman #gta5  #gta6 #hu](https://youtube.com/shorts/zLGspnl5ivU) | E9 GTA | 6,940,786 | 13s |
+| [#gta  #gta6  #shorts #kpop](https://youtube.com/shorts/nwSqIlnc_tA) | Mu Mu Life Diary | 5,619,102 | 19s |
+| [GTA 6 IN Middle class family #funny #viral #gta6](https://youtube.com/shorts/_-70sXrRh5M) | Yogesh gaming 72 | 5,590,896 | 78s |
+| [GTA 5 vs GTA 6 Can Players Stay Balanced on Unstable Surface](https://youtube.com/shorts/wTqrrx_uRdA) | Outland XVentures | 4,522,375 | 12s |
+| [Gangnam style Trend / VICE CITY / GTA 6 GAMEPLAY#shorts #vir](https://youtube.com/shorts/mJi7FkRUZnY) | Mr Ansari Magic  | 4,255,753 | 13s |
 
-**Hot YouTube hashtags:** #shorts #gta6 #gta #viral #gtavi #funny #comedy #gta6gameplay #grandtheftauto6 #rockstargames
-**Typical length of top Shorts:** 36s
+**Hot YouTube hashtags:** #shorts #gta6 #viral #gta #funny #gtavi #comedy #gaming #gta6gameplay #viralshorts
+**Typical length of top Shorts:** 27s
 
 | Instagram hashtag | avg engagement (top posts) | reels share |
 |---|---|---|
-| #gtaonline | 70,357 | 0% |
-| #gamingreels | 35,068 | 0% |
-| #gta6 | 19,709 | 0% |
-| #gtavi | 9,062 | 0% |
-| #rockstargames | 8,697 | 0% |
-| #vicecity | 5,453 | 0% |
+| #gtaonline | 37,461 | 0% |
+| #gamingreels | 35,006 | 0% |
+| #gta6 | 11,011 | 0% |
+| #gtavi | 6,371 | 0% |
+| #vicecity | 5,326 | 0% |
+| #rockstargames | 5,077 | 0% |
 
-**Instagram — when top posts go out (IST):** 6pm, 6am, 1am, 2am
+**Instagram — when top posts go out (IST):** 10pm, 6pm, 3am, 9pm
 **Instagram — hashtags used by top posts:** about 5
-**Instagram — hashtags that appear with winners:** #gta6 #gtavi #rockstargames #gta #gaming #gta5 #grandtheftauto #vicecity #grandtheftautovi #grandtheftauto6
+**Instagram — hashtags that appear with winners:** #gta6 #rockstargames #gtavi #gta #gaming #grandtheftauto #ps5 #gta5 #gamingnews #fyp
 
 **Instagram — opening lines of the most-liked posts:**
-- Una gran cantidad de jugadores habría comenzado a experimentar con un supuesto exploit que
-- Goodbye GTA 5. Thank you for 13 years of unforgettable memories‼️🥺
 - "Ain’t that fantastic fn" 4️⃣
-- 🧢
 - 7/0 Yaad Hai Na ? 🤣
+- Less than a week until we move onto GTA 6🥺🌴
+- GTA VI was Fun Waiting for GTA VII now 😈
+- Some memories never leave the streets. 🌧️
 
-**Applied automatically this week:** extra hashtag count tested: 5; hashtag pool: #gta6 #gtavi #gamingreels #vicecity #rockstargames #gtaonline #gamingshorts #ps5
+**Applied automatically this week:** extra hashtag count tested: 5; hashtag pool: #gta6 #gamingreels #vicecity #gtaonline #rockstargames #gtavi #gaming #funny
 
 **Content ideas for this week:**
-- POV: You skipped your college semester fee to pre-order the GTA 6 collector's edition on your PS5. Would you do this?
-- Trying to drive normally in Vice City for 10 seconds straight before getting 5-star wanted level. Could you survive this madness?
-- When your broke homie says he'll arrange a PS5 for GTA 6 by tomorrow morning. Would you trust him?
-- The exact moment you realize your potato PC is going to melt the second you launch GTA 6. How are you upgrading?
-- Stealing the most expensive supercar in Vice City just to crash it into a pole 5 seconds later. Would you do this?
+- GTA 6 in a typical Indian middle-class family: Dad walking in while Lucia is doing a heist on 4 stars.
+- Trying the Gangnam Style trend in the streets of Vice City before getting instantly busted by the cops.
+- Ranking the 5 most goofy NPC glitches you'll definitely see on day one of GTA 6.
+- When your broke friend says he'll pre-order the PS5 and GTA 6 collector's edition for you.
+- The exact moment your GTA 6 online gameplay goes completely wrong during a high-speed getaway.
 
 **Hook / title patterns that win:**
-- GTA 6 Gameplay gone wrong 😭😂 #funny #comedy #gta6
-- When you finally plan to buy a PS5 for GTA 6 💀🎮
-- This is why GTA 6 broke the internet in just 7 days 🔥
+- GTA 6 IN [Relatable Situation] 😂🔥
+- Ranking five funniest GTA 6 [Topic] ever moments 🎯
+- Gangnam style Trend | VICE CITY | GTA 6 GAMEPLAY 💀
 
-**Hashtags the bot will test:** #gta6 #gtavi #gamingreels #vicecity #rockstargames #gtaonline #gamingshorts #ps5
+**Hashtags the bot will test:** #gta6 #gamingreels #vicecity #gtaonline #rockstargames #gtavi #gaming #funny
 
-**New caption style being tested:** *ChaosHype* — Write punchy, gamer-slang captions that start with a chaotic scenario and end by asking the chat a wild engagement question.
+**New caption style being tested:** *Hype-Comedy* — Open with an ultra-relatable punchy hook using gamer slang, drop a chaotic gameplay reference, and end by asking a polarizing question to farm comments.
 
 ## Darr Diaries — horror
 
-**In short:** Short, punchy Hinglish horror stories featuring uncanny family encounters or familiar settings are dominating views in India right now. Combining high-retention audio hooks with a cliff-hanger format drives massive comment engagement.
+**In short:** Short, suspenseful Hinglish horror shorts featuring eerie dopplegängers, creepy child entities, and sudden jump scares are dominating views in India. Keeping videos around 30 seconds with a direct survival question at the end maximizes engagement.
 
 | top Shorts this week | channel | views/day | length |
 |---|---|---|---|
-| [Khidki Par Bhi Maa, Bagal Me Bhi Maa / Hindi Horror Story #s](https://youtube.com/shorts/LtNZC4Z6HA8) | Blankstory | 1,310,695 | 41s |
-| [रुद्र का गुदगुदी वाला भूत! #shorts](https://youtube.com/shorts/HkW-C4hPsRI) | AI Kahaniyaan Hindi | 1,214,952 | 36s |
-| [Bhutiya Bell🔕Bhoot Wala👹 #shorts #bhoot #bhootwala #bhootwal](https://youtube.com/shorts/hqR38Su_bO0) | Yellow Helmet | 458,411 | 13s |
-| [Chudel ki kahani 🧟‍♂️#mkstudiovlog #bhoot #ghost #shorts](https://youtube.com/shorts/LUjbICu8OhQ) | Mk Studio Vlog | 359,652 | 35s |
-| [Bhoot Wala Video👹#shorts #bhoot #bhootwala #bhootwalacartoon](https://youtube.com/shorts/jjoSVVkDFPA) | Yellow Helmet | 340,892 | 16s |
-| [😱 औरत के अंदर थी भयानक काली शक्ति! हनुमान जी को भी घर में नह](https://youtube.com/shorts/16jHwqzctXA) | Kush Divine stories  | 302,016 | 117s |
+| [Khidki Par Bhi Maa, Bagal Me Bhi Maa / Hindi Horror Story #s](https://youtube.com/shorts/LtNZC4Z6HA8) | Blankstory | 778,956 | 41s |
+| [Bhutiya Bell🔕Bhoot Wala👹 #shorts #bhoot #bhootwala #bhootwal](https://youtube.com/shorts/hqR38Su_bO0) | Yellow Helmet | 496,256 | 13s |
+| [Chudel ki kahani 🧟‍♂️#mkstudiovlog #bhoot #ghost #shorts](https://youtube.com/shorts/LUjbICu8OhQ) | Mk Studio Vlog | 316,823 | 35s |
+| [A Ghost Baby on Mom’s Bed! 😱👻 #shorts #bhootwala #bhoot  #gh](https://youtube.com/shorts/y8eyarSokLw) | Tofik Factz  | 207,266 | 11s |
+| [पानी वाली चोढ़ेल गई भाई😳😱😳😳#trending #shorts #new #viral #bh](https://youtube.com/shorts/GL6n9AOSqt8) | THE GROUP INDIAN  ARMY.99 | 200,321 | 47s |
+| [Bhoot Wala Shorts👹#shorts #bhoot #bhootwala #bhootwalacartoo](https://youtube.com/shorts/OxVWF6DmpWo) | Yellow Helmet | 188,446 | 13s |
 
-**Hot YouTube hashtags:** #shorts #bhoot #bhootwala #bhootbhoot #cartoon #bhootwalacartoon #ghost #horrorstories #ghoststories #latesttruehorrorstory
-**Typical length of top Shorts:** 32s
+**Hot YouTube hashtags:** #shorts #bhoot #bhootwala #bhootbhoot #cartoon #bhootwalacartoon #ghost #horrorstories #horror #haunted
+**Typical length of top Shorts:** 29s
 
 | Instagram hashtag | avg engagement (top posts) | reels share |
 |---|---|---|
-| #bhoot | 30,812 | 33% |
-| #paranormal | 12,551 | 0% |
-| #horrorstories | 9,011 | 0% |
-| #darr | 6,281 | 43% |
-| #scarystories | 5,412 | 0% |
-| #hindihorror | 1,449 | 7% |
+| #bhoot | 34,010 | 41% |
+| #paranormal | 12,621 | 0% |
+| #horrorstories | 9,046 | 0% |
+| #darr | 6,063 | 43% |
+| #scarystories | 5,154 | 0% |
+| #hindihorror | 1,510 | 7% |
 
-**Instagram — when top posts go out (IST):** 12am, 11pm, 10pm, 9pm
+**Instagram — when top posts go out (IST):** 9pm, 10am, 11pm, 12am
 **Instagram — hashtags used by top posts:** about 5
-**Instagram — hashtags that appear with winners:** #horror #horrorstory #halloween #srk #shahrukhkhan #ghost #ghoststories #bollywood #horrormovies #creepy
+**Instagram — hashtags that appear with winners:** #horror #halloween #ghost #horrorstory #scary #srk #shahrukhkhan #creepy #ghosts #haunted
 
 **Instagram — opening lines of the most-liked posts:**
 - Paid promotion available 💸
@@ -147,20 +147,20 @@ What is getting views for other creators in each niche (last 7 days, India). The
 - Short horror books so intense you will finish them in one sitting. #shorthorror #horrorsto
 - 🫪
 
-**Applied automatically this week:** extra posting hours tested: 11pm; extra hashtag count tested: 5; hashtag pool: #bhoot #horror #bhootwala #darr #hindihorror #ghoststories #scarystories #paranormal
+**Applied automatically this week:** extra hashtag count tested: 5; hashtag pool: #bhoot #bhootwala #horror #ghost #darr #hindihorror #scarystories #paranormal
 
 **Content ideas for this week:**
-- Aisa lagta hai ki aapke room ka fan khud hi band ho gaya, par achanak kisi ke saans lene ki aawaz aati hai... Would you survive?
-- Raat ke 2 baje agar koi aapse ghar ka darwaza kholne ko bole, aur aapki mom kitchen mein ho... toh baahar kaun khada hai?
-- Aap akele mirror ke samne khade ho, lekin reflection 2 second baad move kare toh aap kya karoge?
-- Jab aap phone scroll kar rahe ho aur background mein ek choti bacchi ki hasne ki aawaz aaye... Darr Diaries!
-- Ek aisi jagah jahan GPS khud-b-khud rasta badal deta hai aur purane ghar ki taraf le jata hai...
+- Khidki par raat ko 3 baje aawaz aayi, jab parda hataya toh wahi khud ko khada paya! Would you survive?
+- Aapke room ka fan khud-ba-khud full speed par chalne lage aur kambal koi kheech le, toh kya karoge?
+- Mom ne kitchen se awaz di, par achanak aapne dekhi ki real mom toh so rahi hain. Who was in the kitchen?
+- Ek bacha raat ko aapke darwaze par aake bole 'Mera khilona wapas kardo', lekin aaspas koi bacha nahi tha.
+- Ayna dekh rahe the ki achanak mirror wala reflection aapki baat sunne se mana kar de. Would you run?
 
 **Hook / title patterns that win:**
-- Khidki par bhi [Family Member], bagal me bhi [Family Member] | True Horror Story #shorts
-- Raat ke 2 baje mat dekhna ye Bhoot Wala Video! 👹 #shorts
-- 😱 Aisa kya tha us kamre ke andar? Jise dekh kar rooh kaanp jaye!
+- Room me koi aur bhi tha! 😱 | Hindi Horror Story #shorts
+- Aisa bhoot nahi dekha hoga! 👹 #shorts #bhoot #horror
+- Raat ke 3 baje mat kholna ye darwaza! 💀 #shorts
 
-**Hashtags the bot will test:** #bhoot #horror #bhootwala #darr #hindihorror #ghoststories #scarystories #shorts
+**Hashtags the bot will test:** #shorts #bhoot #bhootwala #horror #ghost #darr #hindihorror #scarystories
 
-**New caption style being tested:** *Cliffhanger Dread* — End every video description with a chilling question that forces viewers to comment whether they would survive the encounter.
+**New caption style being tested:** *Fear-Bait* — End every caption or video hook by challenging the viewer's bravery with an immersive 'Would you survive?' scenario.
