@@ -1,57 +1,22 @@
 {
- "built": "2026-12-03T17:48:21+05:30",
- "last_run": "2026-12-03T17:47:24+05:30",
+ "built": "2026-12-03T18:13:31+05:30",
+ "last_run": "2026-12-03T18:12:47+05:30",
  "inventory": {
   "aesthetic": {
-   "at": "2026-12-03T17:47:29+05:30",
+   "at": "2026-12-03T18:12:53+05:30",
    "in_drive": 2041,
-   "inbox": 2023,
-   "posted_folder": 17,
+   "inbox": 2022,
+   "posted_folder": 18,
    "duplicates": 0,
    "failed": 1,
-   "new": 2023,
+   "new": 2022,
    "left": {
-    "instagram": 2023,
-    "facebook": 2023
+    "instagram": 2022,
+    "facebook": 2022
    },
    "posted": {
-    "instagram": 17,
-    "facebook": 17,
-    "youtube": 0
-   },
-   "posted_today": {
-    "instagram": 0,
-    "facebook": 0,
-    "youtube": 0
-   },
-   "per_day": 2,
-   "active": [
-    "instagram",
-    "facebook"
-   ],
-   "days_left": 1011,
-   "plan_today": [
-    18,
-    21
-   ],
-   "next_hour": 18,
-   "due_now": false
-  },
-  "gta": {
-   "at": "2026-12-03T17:47:31+05:30",
-   "in_drive": 617,
-   "inbox": 597,
-   "posted_folder": 20,
-   "duplicates": 9,
-   "failed": 0,
-   "new": 588,
-   "left": {
-    "instagram": 588,
-    "facebook": 588
-   },
-   "posted": {
-    "instagram": 20,
-    "facebook": 20,
+    "instagram": 18,
+    "facebook": 18,
     "youtube": 0
    },
    "posted_today": {
@@ -64,16 +29,51 @@
     "instagram",
     "facebook"
    ],
-   "days_left": 294,
+   "days_left": 1011,
+   "plan_today": [
+    18,
+    21
+   ],
+   "next_hour": 21,
+   "due_now": false
+  },
+  "gta": {
+   "at": "2026-12-03T18:12:54+05:30",
+   "in_drive": 617,
+   "inbox": 596,
+   "posted_folder": 21,
+   "duplicates": 9,
+   "failed": 0,
+   "new": 587,
+   "left": {
+    "instagram": 587,
+    "facebook": 587
+   },
+   "posted": {
+    "instagram": 21,
+    "facebook": 21,
+    "youtube": 0
+   },
+   "posted_today": {
+    "instagram": 2,
+    "facebook": 2,
+    "youtube": 0
+   },
+   "per_day": 2,
+   "active": [
+    "instagram",
+    "facebook"
+   ],
+   "days_left": 293,
    "plan_today": [
     15,
     18
    ],
-   "next_hour": 18,
+   "next_hour": null,
    "due_now": false
   },
   "horror": {
-   "at": "2026-12-03T17:47:33+05:30",
+   "at": "2026-12-03T18:12:57+05:30",
    "in_drive": 866,
    "inbox": 848,
    "posted_folder": 18,
