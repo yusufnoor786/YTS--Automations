@@ -364,7 +364,7 @@
   "2026-12-03": {
    "aesthetic/instagram": {
     "followers": 2,
-    "posts": 26,
+    "posts": 27,
     "username": "bliss_nglow"
    },
    "aesthetic/facebook": {
@@ -406,9 +406,9 @@
  "latest": {
   "aesthetic/instagram": {
    "followers": 2,
-   "posts": 26,
+   "posts": 27,
    "username": "bliss_nglow",
-   "at": "2026-12-03T20:47:46+05:30",
+   "at": "2026-12-03T21:08:20+05:30",
    "ok": true
   },
   "aesthetic/youtube": {
@@ -417,14 +417,14 @@
    "videos": 0,
    "handle": "@blissnglowshorts",
    "title": "Bliss N Glow",
-   "at": "2026-12-03T20:47:51+05:30",
+   "at": "2026-12-03T21:08:26+05:30",
    "ok": true
   },
   "gta/instagram": {
    "followers": 7,
    "posts": 22,
    "username": "wanted_level_yts",
-   "at": "2026-12-03T20:47:55+05:30",
+   "at": "2026-12-03T21:08:31+05:30",
    "ok": true
   },
   "gta/youtube": {
@@ -433,7 +433,7 @@
    "videos": 0,
    "handle": "@wantedlevel-yts",
    "title": "Wanted Level",
-   "at": "2026-12-03T20:48:00+05:30",
+   "at": "2026-12-03T21:08:36+05:30",
    "ok": true
   },
   "horror/youtube": {
@@ -442,40 +442,48 @@
    "videos": 0,
    "handle": "@darrdiaries-yts",
    "title": "Darr Diaries",
-   "at": "2026-12-03T20:48:10+05:30",
+   "at": "2026-12-03T21:08:47+05:30",
    "ok": true
   },
   "aesthetic/facebook": {
    "followers": 0,
    "name": "Bliss N Glow",
    "url": "https://www.facebook.com/1363246033549819",
-   "at": "2026-12-03T20:47:50+05:30",
+   "at": "2026-12-03T21:08:25+05:30",
    "ok": true
   },
   "gta/facebook": {
    "followers": 0,
    "name": "Wanted Level",
    "url": "https://www.facebook.com/1381962041676039",
-   "at": "2026-12-03T20:48:00+05:30",
+   "at": "2026-12-03T21:08:36+05:30",
    "ok": true
   },
   "horror/instagram": {
    "followers": 2,
    "posts": 18,
    "username": "darrdiaries_yts",
-   "at": "2026-12-03T20:48:05+05:30",
+   "at": "2026-12-03T21:08:42+05:30",
    "ok": true
   },
   "horror/facebook": {
    "followers": 153,
    "name": "Darr Diaries",
    "url": "https://www.facebook.com/728218937273915",
-   "at": "2026-12-03T20:48:10+05:30",
+   "at": "2026-12-03T21:08:47+05:30",
    "ok": true
   }
  },
  "recent": {
   "aesthetic/instagram": [
+   {
+    "url": "https://www.instagram.com/reel/DgfdX26iaaY/",
+    "at": "2026-12-03T15:32:52+0000",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "caption": "POV: your iced coffee instantly upgrades the entire mood ✨🖤\n\nWhat’s your everyda"
+   },
    {
     "url": "https://www.instagram.com/reel/DgfI17fxycC/",
     "at": "2026-12-03T12:33:26+0000",
@@ -563,14 +571,6 @@
     "comments": 0,
     "views": 25,
     "caption": "Small moments of everyday self-care ✨🤍\nWhat is your current favorite skincare pr"
-   },
-   {
-    "url": "https://www.instagram.com/reel/DgQO8E2Oq1v/",
-    "at": "2026-11-27T17:38:07+0000",
-    "likes": 1,
-    "comments": 0,
-    "views": 111,
-    "caption": "Walking through my own aesthetic movie ✨🤍\nWhich outfit is your favorite?\n.\n.\n#th"
    }
   ],
   "aesthetic/youtube": [],
@@ -676,6 +676,14 @@
   "horror/youtube": [],
   "aesthetic/facebook": [
    {
+    "url": "https://www.facebook.com/reel/1518935290096275/",
+    "at": "2026-12-03T15:33:38+0000",
+    "views": 0,
+    "likes": null,
+    "comments": null,
+    "caption": "POV: your iced coffee instantly upgrades the entire mood ✨🖤\n\nWhat’s your everyda"
+   },
+   {
     "url": "https://www.facebook.com/reel/1311180661174644/",
     "at": "2026-12-03T12:34:08+0000",
     "views": 0,
@@ -762,14 +770,6 @@
     "likes": null,
     "comments": null,
     "caption": "Small moments of everyday self-care ✨🤍\nWhat is your current favorite skincare pr"
-   },
-   {
-    "url": "https://www.facebook.com/reel/1990948478948872/",
-    "at": "2026-11-27T17:38:16+0000",
-    "views": 0,
-    "likes": null,
-    "comments": null,
-    "caption": "Walking through my own aesthetic movie ✨🤍\nWhich outfit is your favorite?\n.\n.\n#th"
    }
   ],
   "gta/facebook": [
@@ -882,9 +882,9 @@
    {
     "url": "https://www.instagram.com/reel/DgeH31POW8k/",
     "at": "2026-12-03T03:05:43+0000",
-    "likes": 3,
+    "likes": 4,
     "comments": 0,
-    "views": 198,
+    "views": 201,
     "caption": "Muddy footprints where nobody walked. 👣\nWould you stay?\n.\n.\n#hindihorror #darr #"
    },
    {
@@ -1067,5 +1067,5 @@
    }
   ]
  },
- "updated": "2026-12-03T20:48:10+05:30"
+ "updated": "2026-12-03T21:08:47+05:30"
 }
