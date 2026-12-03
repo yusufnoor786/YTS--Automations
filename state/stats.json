@@ -377,7 +377,7 @@
    },
    "gta/instagram": {
     "followers": 7,
-    "posts": 20,
+    "posts": 21,
     "username": "wanted_level_yts"
    },
    "gta/facebook": {
@@ -408,7 +408,7 @@
    "followers": 2,
    "posts": 25,
    "username": "bliss_nglow",
-   "at": "2026-12-03T14:47:31+05:30",
+   "at": "2026-12-03T15:09:40+05:30",
    "ok": true
   },
   "aesthetic/youtube": {
@@ -417,14 +417,14 @@
    "videos": 0,
    "handle": "@blissnglowshorts",
    "title": "Bliss N Glow",
-   "at": "2026-12-03T14:47:36+05:30",
+   "at": "2026-12-03T15:09:43+05:30",
    "ok": true
   },
   "gta/instagram": {
    "followers": 7,
-   "posts": 20,
+   "posts": 21,
    "username": "wanted_level_yts",
-   "at": "2026-12-03T14:47:41+05:30",
+   "at": "2026-12-03T15:09:45+05:30",
    "ok": true
   },
   "gta/youtube": {
@@ -433,7 +433,7 @@
    "videos": 0,
    "handle": "@wantedlevel-yts",
    "title": "Wanted Level",
-   "at": "2026-12-03T14:47:46+05:30",
+   "at": "2026-12-03T15:09:48+05:30",
    "ok": true
   },
   "horror/youtube": {
@@ -442,35 +442,35 @@
    "videos": 0,
    "handle": "@darrdiaries-yts",
    "title": "Darr Diaries",
-   "at": "2026-12-03T14:47:56+05:30",
+   "at": "2026-12-03T15:09:53+05:30",
    "ok": true
   },
   "aesthetic/facebook": {
    "followers": 0,
    "name": "Bliss N Glow",
    "url": "https://www.facebook.com/1363246033549819",
-   "at": "2026-12-03T14:47:35+05:30",
+   "at": "2026-12-03T15:09:43+05:30",
    "ok": true
   },
   "gta/facebook": {
    "followers": 0,
    "name": "Wanted Level",
    "url": "https://www.facebook.com/1381962041676039",
-   "at": "2026-12-03T14:47:46+05:30",
+   "at": "2026-12-03T15:09:48+05:30",
    "ok": true
   },
   "horror/instagram": {
    "followers": 2,
    "posts": 18,
    "username": "darrdiaries_yts",
-   "at": "2026-12-03T14:47:51+05:30",
+   "at": "2026-12-03T15:09:50+05:30",
    "ok": true
   },
   "horror/facebook": {
    "followers": 153,
    "name": "Darr Diaries",
    "url": "https://www.facebook.com/728218937273915",
-   "at": "2026-12-03T14:47:56+05:30",
+   "at": "2026-12-03T15:09:52+05:30",
    "ok": true
   }
  },
@@ -576,6 +576,14 @@
   "aesthetic/youtube": [],
   "gta/instagram": [
    {
+    "url": "https://www.instagram.com/reel/Dge0k6FBjX-/",
+    "at": "2026-12-03T09:36:20+0000",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "caption": "Bro had everyone completely fooled for a second. 💀\nStrip club visits in GTA 6 ar"
+   },
+   {
     "url": "https://www.instagram.com/reel/Dgckf9xSUNu/",
     "at": "2026-12-02T12:37:27+0000",
     "likes": 0,
@@ -662,14 +670,6 @@
     "comments": 0,
     "views": 271,
     "caption": "Never walk into this trap 💀\nWould you survive this setup?\n.\n.\n#gta6 #gaming #vic"
-   },
-   {
-    "url": "https://www.instagram.com/reel/DgRaHUSNU76/",
-    "at": "2026-11-28T04:35:22+0000",
-    "likes": 0,
-    "comments": 0,
-    "views": 0,
-    "caption": "Drop your reaction below 💀\n.\n.\n#gtavi #gta6 #vicecity #rockstargames #gaming #fu"
    }
   ],
   "gta/youtube": [],
@@ -774,6 +774,14 @@
   ],
   "gta/facebook": [
    {
+    "url": "https://www.facebook.com/reel/1157252720052314/",
+    "at": "2026-12-03T09:37:14+0000",
+    "views": 0,
+    "likes": null,
+    "comments": null,
+    "caption": "Bro had everyone completely fooled for a second. 💀\nStrip club visits in GTA 6 ar"
+   },
+   {
     "url": "https://www.facebook.com/reel/1193846466634936/",
     "at": "2026-12-02T12:38:29+0000",
     "views": 0,
@@ -860,23 +868,15 @@
     "likes": null,
     "comments": null,
     "caption": "Never walk into this trap 💀\nWould you survive this setup?\n.\n.\n#gta6 #gaming #vic"
-   },
-   {
-    "url": "https://www.facebook.com/reel/980404194818757/",
-    "at": "2026-11-28T04:35:31+0000",
-    "views": 0,
-    "likes": null,
-    "comments": null,
-    "caption": "Drop your reaction below 💀\n.\n.\n#gtavi #gta6 #vicecity #rockstargames #gaming #fu"
    }
   ],
   "horror/instagram": [
    {
     "url": "https://www.instagram.com/reel/DgeSEv-h1ZK/",
     "at": "2026-12-03T04:34:51+0000",
-    "likes": 3,
+    "likes": 5,
     "comments": 0,
-    "views": 142,
+    "views": 214,
     "caption": "Never leave your hair open at night. 😱\n.\n.\n#hauntedwell #hairwitch #horrorgirl #"
    },
    {
@@ -884,7 +884,7 @@
     "at": "2026-12-03T03:05:43+0000",
     "likes": 3,
     "comments": 0,
-    "views": 191,
+    "views": 193,
     "caption": "Muddy footprints where nobody walked. 👣\nWould you stay?\n.\n.\n#hindihorror #darr #"
    },
    {
@@ -1067,5 +1067,5 @@
    }
   ]
  },
- "updated": "2026-12-03T14:47:56+05:30"
+ "updated": "2026-12-03T15:09:53+05:30"
 }
