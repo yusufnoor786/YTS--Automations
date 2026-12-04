@@ -418,7 +418,7 @@
    },
    "gta/instagram": {
     "followers": 7,
-    "posts": 23,
+    "posts": 24,
     "username": "wanted_level_yts"
    },
    "gta/facebook": {
@@ -449,7 +449,7 @@
    "followers": 2,
    "posts": 28,
    "username": "bliss_nglow",
-   "at": "2026-12-04T18:52:29+05:30",
+   "at": "2026-12-04T19:05:11+05:30",
    "ok": true
   },
   "aesthetic/youtube": {
@@ -458,14 +458,14 @@
    "videos": 0,
    "handle": "@blissnglowshorts",
    "title": "Bliss N Glow",
-   "at": "2026-12-04T18:52:33+05:30",
+   "at": "2026-12-04T19:05:17+05:30",
    "ok": true
   },
   "gta/instagram": {
    "followers": 7,
-   "posts": 23,
+   "posts": 24,
    "username": "wanted_level_yts",
-   "at": "2026-12-04T18:52:36+05:30",
+   "at": "2026-12-04T19:05:23+05:30",
    "ok": true
   },
   "gta/youtube": {
@@ -474,7 +474,7 @@
    "videos": 0,
    "handle": "@wantedlevel-yts",
    "title": "Wanted Level",
-   "at": "2026-12-04T18:52:40+05:30",
+   "at": "2026-12-04T19:05:28+05:30",
    "ok": true
   },
   "horror/youtube": {
@@ -483,35 +483,35 @@
    "videos": 0,
    "handle": "@darrdiaries-yts",
    "title": "Darr Diaries",
-   "at": "2026-12-04T18:52:47+05:30",
+   "at": "2026-12-04T19:05:43+05:30",
    "ok": true
   },
   "aesthetic/facebook": {
    "followers": 0,
    "name": "Bliss N Glow",
    "url": "https://www.facebook.com/1363246033549819",
-   "at": "2026-12-04T18:52:33+05:30",
+   "at": "2026-12-04T19:05:16+05:30",
    "ok": true
   },
   "gta/facebook": {
    "followers": 0,
    "name": "Wanted Level",
    "url": "https://www.facebook.com/1381962041676039",
-   "at": "2026-12-04T18:52:39+05:30",
+   "at": "2026-12-04T19:05:28+05:30",
    "ok": true
   },
   "horror/instagram": {
    "followers": 2,
    "posts": 20,
    "username": "darrdiaries_yts",
-   "at": "2026-12-04T18:52:43+05:30",
+   "at": "2026-12-04T19:05:37+05:30",
    "ok": true
   },
   "horror/facebook": {
    "followers": 154,
    "name": "Darr Diaries",
    "url": "https://www.facebook.com/728218937273915",
-   "at": "2026-12-04T18:52:46+05:30",
+   "at": "2026-12-04T19:05:43+05:30",
    "ok": true
   }
  },
@@ -530,7 +530,7 @@
     "at": "2026-12-03T15:32:52+0000",
     "likes": 0,
     "comments": 0,
-    "views": 48,
+    "views": 49,
     "caption": "POV: your iced coffee instantly upgrades the entire mood ✨🖤\n\nWhat’s your everyda"
    },
    {
@@ -616,6 +616,14 @@
   ],
   "aesthetic/youtube": [],
   "gta/instagram": [
+   {
+    "url": "https://www.instagram.com/reel/DghzEq-MNEA/",
+    "at": "2026-12-04T13:32:42+0000",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "caption": "Bro actually caught a bullet for Lucia. 😭\n\nWould you survive this shootout?\n.\n.\n"
+   },
    {
     "url": "https://www.instagram.com/reel/DghEYvuhjde/",
     "at": "2026-12-04T06:33:07+0000",
@@ -703,14 +711,6 @@
     "comments": 0,
     "views": 0,
     "caption": "Bro really chose the worst moment to fix his camera angle. 💀\n\nWould you risk the"
-   },
-   {
-    "url": "https://www.instagram.com/reel/DgSeU2YTQnL/",
-    "at": "2026-11-28T14:31:10+0000",
-    "likes": 0,
-    "comments": 0,
-    "views": 118,
-    "caption": "When the NPC dialogue hits a little too close to home mid-mission. 🎮🔥\nBro is def"
    }
   ],
   "gta/youtube": [],
@@ -1108,5 +1108,5 @@
    }
   ]
  },
- "updated": "2026-12-04T18:52:47+05:30"
+ "updated": "2026-12-04T19:05:43+05:30"
 }
