@@ -4103,7 +4103,7 @@
      "shares": 0,
      "saved": 0,
      "views": 114,
-     "views_checked": "2026-12-04T07:48:18+05:30",
+     "views_checked": "2026-12-04T08:23:27+05:30",
      "dead": false
     },
     "facebook": {
@@ -4118,7 +4118,7 @@
      "url": "https://www.facebook.com/reel/1134616139339646/",
      "story_id": "1588212499732574",
      "views": 2,
-     "views_checked": "2026-12-04T07:48:19+05:30"
+     "views_checked": "2026-12-04T08:23:29+05:30"
     }
    },
    "variant": {
@@ -4288,7 +4288,7 @@
      "shares": 0,
      "saved": 0,
      "views": 106,
-     "views_checked": "2026-12-04T07:48:15+05:30",
+     "views_checked": "2026-12-04T08:23:24+05:30",
      "dead": false
     },
     "facebook": {
@@ -4303,7 +4303,7 @@
      "url": "https://www.facebook.com/reel/1004741652695250/",
      "story_id": "1505123078174374",
      "views": 194,
-     "views_checked": "2026-12-04T07:48:17+05:30"
+     "views_checked": "2026-12-04T08:23:26+05:30"
     }
    },
    "variant": {
@@ -4381,9 +4381,10 @@
      "shares": 0,
      "saved": 0,
      "views": 2,
-     "views_checked": "2026-12-04T07:48:20+05:30",
+     "views_checked": "2026-12-04T08:23:30+05:30",
      "dead": true,
-     "dead_at": "2026-12-03T08:22:23+05:30"
+     "dead_at": "2026-12-03T08:22:23+05:30",
+     "views_48h": 2
     },
     "facebook": {
      "status": "posted",
@@ -4397,7 +4398,8 @@
      "url": "https://www.facebook.com/reel/1792347145357825/",
      "story_id": "1649356616287970",
      "views": 0,
-     "views_checked": "2026-12-04T07:48:22+05:30"
+     "views_checked": "2026-12-04T08:23:31+05:30",
+     "views_48h": 0
     }
    },
    "variant": {
@@ -4475,7 +4477,7 @@
      "shares": 0,
      "saved": 0,
      "views": 110,
-     "views_checked": "2026-12-04T07:48:21+05:30",
+     "views_checked": "2026-12-04T08:23:30+05:30",
      "dead": false
     },
     "facebook": {
@@ -4490,7 +4492,7 @@
      "url": "https://www.facebook.com/reel/1836386167407907/",
      "story_id": "1198294569907774",
      "views": 0,
-     "views_checked": "2026-12-04T07:48:22+05:30"
+     "views_checked": "2026-12-04T08:23:31+05:30"
     }
    },
    "variant": {
@@ -4569,7 +4571,7 @@
      "shares": 0,
      "saved": 0,
      "views": 107,
-     "views_checked": "2026-12-04T07:48:15+05:30",
+     "views_checked": "2026-12-04T08:23:24+05:30",
      "dead": false
     },
     "facebook": {
@@ -4584,7 +4586,7 @@
      "url": "https://www.facebook.com/reel/1808572817106022/",
      "story_id": "1017097687488739",
      "views": 28,
-     "views_checked": "2026-12-04T07:48:17+05:30"
+     "views_checked": "2026-12-04T08:23:26+05:30"
     }
    },
    "variant": {
@@ -4664,7 +4666,7 @@
      "shares": 0,
      "saved": 0,
      "views": 2,
-     "views_checked": "2026-12-04T07:48:18+05:30",
+     "views_checked": "2026-12-04T08:23:28+05:30",
      "dead": true,
      "dead_at": "2026-12-03T18:13:24+05:30"
     },
@@ -4680,7 +4682,7 @@
      "url": "https://www.facebook.com/reel/1193846466634936/",
      "story_id": "1489953813203262",
      "views": 0,
-     "views_checked": "2026-12-04T07:48:19+05:30"
+     "views_checked": "2026-12-04T08:23:29+05:30"
     }
    },
    "variant": {
@@ -4758,7 +4760,7 @@
      "shares": 0,
      "saved": 0,
      "views": 14,
-     "views_checked": "2026-12-04T07:48:16+05:30"
+     "views_checked": "2026-12-04T08:23:24+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -4772,7 +4774,7 @@
      "url": "https://www.facebook.com/reel/1311180661174644/",
      "story_id": "1190932533481982",
      "views": 0,
-     "views_checked": "2026-12-04T07:48:17+05:30"
+     "views_checked": "2026-12-04T08:23:26+05:30"
     }
    },
    "variant": {
@@ -4850,7 +4852,7 @@
      "shares": 0,
      "saved": 0,
      "views": 0,
-     "views_checked": "2026-12-04T07:48:18+05:30"
+     "views_checked": "2026-12-04T08:23:28+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -4864,7 +4866,7 @@
      "url": "https://www.facebook.com/reel/1157252720052314/",
      "story_id": "1138871952274281",
      "views": 0,
-     "views_checked": "2026-12-04T07:48:19+05:30"
+     "views_checked": "2026-12-04T08:23:29+05:30"
     }
    },
    "variant": {
@@ -4944,7 +4946,7 @@
      "shares": 0,
      "saved": 0,
      "views": 217,
-     "views_checked": "2026-12-04T07:48:21+05:30"
+     "views_checked": "2026-12-04T08:23:30+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -4958,7 +4960,7 @@
      "url": "https://www.facebook.com/reel/2061482884518502/",
      "story_id": "3010628725937040",
      "views": 0,
-     "views_checked": "2026-12-04T07:48:22+05:30"
+     "views_checked": "2026-12-04T08:23:32+05:30"
     }
    },
    "variant": {
@@ -5038,7 +5040,7 @@
      "shares": 0,
      "saved": 0,
      "views": 280,
-     "views_checked": "2026-12-04T07:48:21+05:30"
+     "views_checked": "2026-12-04T08:23:31+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -5052,7 +5054,7 @@
      "url": "https://www.facebook.com/reel/1123932903570875/",
      "story_id": "1470047238575772",
      "views": 0,
-     "views_checked": "2026-12-04T07:48:23+05:30"
+     "views_checked": "2026-12-04T08:23:32+05:30"
     }
    },
    "variant": {
@@ -5109,10 +5111,60 @@
     "v": 2
    },
    "duplicate_of": null,
-   "platforms": {},
+   "platforms": {
+    "instagram": {
+     "status": "posted",
+     "attempts": 0,
+     "updated": "2026-12-04T08:13:13+05:30",
+     "container_id": "17869682211696997",
+     "at": "2026-12-04T08:13:13+05:30",
+     "day": "2026-12-04",
+     "id": "18119173385138647",
+     "url": "https://www.instagram.com/reel/DggqFI6OcGE/",
+     "reach": 0,
+     "watch_s": 0.0,
+     "skip": 0.0,
+     "shares": 0,
+     "saved": 0,
+     "views": 0,
+     "views_checked": "2026-12-04T08:23:31+05:30"
+    },
+    "facebook": {
+     "status": "posted",
+     "attempts": 0,
+     "updated": "2026-12-04T08:18:25+05:30",
+     "video_id": "1633573838007265",
+     "finished": true,
+     "at": "2026-12-04T08:18:25+05:30",
+     "day": "2026-12-04",
+     "id": "1633573838007265",
+     "url": "https://www.facebook.com/reel/1633573838007265/",
+     "story_id": "3531035693745938",
+     "views": 0,
+     "views_checked": "2026-12-04T08:23:32+05:30"
+    }
+   },
    "variant": {
     "style": "story",
-    "tags": 10
+    "tags": 10,
+    "hour": 8,
+    "trend": {
+     "tags": [
+      "bhootwala",
+      "ghost",
+      "hindihorror",
+      "scarystories"
+     ],
+     "style": false,
+     "hour": false,
+     "tag_count": false,
+     "research": "2026-12-03"
+    },
+    "edit": {
+     "max_s": 45.0,
+     "hook": "WITCH LOVES DOREMON SHOW",
+     "trimmed": false
+    }
    },
    "prepared_at": "2026-12-03T10:09:52+05:30"
   },
@@ -5168,7 +5220,7 @@
      "shares": 0,
      "saved": 0,
      "views": 0,
-     "views_checked": "2026-12-04T07:48:19+05:30"
+     "views_checked": "2026-12-04T08:23:28+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -5182,7 +5234,7 @@
      "url": "https://www.facebook.com/reel/1009356032246724/",
      "story_id": "1661850925719330",
      "views": 0,
-     "views_checked": "2026-12-04T07:48:20+05:30"
+     "views_checked": "2026-12-04T08:23:29+05:30"
     }
    },
    "variant": {
@@ -5257,13 +5309,13 @@
      "id": "17886565326627369",
      "url": "https://www.instagram.com/reel/DgfdX26iaaY/",
      "story_id": "17906554593370845",
-     "reach": 15,
+     "reach": 16,
      "watch_s": 1.6,
-     "skip": 81.3,
+     "skip": 87.5,
      "shares": 0,
      "saved": 0,
      "views": 18,
-     "views_checked": "2026-12-04T07:48:16+05:30"
+     "views_checked": "2026-12-04T08:23:25+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -5277,7 +5329,7 @@
      "url": "https://www.facebook.com/reel/1518935290096275/",
      "story_id": "1810292063531655",
      "views": 0,
-     "views_checked": "2026-12-04T07:48:17+05:30"
+     "views_checked": "2026-12-04T08:23:26+05:30"
     }
    },
    "variant": {
@@ -5383,40 +5435,151 @@
     "v": 2
    },
    "duplicate_of": null,
+   "platforms": {
+    "instagram": {
+     "status": "posted",
+     "attempts": 0,
+     "updated": "2026-12-04T08:02:59+05:30",
+     "container_id": "17923761099529906",
+     "at": "2026-12-04T08:02:59+05:30",
+     "day": "2026-12-04",
+     "id": "17910489642656247",
+     "url": "https://www.instagram.com/reel/Dggo5gzOACc/",
+     "story_id": "18361262311170014",
+     "reach": 0,
+     "watch_s": 0.0,
+     "skip": 0.0,
+     "shares": 0,
+     "saved": 0,
+     "views": 0,
+     "views_checked": "2026-12-04T08:23:25+05:30"
+    },
+    "facebook": {
+     "status": "posted",
+     "attempts": 0,
+     "updated": "2026-12-04T08:03:48+05:30",
+     "video_id": "1621217102620090",
+     "finished": true,
+     "at": "2026-12-04T08:03:48+05:30",
+     "day": "2026-12-04",
+     "id": "1621217102620090",
+     "url": "https://www.facebook.com/reel/1621217102620090/",
+     "story_id": "29407706102219921",
+     "views": 0,
+     "views_checked": "2026-12-04T08:23:26+05:30"
+    }
+   },
+   "variant": {
+    "style": "short",
+    "tags": 6,
+    "hour": 8,
+    "trend": {
+     "tags": [],
+     "style": false,
+     "hour": false,
+     "tag_count": false,
+     "research": "2026-12-03"
+    },
+    "edit": {
+     "max_s": 12.0,
+     "hook": "WHITE BLAZER AND GREY TROUSERS",
+     "trimmed": false
+    }
+   },
+   "prepared_at": "2026-12-03T21:07:46+05:30"
+  },
+  "bd9930b1bb5f0cc325dd6ba2a1442a09": {
+   "file_id": "1PeIE8ete1VvLI8QUt3TtDi7UIkIyQVKJ",
+   "name": "BY1F32~1.MP4",
+   "niche": "aesthetic",
+   "first_seen": "2026-12-04T08:03:59+05:30",
+   "phash": [
+    14960918210471819416,
+    15537364479910780570,
+    16073311591446937278
+   ],
+   "caption": {
+    "ig_caption": "Soft skin era. ✨🤍🌸\n.\n.\n#skincare #glowup #aesthetic",
+    "yt_title": "My Holy Grail Skincare Products ✨ #shorts",
+    "yt_description": "The ultimate skincare lineup for glowing, healthy skin.\n\n#skincareroutine #glowup #thatgirlaesthetic #softlife #skincarefavorites",
+    "yt_tags": [
+     "skincareroutine",
+     "glowup",
+     "thatgirlaesthetic",
+     "softlife",
+     "skincarefavorites",
+     "clearskin",
+     "beautyproducts",
+     "esthetician",
+     "dewyskin",
+     "aesthetic",
+     "thatgirl",
+     "aestheticvibes",
+     "reels",
+     "explorepage",
+     "shorts"
+    ],
+    "screen_hook": "SECRET SKINCARE ROUTINE FAVORITES",
+    "summary": "A collection of skincare product lineups addressing various skin goals from dewy glow to anti-aging.",
+    "best_start": 0.0,
+    "source": "gemini-video",
+    "v": 2
+   },
+   "duplicate_of": null,
    "platforms": {},
    "variant": {
     "style": "short",
-    "tags": 6
+    "tags": 3
    },
-   "prepared_at": "2026-12-03T21:07:46+05:30"
+   "prepared_at": "2026-12-04T08:10:59+05:30"
+  },
+  "5d107aa7587080f6080a4d8b12e947ec": {
+   "file_id": "1SAE6Pty2IJOjZ98rWN18IZVsANII2Q9r",
+   "name": "226.mp4",
+   "niche": "horror",
+   "first_seen": "2026-12-04T08:18:36+05:30",
+   "phash": [
+    14775483336791428434,
+    1655571774566550927,
+    512880509913545243
+   ],
+   "caption": {
+    "ig_caption": "Train full of skeletons in the dark night. 💀\nWould you survive this ride?\n.\n.\n#bhoot #bhootwala #horror #ghost #darr #hindihorror #scarystories #paranormal #creepy #nightmare",
+    "yt_title": "Ghost Train Full Of Skeletons At Midnight #shorts",
+    "yt_description": "Riding down train tracks leads straight into a nightmare filled with skeletons and fire. Would you survive this terrifying journey?\n\n#ghosttrain #skeletonhorror #bhoot #horrorshorts #scarytrain",
+    "yt_tags": [
+     "ghosttrain",
+     "skeletonhorror",
+     "bhoot",
+     "horrorshorts",
+     "scarytrain",
+     "paranormal",
+     "darrdiaries",
+     "hindihorror",
+     "creepyvideo",
+     "nightmare",
+     "horror",
+     "scary",
+     "creepy",
+     "horrorstories",
+     "darr"
+    ],
+    "screen_hook": "SKELETONS RIDING THE GHOST TRAIN",
+    "summary": "A man riding a motorcycle on train tracks encounters a ghost train filled with skeletons and fiery skeletal hands.",
+    "best_start": 16.0,
+    "source": "gemini-video",
+    "v": 2
+   },
+   "duplicate_of": null,
+   "platforms": {},
+   "variant": {
+    "style": "question",
+    "tags": 10
+   },
+   "prepared_at": "2026-12-04T08:22:50+05:30"
   }
  },
  "runs": [
-  {
-   "type": "post",
-   "errors": 0,
-   "rows": [
-    [
-     "aesthetic",
-     "all",
-     "—",
-     "nothing due — next slot 10am (today: 10am, 6pm)"
-    ],
-    [
-     "gta",
-     "all",
-     "—",
-     "nothing due — next slot 3pm (today: 3pm, 6pm)"
-    ],
-    [
-     "horror",
-     "all",
-     "—",
-     "nothing due — next slot 8am (today: 8am, 11pm)"
-    ]
-   ],
-   "at": "2026-12-02T04:32:10+05:30"
-  },
   {
    "type": "post",
    "errors": 0,
@@ -10697,34 +10860,107 @@
     ]
    ],
    "at": "2026-12-04T07:47:41+05:30"
+  },
+  {
+   "type": "post",
+   "errors": 0,
+   "rows": [
+    [
+     "aesthetic",
+     "instagram",
+     "NI82CB~1.MP4",
+     "✅ https://www.instagram.com/reel/Dggo5gzOACc/"
+    ],
+    [
+     "aesthetic",
+     "instagram story",
+     "NI82CB~1.MP4",
+     "✅ shared to Story"
+    ],
+    [
+     "aesthetic",
+     "facebook",
+     "NI82CB~1.MP4",
+     "✅ https://www.facebook.com/reel/1621217102620090/"
+    ],
+    [
+     "aesthetic",
+     "facebook story",
+     "NI82CB~1.MP4",
+     "✅ shared to Story"
+    ],
+    [
+     "aesthetic",
+     "next",
+     "BY1F32~1.MP4",
+     "🧠 AI watched it — hook: SECRET SKINCARE ROUTINE FAVORITES"
+    ],
+    [
+     "gta",
+     "all",
+     "—",
+     "nothing due — next slot 12pm (today: 12pm, 6pm)"
+    ],
+    [
+     "horror",
+     "instagram",
+     "142.mp4",
+     "✅ https://www.instagram.com/reel/DggqFI6OcGE/"
+    ],
+    [
+     "horror",
+     "instagram story",
+     "142.mp4",
+     "⚠️ story failed: video upload to Meta failed: 400 {\"debug_info\":{\"retriable\":false,\"type\":\"Proces"
+    ],
+    [
+     "horror",
+     "facebook",
+     "142.mp4",
+     "✅ https://www.facebook.com/reel/1633573838007265/"
+    ],
+    [
+     "horror",
+     "facebook story",
+     "142.mp4",
+     "✅ shared to Story"
+    ],
+    [
+     "horror",
+     "next",
+     "226.mp4",
+     "🧠 AI watched it — hook: SKELETONS RIDING THE GHOST TRAIN"
+    ]
+   ],
+   "at": "2026-12-04T08:22:52+05:30"
   }
  ],
  "stock": {
-  "aesthetic": 2021,
+  "aesthetic": 2020,
   "gta": 587,
-  "horror": 847
+  "horror": 846
  },
  "inventory": {
   "aesthetic": {
-   "at": "2026-12-04T07:47:46+05:30",
+   "at": "2026-12-04T08:22:57+05:30",
    "in_drive": 2041,
-   "inbox": 2021,
-   "posted_folder": 19,
+   "inbox": 2020,
+   "posted_folder": 20,
    "duplicates": 0,
    "failed": 1,
-   "new": 2021,
+   "new": 2020,
    "left": {
-    "instagram": 2021,
-    "facebook": 2021
+    "instagram": 2020,
+    "facebook": 2020
    },
    "posted": {
-    "instagram": 19,
-    "facebook": 19,
+    "instagram": 20,
+    "facebook": 20,
     "youtube": 0
    },
    "posted_today": {
-    "instagram": 0,
-    "facebook": 0,
+    "instagram": 1,
+    "facebook": 1,
     "youtube": 0
    },
    "per_day": 2,
@@ -10737,11 +10973,11 @@
     8,
     20
    ],
-   "next_hour": 8,
+   "next_hour": 20,
    "due_now": false
   },
   "gta": {
-   "at": "2026-12-04T07:47:48+05:30",
+   "at": "2026-12-04T08:22:59+05:30",
    "in_drive": 617,
    "inbox": 596,
    "posted_folder": 21,
@@ -10776,25 +11012,25 @@
    "due_now": false
   },
   "horror": {
-   "at": "2026-12-04T07:47:50+05:30",
+   "at": "2026-12-04T08:23:01+05:30",
    "in_drive": 866,
-   "inbox": 848,
-   "posted_folder": 18,
+   "inbox": 847,
+   "posted_folder": 19,
    "duplicates": 1,
    "failed": 0,
-   "new": 847,
+   "new": 846,
    "left": {
-    "instagram": 847,
-    "facebook": 847
+    "instagram": 846,
+    "facebook": 846
    },
    "posted": {
-    "instagram": 18,
-    "facebook": 18,
+    "instagram": 19,
+    "facebook": 19,
     "youtube": 0
    },
    "posted_today": {
-    "instagram": 0,
-    "facebook": 0,
+    "instagram": 1,
+    "facebook": 1,
     "youtube": 0
    },
    "per_day": 2,
@@ -10807,7 +11043,7 @@
     8,
     15
    ],
-   "next_hour": 8,
+   "next_hour": 15,
    "due_now": false
   }
  }
