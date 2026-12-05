@@ -446,7 +446,7 @@
   "2026-12-05": {
    "aesthetic/instagram": {
     "followers": 2,
-    "posts": 30,
+    "posts": 31,
     "username": "bliss_nglow"
    },
    "aesthetic/facebook": {
@@ -488,9 +488,9 @@
  "latest": {
   "aesthetic/instagram": {
    "followers": 2,
-   "posts": 30,
+   "posts": 31,
    "username": "bliss_nglow",
-   "at": "2026-12-05T19:47:38+05:30",
+   "at": "2026-12-05T20:09:11+05:30",
    "ok": true
   },
   "aesthetic/youtube": {
@@ -499,14 +499,14 @@
    "videos": 0,
    "handle": "@blissnglowshorts",
    "title": "Bliss N Glow",
-   "at": "2026-12-05T19:47:46+05:30",
+   "at": "2026-12-05T20:09:16+05:30",
    "ok": true
   },
   "gta/instagram": {
    "followers": 7,
    "posts": 26,
    "username": "wanted_level_yts",
-   "at": "2026-12-05T19:47:53+05:30",
+   "at": "2026-12-05T20:09:20+05:30",
    "ok": true
   },
   "gta/youtube": {
@@ -515,7 +515,7 @@
    "videos": 0,
    "handle": "@wantedlevel-yts",
    "title": "Wanted Level",
-   "at": "2026-12-05T19:47:59+05:30",
+   "at": "2026-12-05T20:09:24+05:30",
    "ok": true
   },
   "horror/youtube": {
@@ -524,40 +524,48 @@
    "videos": 0,
    "handle": "@darrdiaries-yts",
    "title": "Darr Diaries",
-   "at": "2026-12-05T19:48:13+05:30",
+   "at": "2026-12-05T20:09:32+05:30",
    "ok": true
   },
   "aesthetic/facebook": {
    "followers": 0,
    "name": "Bliss N Glow",
    "url": "https://www.facebook.com/1363246033549819",
-   "at": "2026-12-05T19:47:45+05:30",
+   "at": "2026-12-05T20:09:15+05:30",
    "ok": true
   },
   "gta/facebook": {
    "followers": 0,
    "name": "Wanted Level",
    "url": "https://www.facebook.com/1381962041676039",
-   "at": "2026-12-05T19:47:59+05:30",
+   "at": "2026-12-05T20:09:24+05:30",
    "ok": true
   },
   "horror/instagram": {
    "followers": 2,
    "posts": 22,
    "username": "darrdiaries_yts",
-   "at": "2026-12-05T19:48:06+05:30",
+   "at": "2026-12-05T20:09:28+05:30",
    "ok": true
   },
   "horror/facebook": {
    "followers": 156,
    "name": "Darr Diaries",
    "url": "https://www.facebook.com/728218937273915",
-   "at": "2026-12-05T19:48:12+05:30",
+   "at": "2026-12-05T20:09:32+05:30",
    "ok": true
   }
  },
  "recent": {
   "aesthetic/instagram": [
+   {
+    "url": "https://www.instagram.com/reel/DgkgEDlIBg3/",
+    "at": "2026-12-05T14:32:35+0000",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "caption": "Pure sunshine energy always ✨\n.\n.\n#aesthetic #thatgirl #relatable #softlife #glo"
+   },
    {
     "url": "https://www.instagram.com/reel/DgjNqYbh_Nk/",
     "at": "2026-12-05T02:32:30+0000",
@@ -645,14 +653,6 @@
     "comments": 0,
     "views": 122,
     "caption": "Walking into my soft girl era like... ✨🤍\nWhat is your go-to comfort outfit for r"
-   },
-   {
-    "url": "https://www.instagram.com/reel/DgVX5sDApel/",
-    "at": "2026-11-29T17:32:36+0000",
-    "likes": 1,
-    "comments": 0,
-    "views": 104,
-    "caption": "Soft colors and quiet confidence for today ✨🤍\nWhat is your go-to outfit color?\n."
    }
   ],
   "aesthetic/youtube": [],
@@ -758,6 +758,14 @@
   "horror/youtube": [],
   "aesthetic/facebook": [
    {
+    "url": "https://www.facebook.com/reel/1182999624148892/",
+    "at": "2026-12-05T14:33:25+0000",
+    "views": 0,
+    "likes": null,
+    "comments": null,
+    "caption": "Pure sunshine energy always ✨\n.\n.\n#aesthetic #thatgirl #relatable #softlife #glo"
+   },
+   {
     "url": "https://www.facebook.com/reel/1681482190026346/",
     "at": "2026-12-05T02:33:15+0000",
     "views": 0,
@@ -844,14 +852,6 @@
     "likes": null,
     "comments": null,
     "caption": "Walking into my soft girl era like... ✨🤍\nWhat is your go-to comfort outfit for r"
-   },
-   {
-    "url": "https://www.facebook.com/reel/2447745896053894/",
-    "at": "2026-11-29T17:33:34+0000",
-    "views": 206,
-    "likes": null,
-    "comments": null,
-    "caption": "Soft colors and quiet confidence for today ✨🤍\nWhat is your go-to outfit color?\n."
    }
   ],
   "gta/facebook": [
@@ -1149,5 +1149,5 @@
    }
   ]
  },
- "updated": "2026-12-05T19:48:13+05:30"
+ "updated": "2026-12-05T20:09:32+05:30"
 }
