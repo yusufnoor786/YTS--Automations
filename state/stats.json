@@ -446,7 +446,7 @@
   "2026-12-05": {
    "aesthetic/instagram": {
     "followers": 2,
-    "posts": 29,
+    "posts": 30,
     "username": "bliss_nglow"
    },
    "aesthetic/facebook": {
@@ -488,9 +488,9 @@
  "latest": {
   "aesthetic/instagram": {
    "followers": 2,
-   "posts": 29,
+   "posts": 30,
    "username": "bliss_nglow",
-   "at": "2026-12-05T07:48:14+05:30",
+   "at": "2026-12-05T08:05:22+05:30",
    "ok": true
   },
   "aesthetic/youtube": {
@@ -499,14 +499,14 @@
    "videos": 0,
    "handle": "@blissnglowshorts",
    "title": "Bliss N Glow",
-   "at": "2026-12-05T07:48:16+05:30",
+   "at": "2026-12-05T08:05:26+05:30",
    "ok": true
   },
   "gta/instagram": {
    "followers": 7,
    "posts": 24,
    "username": "wanted_level_yts",
-   "at": "2026-12-05T07:48:18+05:30",
+   "at": "2026-12-05T08:05:30+05:30",
    "ok": true
   },
   "gta/youtube": {
@@ -515,7 +515,7 @@
    "videos": 0,
    "handle": "@wantedlevel-yts",
    "title": "Wanted Level",
-   "at": "2026-12-05T07:48:20+05:30",
+   "at": "2026-12-05T08:05:34+05:30",
    "ok": true
   },
   "horror/youtube": {
@@ -524,46 +524,54 @@
    "videos": 0,
    "handle": "@darrdiaries-yts",
    "title": "Darr Diaries",
-   "at": "2026-12-05T07:48:24+05:30",
+   "at": "2026-12-05T08:05:42+05:30",
    "ok": true
   },
   "aesthetic/facebook": {
    "followers": 0,
    "name": "Bliss N Glow",
    "url": "https://www.facebook.com/1363246033549819",
-   "at": "2026-12-05T07:48:16+05:30",
+   "at": "2026-12-05T08:05:26+05:30",
    "ok": true
   },
   "gta/facebook": {
    "followers": 0,
    "name": "Wanted Level",
    "url": "https://www.facebook.com/1381962041676039",
-   "at": "2026-12-05T07:48:20+05:30",
+   "at": "2026-12-05T08:05:34+05:30",
    "ok": true
   },
   "horror/instagram": {
    "followers": 2,
    "posts": 20,
    "username": "darrdiaries_yts",
-   "at": "2026-12-05T07:48:22+05:30",
+   "at": "2026-12-05T08:05:38+05:30",
    "ok": true
   },
   "horror/facebook": {
    "followers": 154,
    "name": "Darr Diaries",
    "url": "https://www.facebook.com/728218937273915",
-   "at": "2026-12-05T07:48:24+05:30",
+   "at": "2026-12-05T08:05:42+05:30",
    "ok": true
   }
  },
  "recent": {
   "aesthetic/instagram": [
    {
+    "url": "https://www.instagram.com/reel/DgjNqYbh_Nk/",
+    "at": "2026-12-05T02:32:30+0000",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "caption": "City steps and soft days. 🤍\n.\n.\n#thatgirl #softlife #aesthetic #aestheticreels #"
+   },
+   {
     "url": "https://www.instagram.com/reel/Dgh7SphBUNk/",
     "at": "2026-12-04T14:32:44+0000",
     "likes": 1,
     "comments": 0,
-    "views": 84,
+    "views": 85,
     "caption": "Soft skin era. ✨🤍🌸\n.\n.\n#skincare #glowup #aesthetic"
    },
    {
@@ -645,14 +653,6 @@
     "comments": 0,
     "views": 104,
     "caption": "Soft colors and quiet confidence for today ✨🤍\nWhat is your go-to outfit color?\n."
-   },
-   {
-    "url": "https://www.instagram.com/reel/DgUuu6wu6JY/",
-    "at": "2026-11-29T11:32:51+0000",
-    "likes": 0,
-    "comments": 0,
-    "views": 184,
-    "caption": "Slow mornings and coffee runs. What's in your cup today? ✨🤍\n.\n.\n#aesthetic #that"
    }
   ],
   "aesthetic/youtube": [],
@@ -758,6 +758,14 @@
   "horror/youtube": [],
   "aesthetic/facebook": [
    {
+    "url": "https://www.facebook.com/reel/1681482190026346/",
+    "at": "2026-12-05T02:33:15+0000",
+    "views": 0,
+    "likes": null,
+    "comments": null,
+    "caption": "City steps and soft days. 🤍\n.\n.\n#thatgirl #softlife #aesthetic #aestheticreels #"
+   },
+   {
     "url": "https://www.facebook.com/reel/1022214624268937/",
     "at": "2026-12-04T14:33:28+0000",
     "views": 0,
@@ -844,14 +852,6 @@
     "likes": null,
     "comments": null,
     "caption": "Soft colors and quiet confidence for today ✨🤍\nWhat is your go-to outfit color?\n."
-   },
-   {
-    "url": "https://www.facebook.com/reel/1875173706821862/",
-    "at": "2026-11-29T11:33:32+0000",
-    "views": 0,
-    "likes": null,
-    "comments": null,
-    "caption": "Slow mornings and coffee runs. What's in your cup today? ✨🤍\n.\n.\n#aesthetic #that"
    }
   ],
   "gta/facebook": [
@@ -1149,5 +1149,5 @@
    }
   ]
  },
- "updated": "2026-12-05T07:48:24+05:30"
+ "updated": "2026-12-05T08:05:42+05:30"
 }
