@@ -459,7 +459,7 @@
    },
    "gta/instagram": {
     "followers": 7,
-    "posts": 24,
+    "posts": 25,
     "username": "wanted_level_yts"
    },
    "gta/facebook": {
@@ -490,7 +490,7 @@
    "followers": 2,
    "posts": 30,
    "username": "bliss_nglow",
-   "at": "2026-12-05T12:09:39+05:30",
+   "at": "2026-12-05T12:18:27+05:30",
    "ok": true
   },
   "aesthetic/youtube": {
@@ -499,14 +499,14 @@
    "videos": 0,
    "handle": "@blissnglowshorts",
    "title": "Bliss N Glow",
-   "at": "2026-12-05T12:09:41+05:30",
+   "at": "2026-12-05T12:18:30+05:30",
    "ok": true
   },
   "gta/instagram": {
    "followers": 7,
-   "posts": 24,
+   "posts": 25,
    "username": "wanted_level_yts",
-   "at": "2026-12-05T12:09:44+05:30",
+   "at": "2026-12-05T12:18:32+05:30",
    "ok": true
   },
   "gta/youtube": {
@@ -515,7 +515,7 @@
    "videos": 0,
    "handle": "@wantedlevel-yts",
    "title": "Wanted Level",
-   "at": "2026-12-05T12:09:46+05:30",
+   "at": "2026-12-05T12:18:34+05:30",
    "ok": true
   },
   "horror/youtube": {
@@ -524,35 +524,35 @@
    "videos": 0,
    "handle": "@darrdiaries-yts",
    "title": "Darr Diaries",
-   "at": "2026-12-05T12:09:52+05:30",
+   "at": "2026-12-05T12:18:39+05:30",
    "ok": true
   },
   "aesthetic/facebook": {
    "followers": 0,
    "name": "Bliss N Glow",
    "url": "https://www.facebook.com/1363246033549819",
-   "at": "2026-12-05T12:09:41+05:30",
+   "at": "2026-12-05T12:18:30+05:30",
    "ok": true
   },
   "gta/facebook": {
    "followers": 0,
    "name": "Wanted Level",
    "url": "https://www.facebook.com/1381962041676039",
-   "at": "2026-12-05T12:09:46+05:30",
+   "at": "2026-12-05T12:18:34+05:30",
    "ok": true
   },
   "horror/instagram": {
    "followers": 2,
    "posts": 21,
    "username": "darrdiaries_yts",
-   "at": "2026-12-05T12:09:49+05:30",
+   "at": "2026-12-05T12:18:37+05:30",
    "ok": true
   },
   "horror/facebook": {
    "followers": 155,
    "name": "Darr Diaries",
    "url": "https://www.facebook.com/728218937273915",
-   "at": "2026-12-05T12:09:51+05:30",
+   "at": "2026-12-05T12:18:39+05:30",
    "ok": true
   }
  },
@@ -563,7 +563,7 @@
     "at": "2026-12-05T02:32:30+0000",
     "likes": 0,
     "comments": 0,
-    "views": 3,
+    "views": 4,
     "caption": "City steps and soft days. 🤍\n.\n.\n#thatgirl #softlife #aesthetic #aestheticreels #"
    },
    {
@@ -571,7 +571,7 @@
     "at": "2026-12-04T14:32:44+0000",
     "likes": 1,
     "comments": 0,
-    "views": 85,
+    "views": 86,
     "caption": "Soft skin era. ✨🤍🌸\n.\n.\n#skincare #glowup #aesthetic"
    },
    {
@@ -657,6 +657,14 @@
   ],
   "aesthetic/youtube": [],
   "gta/instagram": [
+   {
+    "url": "https://www.instagram.com/reel/DgjpmC3h4N6/",
+    "at": "2026-12-05T06:47:13+0000",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "caption": "POV: your first GTA 6 robbery goes completely off the rails 😭\nLucia threw that g"
+   },
    {
     "url": "https://www.instagram.com/reel/DghzEq-MNEA/",
     "at": "2026-12-04T13:32:42+0000",
@@ -744,14 +752,6 @@
     "comments": 0,
     "views": 141,
     "caption": "POV: you're just trying to survive the night in Vice City streets. Would you sur"
-   },
-   {
-    "url": "https://www.instagram.com/reel/DgULDzcva4b/",
-    "at": "2026-11-29T06:32:09+0000",
-    "likes": 0,
-    "comments": 0,
-    "views": 0,
-    "caption": "Bro really chose the worst moment to fix his camera angle. 💀\n\nWould you risk the"
    }
   ],
   "gta/youtube": [],
@@ -1149,5 +1149,5 @@
    }
   ]
  },
- "updated": "2026-12-05T12:09:52+05:30"
+ "updated": "2026-12-05T12:18:39+05:30"
 }
