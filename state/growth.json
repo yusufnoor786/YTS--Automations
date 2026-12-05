@@ -384,16 +384,16 @@
      "mean": 0.801
     },
     "8": {
-     "n": 2,
-     "sum": 0.0,
-     "mean": 0.0
+     "n": 3,
+     "sum": 1.099,
+     "mean": 0.366
     }
    },
    "style": {
     "short": {
-     "n": 6,
-     "sum": 4.592,
-     "mean": 0.765
+     "n": 7,
+     "sum": 5.69,
+     "mean": 0.813
     },
     "story": {
      "n": 6,
@@ -428,9 +428,9 @@
      "mean": 0.173
     },
     "3": {
-     "n": 12,
-     "sum": 7.875,
-     "mean": 0.656
+     "n": 13,
+     "sum": 8.974,
+     "mean": 0.69
     },
     "10": {
      "n": 8,
@@ -855,7 +855,7 @@
     "aesthetic/facebook": 0,
     "gta/facebook": 0,
     "horror/instagram": 2,
-    "horror/facebook": 154
+    "horror/facebook": 155
    },
    "posts": 2
   }
