@@ -4770,7 +4770,7 @@
      "shares": 0,
      "saved": 0,
      "views": 32,
-     "views_checked": "2026-12-05T09:47:50+05:30",
+     "views_checked": "2026-12-05T10:06:53+05:30",
      "dead": false
     },
     "facebook": {
@@ -4785,7 +4785,7 @@
      "url": "https://www.facebook.com/reel/1311180661174644/",
      "story_id": "1190932533481982",
      "views": 0,
-     "views_checked": "2026-12-05T09:47:52+05:30"
+     "views_checked": "2026-12-05T10:06:58+05:30"
     }
    },
    "variant": {
@@ -4863,7 +4863,7 @@
      "shares": 0,
      "saved": 0,
      "views": 0,
-     "views_checked": "2026-12-05T09:47:54+05:30",
+     "views_checked": "2026-12-05T10:06:59+05:30",
      "dead": true,
      "dead_at": "2026-12-04T15:09:17+05:30"
     },
@@ -4879,7 +4879,7 @@
      "url": "https://www.facebook.com/reel/1157252720052314/",
      "story_id": "1138871952274281",
      "views": 1,
-     "views_checked": "2026-12-05T09:47:55+05:30"
+     "views_checked": "2026-12-05T10:07:01+05:30"
     }
    },
    "variant": {
@@ -5056,8 +5056,9 @@
      "shares": 0,
      "saved": 0,
      "views": 281,
-     "views_checked": "2026-12-05T09:47:56+05:30",
-     "dead": false
+     "views_checked": "2026-12-05T10:07:02+05:30",
+     "dead": false,
+     "views_48h": 281
     },
     "facebook": {
      "status": "posted",
@@ -5071,7 +5072,8 @@
      "url": "https://www.facebook.com/reel/1123932903570875/",
      "story_id": "1470047238575772",
      "views": 0,
-     "views_checked": "2026-12-05T09:47:57+05:30"
+     "views_checked": "2026-12-05T10:07:04+05:30",
+     "views_48h": 0
     }
    },
    "variant": {
@@ -5144,7 +5146,7 @@
      "shares": 0,
      "saved": 0,
      "views": 0,
-     "views_checked": "2026-12-05T09:47:56+05:30",
+     "views_checked": "2026-12-05T10:07:03+05:30",
      "dead": true,
      "dead_at": "2026-12-05T08:17:58+05:30"
     },
@@ -5160,7 +5162,7 @@
      "url": "https://www.facebook.com/reel/1633573838007265/",
      "story_id": "3531035693745938",
      "views": 1,
-     "views_checked": "2026-12-05T09:47:57+05:30"
+     "views_checked": "2026-12-05T10:07:04+05:30"
     }
    },
    "variant": {
@@ -5239,7 +5241,7 @@
      "shares": 0,
      "saved": 0,
      "views": 0,
-     "views_checked": "2026-12-05T09:47:54+05:30",
+     "views_checked": "2026-12-05T10:07:00+05:30",
      "dead": true,
      "dead_at": "2026-12-04T18:09:37+05:30"
     },
@@ -5255,7 +5257,7 @@
      "url": "https://www.facebook.com/reel/1009356032246724/",
      "story_id": "1661850925719330",
      "views": 0,
-     "views_checked": "2026-12-05T09:47:55+05:30"
+     "views_checked": "2026-12-05T10:07:01+05:30"
     }
    },
    "variant": {
@@ -5336,7 +5338,7 @@
      "shares": 0,
      "saved": 0,
      "views": 52,
-     "views_checked": "2026-12-05T09:47:51+05:30",
+     "views_checked": "2026-12-05T10:06:54+05:30",
      "dead": false
     },
     "facebook": {
@@ -5351,7 +5353,7 @@
      "url": "https://www.facebook.com/reel/1518935290096275/",
      "story_id": "1810292063531655",
      "views": 0,
-     "views_checked": "2026-12-05T09:47:52+05:30"
+     "views_checked": "2026-12-05T10:06:58+05:30"
     }
    },
    "variant": {
@@ -5429,7 +5431,7 @@
      "shares": 0,
      "saved": 0,
      "views": 0,
-     "views_checked": "2026-12-05T09:47:55+05:30"
+     "views_checked": "2026-12-05T10:07:00+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -5443,7 +5445,7 @@
      "url": "https://www.facebook.com/reel/1181008971135375/",
      "story_id": "3153739051496302",
      "views": 0,
-     "views_checked": "2026-12-05T09:47:55+05:30"
+     "views_checked": "2026-12-05T10:07:01+05:30"
     }
    },
    "variant": {
@@ -5520,7 +5522,7 @@
      "shares": 0,
      "saved": 0,
      "views": 27,
-     "views_checked": "2026-12-05T09:47:51+05:30",
+     "views_checked": "2026-12-05T10:06:56+05:30",
      "dead": false
     },
     "facebook": {
@@ -5535,7 +5537,7 @@
      "url": "https://www.facebook.com/reel/1621217102620090/",
      "story_id": "29407706102219921",
      "views": 0,
-     "views_checked": "2026-12-05T09:47:52+05:30"
+     "views_checked": "2026-12-05T10:06:58+05:30"
     }
    },
    "variant": {
@@ -5612,7 +5614,7 @@
      "shares": 0,
      "saved": 1,
      "views": 85,
-     "views_checked": "2026-12-05T09:47:51+05:30"
+     "views_checked": "2026-12-05T10:06:57+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -5626,7 +5628,7 @@
      "url": "https://www.facebook.com/reel/1022214624268937/",
      "story_id": "1807741520527605",
      "views": 0,
-     "views_checked": "2026-12-05T09:47:52+05:30"
+     "views_checked": "2026-12-05T10:06:59+05:30"
     }
    },
    "variant": {
@@ -5703,7 +5705,7 @@
      "shares": 0,
      "saved": 0,
      "views": 124,
-     "views_checked": "2026-12-05T09:47:57+05:30"
+     "views_checked": "2026-12-05T10:07:04+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -5717,7 +5719,7 @@
      "url": "https://www.facebook.com/reel/3667733966726328/",
      "story_id": "1713020553500403",
      "views": 1,
-     "views_checked": "2026-12-05T09:47:57+05:30"
+     "views_checked": "2026-12-05T10:07:05+05:30"
     }
    },
    "variant": {
@@ -5796,7 +5798,7 @@
      "shares": 0,
      "saved": 0,
      "views": 0,
-     "views_checked": "2026-12-05T09:47:55+05:30"
+     "views_checked": "2026-12-05T10:07:01+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -5810,7 +5812,7 @@
      "url": "https://www.facebook.com/reel/1848895079584762/",
      "story_id": "1483002680629642",
      "views": 0,
-     "views_checked": "2026-12-05T09:47:56+05:30"
+     "views_checked": "2026-12-05T10:07:02+05:30"
     }
    },
    "variant": {
@@ -5874,10 +5876,58 @@
     "v": 2
    },
    "duplicate_of": null,
-   "platforms": {},
+   "platforms": {
+    "instagram": {
+     "status": "posted",
+     "attempts": 0,
+     "updated": "2026-12-05T10:03:26+05:30",
+     "container_id": "17869905249696997",
+     "at": "2026-12-05T10:03:26+05:30",
+     "day": "2026-12-05",
+     "id": "18488838280112221",
+     "url": "https://www.instagram.com/reel/DgjbfKrJFAS/",
+     "story_id": "18123841493517611",
+     "reach": 0,
+     "watch_s": 0.0,
+     "skip": 0.0,
+     "shares": 0,
+     "saved": 0,
+     "views": 0,
+     "views_checked": "2026-12-05T10:07:04+05:30"
+    },
+    "facebook": {
+     "status": "posted",
+     "attempts": 0,
+     "updated": "2026-12-05T10:05:09+05:30",
+     "video_id": "1491586366421521",
+     "finished": true,
+     "at": "2026-12-05T10:05:09+05:30",
+     "day": "2026-12-05",
+     "id": "1491586366421521",
+     "url": "https://www.facebook.com/reel/1491586366421521/",
+     "story_id": "1448999337292388",
+     "views": 0,
+     "views_checked": "2026-12-05T10:07:05+05:30"
+    }
+   },
    "variant": {
     "style": "question",
-    "tags": 10
+    "tags": 10,
+    "hour": 10,
+    "trend": {
+     "tags": [
+      "ghost"
+     ],
+     "style": false,
+     "hour": false,
+     "tag_count": false,
+     "research": "2026-12-03"
+    },
+    "edit": {
+     "max_s": 45.0,
+     "hook": "WITCHES HOST BONE HOLI",
+     "trimmed": false
+    }
    },
    "prepared_at": "2026-12-04T15:26:20+05:30"
   },
@@ -5981,7 +6031,7 @@
      "shares": 0,
      "saved": 0,
      "views": 0,
-     "views_checked": "2026-12-05T09:47:52+05:30"
+     "views_checked": "2026-12-05T10:06:57+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -5995,7 +6045,7 @@
      "url": "https://www.facebook.com/reel/1681482190026346/",
      "story_id": "1669964288107220",
      "views": 0,
-     "views_checked": "2026-12-05T09:47:53+05:30"
+     "views_checked": "2026-12-05T10:06:59+05:30"
     }
    },
    "variant": {
@@ -6064,34 +6114,53 @@
     "tags": 6
    },
    "prepared_at": "2026-12-05T08:05:02+05:30"
+  },
+  "18b08a0ef978660ed0f99aaea5a5b832": {
+   "file_id": "1VSAKEB1Qp7DmTxd6uSXka1i2aRXP4Uga",
+   "name": "23.mp4",
+   "niche": "horror",
+   "first_seen": "2026-12-05T10:05:21+05:30",
+   "phash": [
+    4611777471418153735,
+    649933465303592747,
+    2242717431448406862
+   ],
+   "caption": {
+    "ig_caption": "Pahadi par bhatakta alien bhoot 👽\n.\n.\n#scarystories #hindihorror #darr",
+    "yt_title": "Trapped Alien On The Mountain #shorts",
+    "yt_description": "Two boys encounter an extraterrestrial creature trapped in the mysterious mountains and help it escape. Would you dare set foot on that cursed peak?\n\n#horror #bhoot #darr #alien #hindihorror",
+    "yt_tags": [
+     "horror",
+     "bhoot",
+     "darr",
+     "alien",
+     "hindihorror",
+     "scarystories",
+     "ghoststory",
+     "paranormal",
+     "ufosightings",
+     "bhootwala",
+     "scary",
+     "creepy",
+     "horrorstories",
+     "shorts"
+    ],
+    "screen_hook": "TRAPPED ALIEN IN THE MOUNTAIN",
+    "summary": "Two boys discover an angry trapped alien entity in the mountains and activate its glowing UFO device to send it back home.",
+    "best_start": 0.0,
+    "source": "gemini-video",
+    "v": 2
+   },
+   "duplicate_of": null,
+   "platforms": {},
+   "variant": {
+    "style": "short",
+    "tags": 3
+   },
+   "prepared_at": "2026-12-05T10:06:07+05:30"
   }
  },
  "runs": [
-  {
-   "type": "post",
-   "errors": 0,
-   "rows": [
-    [
-     "aesthetic",
-     "all",
-     "—",
-     "nothing due — next slot 6pm (today: 6pm, 9pm)"
-    ],
-    [
-     "gta",
-     "all",
-     "—",
-     "nothing due — next slot 3pm (today: 3pm, 6pm)"
-    ],
-    [
-     "horror",
-     "all",
-     "—",
-     "nothing due — next slot 8am (today: 8am, 10am)"
-    ]
-   ],
-   "at": "2026-12-03T07:47:33+05:30"
-  },
   {
    "type": "post",
    "errors": 1,
@@ -11408,16 +11477,65 @@
     ]
    ],
    "at": "2026-12-05T09:47:21+05:30"
+  },
+  {
+   "type": "post",
+   "errors": 0,
+   "rows": [
+    [
+     "aesthetic",
+     "all",
+     "—",
+     "nothing due — next slot 8pm (today: 8am, 8pm)"
+    ],
+    [
+     "gta",
+     "all",
+     "—",
+     "nothing due — next slot 12pm (today: 12pm, 5pm)"
+    ],
+    [
+     "horror",
+     "instagram",
+     "616.mp4",
+     "✅ https://www.instagram.com/reel/DgjbfKrJFAS/"
+    ],
+    [
+     "horror",
+     "instagram story",
+     "616.mp4",
+     "✅ shared to Story"
+    ],
+    [
+     "horror",
+     "facebook",
+     "616.mp4",
+     "✅ https://www.facebook.com/reel/1491586366421521/"
+    ],
+    [
+     "horror",
+     "facebook story",
+     "616.mp4",
+     "✅ shared to Story"
+    ],
+    [
+     "horror",
+     "next",
+     "23.mp4",
+     "🧠 AI watched it — hook: TRAPPED ALIEN IN THE MOUNTAIN"
+    ]
+   ],
+   "at": "2026-12-05T10:06:10+05:30"
   }
  ],
  "stock": {
   "aesthetic": 2018,
   "gta": 585,
-  "horror": 845
+  "horror": 844
  },
  "inventory": {
   "aesthetic": {
-   "at": "2026-12-05T09:47:25+05:30",
+   "at": "2026-12-05T10:06:17+05:30",
    "in_drive": 2041,
    "inbox": 2018,
    "posted_folder": 22,
@@ -11452,7 +11570,7 @@
    "due_now": false
   },
   "gta": {
-   "at": "2026-12-05T09:47:27+05:30",
+   "at": "2026-12-05T10:06:20+05:30",
    "in_drive": 617,
    "inbox": 594,
    "posted_folder": 23,
@@ -11487,25 +11605,25 @@
    "due_now": false
   },
   "horror": {
-   "at": "2026-12-05T09:47:28+05:30",
+   "at": "2026-12-05T10:06:24+05:30",
    "in_drive": 866,
-   "inbox": 846,
-   "posted_folder": 20,
+   "inbox": 845,
+   "posted_folder": 21,
    "duplicates": 1,
    "failed": 0,
-   "new": 845,
+   "new": 844,
    "left": {
-    "instagram": 845,
-    "facebook": 845
+    "instagram": 844,
+    "facebook": 844
    },
    "posted": {
-    "instagram": 20,
-    "facebook": 20,
+    "instagram": 21,
+    "facebook": 21,
     "youtube": 0
    },
    "posted_today": {
-    "instagram": 0,
-    "facebook": 0,
+    "instagram": 1,
+    "facebook": 1,
     "youtube": 0
    },
    "per_day": 2,
@@ -11518,7 +11636,7 @@
     10,
     15
    ],
-   "next_hour": 10,
+   "next_hour": 15,
    "due_now": false
   }
  }
