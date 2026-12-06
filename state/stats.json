@@ -524,6 +524,47 @@
     "views": 0,
     "posts": 0
    }
+  },
+  "2026-12-07": {
+   "aesthetic/instagram": {
+    "followers": 2,
+    "posts": 33,
+    "username": "bliss_nglow"
+   },
+   "aesthetic/facebook": {
+    "followers": 0
+   },
+   "aesthetic/youtube": {
+    "followers": 1,
+    "views": 10,
+    "posts": 0
+   },
+   "gta/instagram": {
+    "followers": 7,
+    "posts": 28,
+    "username": "wanted_level_yts"
+   },
+   "gta/facebook": {
+    "followers": 0
+   },
+   "gta/youtube": {
+    "followers": 0,
+    "views": 0,
+    "posts": 0
+   },
+   "horror/instagram": {
+    "followers": 2,
+    "posts": 24,
+    "username": "darrdiaries_yts"
+   },
+   "horror/facebook": {
+    "followers": 160
+   },
+   "horror/youtube": {
+    "followers": 2,
+    "views": 0,
+    "posts": 0
+   }
   }
  },
  "latest": {
@@ -531,7 +572,7 @@
    "followers": 2,
    "posts": 33,
    "username": "bliss_nglow",
-   "at": "2026-12-06T23:47:38+05:30",
+   "at": "2026-12-07T00:02:26+05:30",
    "ok": true
   },
   "aesthetic/youtube": {
@@ -540,14 +581,14 @@
    "videos": 0,
    "handle": "@blissnglowshorts",
    "title": "Bliss N Glow",
-   "at": "2026-12-06T23:47:42+05:30",
+   "at": "2026-12-07T00:02:30+05:30",
    "ok": true
   },
   "gta/instagram": {
    "followers": 7,
    "posts": 28,
    "username": "wanted_level_yts",
-   "at": "2026-12-06T23:47:47+05:30",
+   "at": "2026-12-07T00:02:35+05:30",
    "ok": true
   },
   "gta/youtube": {
@@ -556,7 +597,7 @@
    "videos": 0,
    "handle": "@wantedlevel-yts",
    "title": "Wanted Level",
-   "at": "2026-12-06T23:47:53+05:30",
+   "at": "2026-12-07T00:02:39+05:30",
    "ok": true
   },
   "horror/youtube": {
@@ -565,35 +606,35 @@
    "videos": 0,
    "handle": "@darrdiaries-yts",
    "title": "Darr Diaries",
-   "at": "2026-12-06T23:48:04+05:30",
+   "at": "2026-12-07T00:02:49+05:30",
    "ok": true
   },
   "aesthetic/facebook": {
    "followers": 0,
    "name": "Bliss N Glow",
    "url": "https://www.facebook.com/1363246033549819",
-   "at": "2026-12-06T23:47:42+05:30",
+   "at": "2026-12-07T00:02:30+05:30",
    "ok": true
   },
   "gta/facebook": {
    "followers": 0,
    "name": "Wanted Level",
    "url": "https://www.facebook.com/1381962041676039",
-   "at": "2026-12-06T23:47:53+05:30",
+   "at": "2026-12-07T00:02:39+05:30",
    "ok": true
   },
   "horror/instagram": {
    "followers": 2,
    "posts": 24,
    "username": "darrdiaries_yts",
-   "at": "2026-12-06T23:47:59+05:30",
+   "at": "2026-12-07T00:02:44+05:30",
    "ok": true
   },
   "horror/facebook": {
    "followers": 160,
    "name": "Darr Diaries",
    "url": "https://www.facebook.com/728218937273915",
-   "at": "2026-12-06T23:48:03+05:30",
+   "at": "2026-12-07T00:02:49+05:30",
    "ok": true
   }
  },
@@ -1190,5 +1231,5 @@
    }
   ]
  },
- "updated": "2026-12-06T23:48:04+05:30"
+ "updated": "2026-12-07T00:02:49+05:30"
 }
