@@ -1,26 +1,5 @@
 {
  "plans": {
-  "2026-12-03/gta": {
-   "hours": [
-    15,
-    18
-   ],
-   "made": "2026-12-03T00:02:12+05:30"
-  },
-  "2026-12-03/horror": {
-   "hours": [
-    8,
-    10
-   ],
-   "made": "2026-12-03T00:02:17+05:30"
-  },
-  "2026-12-04/aesthetic": {
-   "hours": [
-    8,
-    20
-   ],
-   "made": "2026-12-04T00:02:05+05:30"
-  },
   "2026-12-04/gta": {
    "hours": [
     12,
@@ -97,6 +76,27 @@
     19
    ],
    "made": "2026-12-07T00:02:10+05:30"
+  },
+  "2026-12-08/aesthetic": {
+   "hours": [
+    12,
+    13
+   ],
+   "made": "2026-12-08T00:02:03+05:30"
+  },
+  "2026-12-08/gta": {
+   "hours": [
+    8,
+    13
+   ],
+   "made": "2026-12-08T00:02:10+05:30"
+  },
+  "2026-12-08/horror": {
+   "hours": [
+    19,
+    21
+   ],
+   "made": "2026-12-08T00:02:13+05:30"
   }
  },
  "arms": {
@@ -965,6 +965,20 @@
     "horror/facebook": 160
    },
    "posts": 12
+  },
+  "2026-12-08": {
+   "followers": {
+    "aesthetic/instagram": 2,
+    "aesthetic/youtube": 1,
+    "gta/instagram": 7,
+    "gta/youtube": 0,
+    "horror/youtube": 2,
+    "aesthetic/facebook": 0,
+    "gta/facebook": 0,
+    "horror/instagram": 2,
+    "horror/facebook": 160
+   },
+   "posts": 0
   }
  },
  "last_weekly": "2026-12-01T21:48:04+05:30"

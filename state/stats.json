@@ -565,6 +565,47 @@
     "views": 0,
     "posts": 0
    }
+  },
+  "2026-12-08": {
+   "aesthetic/instagram": {
+    "followers": 2,
+    "posts": 35,
+    "username": "bliss_nglow"
+   },
+   "aesthetic/facebook": {
+    "followers": 0
+   },
+   "aesthetic/youtube": {
+    "followers": 1,
+    "views": 10,
+    "posts": 0
+   },
+   "gta/instagram": {
+    "followers": 7,
+    "posts": 30,
+    "username": "wanted_level_yts"
+   },
+   "gta/facebook": {
+    "followers": 0
+   },
+   "gta/youtube": {
+    "followers": 0,
+    "views": 0,
+    "posts": 0
+   },
+   "horror/instagram": {
+    "followers": 2,
+    "posts": 26,
+    "username": "darrdiaries_yts"
+   },
+   "horror/facebook": {
+    "followers": 160
+   },
+   "horror/youtube": {
+    "followers": 2,
+    "views": 0,
+    "posts": 0
+   }
   }
  },
  "latest": {
@@ -572,7 +613,7 @@
    "followers": 2,
    "posts": 35,
    "username": "bliss_nglow",
-   "at": "2026-12-07T23:48:50+05:30",
+   "at": "2026-12-08T00:02:28+05:30",
    "ok": true
   },
   "aesthetic/youtube": {
@@ -581,14 +622,14 @@
    "videos": 0,
    "handle": "@blissnglowshorts",
    "title": "Bliss N Glow",
-   "at": "2026-12-07T23:48:54+05:30",
+   "at": "2026-12-08T00:02:32+05:30",
    "ok": true
   },
   "gta/instagram": {
    "followers": 7,
    "posts": 30,
    "username": "wanted_level_yts",
-   "at": "2026-12-07T23:48:58+05:30",
+   "at": "2026-12-08T00:02:35+05:30",
    "ok": true
   },
   "gta/youtube": {
@@ -597,7 +638,7 @@
    "videos": 0,
    "handle": "@wantedlevel-yts",
    "title": "Wanted Level",
-   "at": "2026-12-07T23:49:02+05:30",
+   "at": "2026-12-08T00:02:38+05:30",
    "ok": true
   },
   "horror/youtube": {
@@ -606,35 +647,35 @@
    "videos": 0,
    "handle": "@darrdiaries-yts",
    "title": "Darr Diaries",
-   "at": "2026-12-07T23:49:09+05:30",
+   "at": "2026-12-08T00:02:45+05:30",
    "ok": true
   },
   "aesthetic/facebook": {
    "followers": 0,
    "name": "Bliss N Glow",
    "url": "https://www.facebook.com/1363246033549819",
-   "at": "2026-12-07T23:48:53+05:30",
+   "at": "2026-12-08T00:02:31+05:30",
    "ok": true
   },
   "gta/facebook": {
    "followers": 0,
    "name": "Wanted Level",
    "url": "https://www.facebook.com/1381962041676039",
-   "at": "2026-12-07T23:49:02+05:30",
+   "at": "2026-12-08T00:02:38+05:30",
    "ok": true
   },
   "horror/instagram": {
    "followers": 2,
    "posts": 26,
    "username": "darrdiaries_yts",
-   "at": "2026-12-07T23:49:06+05:30",
+   "at": "2026-12-08T00:02:41+05:30",
    "ok": true
   },
   "horror/facebook": {
    "followers": 160,
    "name": "Darr Diaries",
    "url": "https://www.facebook.com/728218937273915",
-   "at": "2026-12-07T23:49:09+05:30",
+   "at": "2026-12-08T00:02:45+05:30",
    "ok": true
   }
  },
@@ -744,7 +785,7 @@
     "at": "2026-12-07T18:17:10+0000",
     "likes": 0,
     "comments": 0,
-    "views": 0,
+    "views": 2,
     "caption": "POV: you let your friend drive after one too many at the pool.\nWould you survive"
    },
    {
@@ -940,7 +981,7 @@
    {
     "url": "https://www.facebook.com/reel/1455410792946616/",
     "at": "2026-12-07T16:37:29+0000",
-    "views": 203,
+    "views": 228,
     "likes": null,
     "comments": null,
     "caption": "POV: you let your friend drive after one too many at the pool.\nWould you survive"
@@ -948,7 +989,7 @@
    {
     "url": "https://www.facebook.com/reel/1787873170015383/",
     "at": "2026-12-07T07:34:05+0000",
-    "views": 170,
+    "views": 173,
     "likes": null,
     "comments": null,
     "caption": "POV: You skipped the NPC dialogue and now you have to guess the order 💀🍸\nBro wen"
@@ -1231,5 +1272,5 @@
    }
   ]
  },
- "updated": "2026-12-07T23:49:09+05:30"
+ "updated": "2026-12-08T00:02:45+05:30"
 }
