@@ -528,7 +528,7 @@
   "2026-12-07": {
    "aesthetic/instagram": {
     "followers": 2,
-    "posts": 34,
+    "posts": 35,
     "username": "bliss_nglow"
    },
    "aesthetic/facebook": {
@@ -554,7 +554,7 @@
    },
    "horror/instagram": {
     "followers": 2,
-    "posts": 24,
+    "posts": 25,
     "username": "darrdiaries_yts"
    },
    "horror/facebook": {
@@ -570,9 +570,9 @@
  "latest": {
   "aesthetic/instagram": {
    "followers": 2,
-   "posts": 34,
+   "posts": 35,
    "username": "bliss_nglow",
-   "at": "2026-12-07T16:47:53+05:30",
+   "at": "2026-12-07T17:09:07+05:30",
    "ok": true
   },
   "aesthetic/youtube": {
@@ -581,14 +581,14 @@
    "videos": 0,
    "handle": "@blissnglowshorts",
    "title": "Bliss N Glow",
-   "at": "2026-12-07T16:47:56+05:30",
+   "at": "2026-12-07T17:09:13+05:30",
    "ok": true
   },
   "gta/instagram": {
    "followers": 7,
    "posts": 29,
    "username": "wanted_level_yts",
-   "at": "2026-12-07T16:47:59+05:30",
+   "at": "2026-12-07T17:09:20+05:30",
    "ok": true
   },
   "gta/youtube": {
@@ -597,7 +597,7 @@
    "videos": 0,
    "handle": "@wantedlevel-yts",
    "title": "Wanted Level",
-   "at": "2026-12-07T16:48:02+05:30",
+   "at": "2026-12-07T17:09:27+05:30",
    "ok": true
   },
   "horror/youtube": {
@@ -606,40 +606,48 @@
    "videos": 0,
    "handle": "@darrdiaries-yts",
    "title": "Darr Diaries",
-   "at": "2026-12-07T16:48:09+05:30",
+   "at": "2026-12-07T17:09:36+05:30",
    "ok": true
   },
   "aesthetic/facebook": {
    "followers": 0,
    "name": "Bliss N Glow",
    "url": "https://www.facebook.com/1363246033549819",
-   "at": "2026-12-07T16:47:56+05:30",
+   "at": "2026-12-07T17:09:13+05:30",
    "ok": true
   },
   "gta/facebook": {
    "followers": 0,
    "name": "Wanted Level",
    "url": "https://www.facebook.com/1381962041676039",
-   "at": "2026-12-07T16:48:02+05:30",
+   "at": "2026-12-07T17:09:27+05:30",
    "ok": true
   },
   "horror/instagram": {
    "followers": 2,
-   "posts": 24,
+   "posts": 25,
    "username": "darrdiaries_yts",
-   "at": "2026-12-07T16:48:05+05:30",
+   "at": "2026-12-07T17:09:31+05:30",
    "ok": true
   },
   "horror/facebook": {
    "followers": 160,
    "name": "Darr Diaries",
    "url": "https://www.facebook.com/728218937273915",
-   "at": "2026-12-07T16:48:08+05:30",
+   "at": "2026-12-07T17:09:36+05:30",
    "ok": true
   }
  },
  "recent": {
   "aesthetic/instagram": [
+   {
+    "url": "https://www.instagram.com/reel/DgpVENnhuvf/",
+    "at": "2026-12-07T11:32:39+0000",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "caption": "We really swapped everything overnight and never looked back ✨🤍 Which skincare e"
+   },
    {
     "url": "https://www.instagram.com/reel/DgoXRI1Bci1/",
     "at": "2026-12-07T02:32:34+0000",
@@ -727,14 +735,6 @@
     "comments": 0,
     "views": 106,
     "caption": "Leaving negativity behind in style ✨🤍\nWho else is ready for cozy jacket season?\n"
-   },
-   {
-    "url": "https://www.instagram.com/reel/DgaUZXNoXpl/",
-    "at": "2026-12-01T15:38:13+0000",
-    "likes": 1,
-    "comments": 0,
-    "views": 106,
-    "caption": "POV: stepping outside like you own the world today ✨🤍\nWho else loves a long coat"
    }
   ],
   "aesthetic/youtube": [],
@@ -840,6 +840,14 @@
   "horror/youtube": [],
   "aesthetic/facebook": [
    {
+    "url": "https://www.facebook.com/reel/2612368999280721/",
+    "at": "2026-12-07T11:33:22+0000",
+    "views": 0,
+    "likes": null,
+    "comments": null,
+    "caption": "We really swapped everything overnight and never looked back ✨🤍 Which skincare e"
+   },
+   {
     "url": "https://www.facebook.com/reel/1182117874320828/",
     "at": "2026-12-07T02:33:18+0000",
     "views": 1,
@@ -926,21 +934,13 @@
     "likes": null,
     "comments": null,
     "caption": "Leaving negativity behind in style ✨🤍\nWho else is ready for cozy jacket season?\n"
-   },
-   {
-    "url": "https://www.facebook.com/reel/1511347027518461/",
-    "at": "2026-12-01T15:38:59+0000",
-    "views": 0,
-    "likes": null,
-    "comments": null,
-    "caption": "POV: stepping outside like you own the world today ✨🤍\nWho else loves a long coat"
    }
   ],
   "gta/facebook": [
    {
     "url": "https://www.facebook.com/reel/1787873170015383/",
     "at": "2026-12-07T07:34:05+0000",
-    "views": 97,
+    "views": 103,
     "likes": null,
     "comments": null,
     "caption": "POV: You skipped the NPC dialogue and now you have to guess the order 💀🍸\nBro wen"
@@ -1036,6 +1036,14 @@
   ],
   "horror/instagram": [
    {
+    "url": "https://www.instagram.com/reel/DgpVchmhyOb/",
+    "at": "2026-12-07T11:35:51+0000",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "caption": "Jhooth bolte hi ped nigal gaya 😱\n.\n.\n#bhutiyakahani #hindihorror #darr"
+   },
+   {
     "url": "https://www.instagram.com/reel/Dgmimhgy8rQ/",
     "at": "2026-12-06T09:33:12+0000",
     "likes": 0,
@@ -1122,17 +1130,17 @@
     "comments": 0,
     "views": 1,
     "caption": "My hands were shaking while recording this from my window.\nWould you stay and wa"
-   },
-   {
-    "url": "https://www.instagram.com/reel/DgaCqeEumWR/",
-    "at": "2026-12-01T13:03:17+0000",
-    "likes": 0,
-    "comments": 0,
-    "views": 3,
-    "caption": "Never alone in the dark 💀\n.\n.\n#ghost #scary #paranormal"
    }
   ],
   "horror/facebook": [
+   {
+    "url": "https://www.facebook.com/reel/1142629495229548/",
+    "at": "2026-12-07T11:36:47+0000",
+    "views": 0,
+    "likes": null,
+    "comments": null,
+    "caption": "Jhooth bolte hi ped nigal gaya 😱\n.\n.\n#bhutiyakahani #hindihorror #darr"
+   },
    {
     "url": "https://www.facebook.com/reel/2203418123860920/",
     "at": "2026-12-06T09:34:20+0000",
@@ -1220,16 +1228,8 @@
     "likes": null,
     "comments": null,
     "caption": "My hands were shaking while recording this from my window.\nWould you stay and wa"
-   },
-   {
-    "url": "https://www.facebook.com/reel/29256846077307806/",
-    "at": "2026-12-01T12:46:12+0000",
-    "views": 0,
-    "likes": null,
-    "comments": null,
-    "caption": "Never alone in the dark 💀\n.\n.\n#ghost #scary #paranormal"
    }
   ]
  },
- "updated": "2026-12-07T16:48:09+05:30"
+ "updated": "2026-12-07T17:09:36+05:30"
 }
