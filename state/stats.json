@@ -541,7 +541,7 @@
    },
    "gta/instagram": {
     "followers": 7,
-    "posts": 29,
+    "posts": 30,
     "username": "wanted_level_yts"
    },
    "gta/facebook": {
@@ -572,7 +572,7 @@
    "followers": 2,
    "posts": 35,
    "username": "bliss_nglow",
-   "at": "2026-12-07T23:37:43+05:30",
+   "at": "2026-12-07T23:48:50+05:30",
    "ok": true
   },
   "aesthetic/youtube": {
@@ -581,14 +581,14 @@
    "videos": 0,
    "handle": "@blissnglowshorts",
    "title": "Bliss N Glow",
-   "at": "2026-12-07T23:37:47+05:30",
+   "at": "2026-12-07T23:48:54+05:30",
    "ok": true
   },
   "gta/instagram": {
    "followers": 7,
-   "posts": 29,
+   "posts": 30,
    "username": "wanted_level_yts",
-   "at": "2026-12-07T23:37:50+05:30",
+   "at": "2026-12-07T23:48:58+05:30",
    "ok": true
   },
   "gta/youtube": {
@@ -597,7 +597,7 @@
    "videos": 0,
    "handle": "@wantedlevel-yts",
    "title": "Wanted Level",
-   "at": "2026-12-07T23:37:54+05:30",
+   "at": "2026-12-07T23:49:02+05:30",
    "ok": true
   },
   "horror/youtube": {
@@ -606,35 +606,35 @@
    "videos": 0,
    "handle": "@darrdiaries-yts",
    "title": "Darr Diaries",
-   "at": "2026-12-07T23:38:03+05:30",
+   "at": "2026-12-07T23:49:09+05:30",
    "ok": true
   },
   "aesthetic/facebook": {
    "followers": 0,
    "name": "Bliss N Glow",
    "url": "https://www.facebook.com/1363246033549819",
-   "at": "2026-12-07T23:37:46+05:30",
+   "at": "2026-12-07T23:48:53+05:30",
    "ok": true
   },
   "gta/facebook": {
    "followers": 0,
    "name": "Wanted Level",
    "url": "https://www.facebook.com/1381962041676039",
-   "at": "2026-12-07T23:37:54+05:30",
+   "at": "2026-12-07T23:49:02+05:30",
    "ok": true
   },
   "horror/instagram": {
    "followers": 2,
    "posts": 26,
    "username": "darrdiaries_yts",
-   "at": "2026-12-07T23:37:58+05:30",
+   "at": "2026-12-07T23:49:06+05:30",
    "ok": true
   },
   "horror/facebook": {
    "followers": 160,
    "name": "Darr Diaries",
    "url": "https://www.facebook.com/728218937273915",
-   "at": "2026-12-07T23:38:02+05:30",
+   "at": "2026-12-07T23:49:09+05:30",
    "ok": true
   }
  },
@@ -740,6 +740,14 @@
   "aesthetic/youtube": [],
   "gta/instagram": [
    {
+    "url": "https://www.instagram.com/reel/DgqCGEoxLqF/",
+    "at": "2026-12-07T18:17:10+0000",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "caption": "POV: you let your friend drive after one too many at the pool.\nWould you survive"
+   },
+   {
     "url": "https://www.instagram.com/reel/Dgo5pHOKXhP/",
     "at": "2026-12-07T07:33:04+0000",
     "likes": 0,
@@ -826,14 +834,6 @@
     "comments": 0,
     "views": 114,
     "caption": "POV: You have no idea what buttons to press when the dancing starts. Would you l"
-   },
-   {
-    "url": "https://www.instagram.com/reel/DgZ_iDAIuYF/",
-    "at": "2026-12-01T12:35:54+0000",
-    "likes": 0,
-    "comments": 0,
-    "views": 136,
-    "caption": "POV: You boot up GTA 6 and your main mission is keeping Lucia happy. 💀\nSimping a"
    }
   ],
   "gta/youtube": [],
@@ -940,7 +940,7 @@
    {
     "url": "https://www.facebook.com/reel/1455410792946616/",
     "at": "2026-12-07T16:37:29+0000",
-    "views": 153,
+    "views": 203,
     "likes": null,
     "comments": null,
     "caption": "POV: you let your friend drive after one too many at the pool.\nWould you survive"
@@ -1231,5 +1231,5 @@
    }
   ]
  },
- "updated": "2026-12-07T23:38:03+05:30"
+ "updated": "2026-12-07T23:49:09+05:30"
 }
