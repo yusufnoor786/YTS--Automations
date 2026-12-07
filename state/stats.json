@@ -528,7 +528,7 @@
   "2026-12-07": {
    "aesthetic/instagram": {
     "followers": 2,
-    "posts": 33,
+    "posts": 34,
     "username": "bliss_nglow"
    },
    "aesthetic/facebook": {
@@ -570,9 +570,9 @@
  "latest": {
   "aesthetic/instagram": {
    "followers": 2,
-   "posts": 33,
+   "posts": 34,
    "username": "bliss_nglow",
-   "at": "2026-12-07T07:47:37+05:30",
+   "at": "2026-12-07T08:04:44+05:30",
    "ok": true
   },
   "aesthetic/youtube": {
@@ -581,14 +581,14 @@
    "videos": 0,
    "handle": "@blissnglowshorts",
    "title": "Bliss N Glow",
-   "at": "2026-12-07T07:47:41+05:30",
+   "at": "2026-12-07T08:04:47+05:30",
    "ok": true
   },
   "gta/instagram": {
    "followers": 7,
    "posts": 28,
    "username": "wanted_level_yts",
-   "at": "2026-12-07T07:47:45+05:30",
+   "at": "2026-12-07T08:04:49+05:30",
    "ok": true
   },
   "gta/youtube": {
@@ -597,7 +597,7 @@
    "videos": 0,
    "handle": "@wantedlevel-yts",
    "title": "Wanted Level",
-   "at": "2026-12-07T07:47:49+05:30",
+   "at": "2026-12-07T08:04:51+05:30",
    "ok": true
   },
   "horror/youtube": {
@@ -606,40 +606,48 @@
    "videos": 0,
    "handle": "@darrdiaries-yts",
    "title": "Darr Diaries",
-   "at": "2026-12-07T07:47:57+05:30",
+   "at": "2026-12-07T08:04:55+05:30",
    "ok": true
   },
   "aesthetic/facebook": {
    "followers": 0,
    "name": "Bliss N Glow",
    "url": "https://www.facebook.com/1363246033549819",
-   "at": "2026-12-07T07:47:41+05:30",
+   "at": "2026-12-07T08:04:46+05:30",
    "ok": true
   },
   "gta/facebook": {
    "followers": 0,
    "name": "Wanted Level",
    "url": "https://www.facebook.com/1381962041676039",
-   "at": "2026-12-07T07:47:49+05:30",
+   "at": "2026-12-07T08:04:51+05:30",
    "ok": true
   },
   "horror/instagram": {
    "followers": 2,
    "posts": 24,
    "username": "darrdiaries_yts",
-   "at": "2026-12-07T07:47:53+05:30",
+   "at": "2026-12-07T08:04:53+05:30",
    "ok": true
   },
   "horror/facebook": {
    "followers": 160,
    "name": "Darr Diaries",
    "url": "https://www.facebook.com/728218937273915",
-   "at": "2026-12-07T07:47:56+05:30",
+   "at": "2026-12-07T08:04:55+05:30",
    "ok": true
   }
  },
  "recent": {
   "aesthetic/instagram": [
+   {
+    "url": "https://www.instagram.com/reel/DgoXRI1Bci1/",
+    "at": "2026-12-07T02:32:34+0000",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "caption": "Passenger princess duties on a chilly afternoon. ✨\nWhat is your go-to comfy erra"
+   },
    {
     "url": "https://www.instagram.com/reel/DgmUyuzzynQ/",
     "at": "2026-12-06T07:32:32+0000",
@@ -727,14 +735,6 @@
     "comments": 0,
     "views": 106,
     "caption": "POV: stepping outside like you own the world today ✨🤍\nWho else loves a long coat"
-   },
-   {
-    "url": "https://www.instagram.com/reel/DgZ_KkSICKz/",
-    "at": "2026-12-01T12:32:41+0000",
-    "likes": 0,
-    "comments": 0,
-    "views": 112,
-    "caption": "Soft steps and winter layers. ✨🤍\n\nWhat is your go-to jacket for cold days?\n.\n.\n#"
    }
   ],
   "aesthetic/youtube": [],
@@ -840,6 +840,14 @@
   "horror/youtube": [],
   "aesthetic/facebook": [
    {
+    "url": "https://www.facebook.com/reel/1182117874320828/",
+    "at": "2026-12-07T02:33:18+0000",
+    "views": 0,
+    "likes": null,
+    "comments": null,
+    "caption": "Passenger princess duties on a chilly afternoon. ✨\nWhat is your go-to comfy erra"
+   },
+   {
     "url": "https://www.facebook.com/reel/1032039916648378/",
     "at": "2026-12-06T07:33:14+0000",
     "views": 40,
@@ -926,14 +934,6 @@
     "likes": null,
     "comments": null,
     "caption": "POV: stepping outside like you own the world today ✨🤍\nWho else loves a long coat"
-   },
-   {
-    "url": "https://www.facebook.com/reel/2331535177634464/",
-    "at": "2026-12-01T12:33:24+0000",
-    "views": 0,
-    "likes": null,
-    "comments": null,
-    "caption": "Soft steps and winter layers. ✨🤍\n\nWhat is your go-to jacket for cold days?\n.\n.\n#"
    }
   ],
   "gta/facebook": [
@@ -1231,5 +1231,5 @@
    }
   ]
  },
- "updated": "2026-12-07T07:47:57+05:30"
+ "updated": "2026-12-07T08:04:55+05:30"
 }
