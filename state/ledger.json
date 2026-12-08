@@ -6982,7 +6982,7 @@
      "shares": 0,
      "saved": 0,
      "views": 108,
-     "views_checked": "2026-12-08T18:47:54+05:30",
+     "views_checked": "2026-12-08T19:06:56+05:30",
      "dead": false
     },
     "facebook": {
@@ -6997,7 +6997,7 @@
      "url": "https://www.facebook.com/reel/1182117874320828/",
      "story_id": "1478706047024828",
      "views": 1,
-     "views_checked": "2026-12-08T18:47:55+05:30"
+     "views_checked": "2026-12-08T19:06:57+05:30"
     }
    },
    "variant": {
@@ -7173,7 +7173,7 @@
      "shares": 0,
      "saved": 0,
      "views": 0,
-     "views_checked": "2026-12-08T18:47:59+05:30",
+     "views_checked": "2026-12-08T19:07:02+05:30",
      "dead": true,
      "dead_at": "2026-12-08T17:18:05+05:30"
     },
@@ -7189,7 +7189,7 @@
      "url": "https://www.facebook.com/reel/1142629495229548/",
      "story_id": "1202073206111243",
      "views": 0,
-     "views_checked": "2026-12-08T18:47:59+05:30"
+     "views_checked": "2026-12-08T19:07:03+05:30"
     }
    },
    "variant": {
@@ -7268,7 +7268,7 @@
      "shares": 0,
      "saved": 0,
      "views": 121,
-     "views_checked": "2026-12-08T18:47:56+05:30",
+     "views_checked": "2026-12-08T19:06:59+05:30",
      "dead": false
     },
     "facebook": {
@@ -7283,7 +7283,7 @@
      "url": "https://www.facebook.com/reel/1787873170015383/",
      "story_id": "2932499710457432",
      "views": 178,
-     "views_checked": "2026-12-08T18:47:57+05:30"
+     "views_checked": "2026-12-08T19:07:00+05:30"
     }
    },
    "variant": {
@@ -7361,7 +7361,7 @@
      "shares": 0,
      "saved": 0,
      "views": 184,
-     "views_checked": "2026-12-08T18:47:54+05:30",
+     "views_checked": "2026-12-08T19:06:56+05:30",
      "dead": false
     },
     "facebook": {
@@ -7376,7 +7376,7 @@
      "url": "https://www.facebook.com/reel/2612368999280721/",
      "story_id": "4949891118579315",
      "views": 0,
-     "views_checked": "2026-12-08T18:47:55+05:30"
+     "views_checked": "2026-12-08T19:06:58+05:30"
     }
    },
    "variant": {
@@ -7454,7 +7454,7 @@
      "shares": 0,
      "saved": 0,
      "views": 147,
-     "views_checked": "2026-12-08T18:47:57+05:30"
+     "views_checked": "2026-12-08T19:06:59+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -7468,7 +7468,7 @@
      "url": "https://www.facebook.com/reel/1455410792946616/",
      "story_id": "2307695659804841",
      "views": 260,
-     "views_checked": "2026-12-08T18:47:57+05:30"
+     "views_checked": "2026-12-08T19:07:01+05:30"
     }
    },
    "variant": {
@@ -7540,13 +7540,13 @@
      "id": "18149653945717433",
      "url": "https://www.instagram.com/reel/DgrXkx5xJT7/",
      "story_id": "17887588743628986",
-     "reach": 9,
+     "reach": 10,
      "watch_s": 1.2,
-     "skip": 90.0,
+     "skip": 100.0,
      "shares": 0,
      "saved": 0,
      "views": 13,
-     "views_checked": "2026-12-08T18:47:55+05:30"
+     "views_checked": "2026-12-08T19:06:57+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -7560,7 +7560,7 @@
      "url": "https://www.facebook.com/reel/2110175642970795/",
      "story_id": "1824511001994075",
      "views": 0,
-     "views_checked": "2026-12-08T18:47:56+05:30"
+     "views_checked": "2026-12-08T19:06:58+05:30"
     }
    },
    "variant": {
@@ -7641,7 +7641,9 @@
      "shares": 0,
      "saved": 0,
      "views": 0,
-     "views_checked": "2026-12-08T18:47:59+05:30"
+     "views_checked": "2026-12-08T19:07:02+05:30",
+     "dead": true,
+     "dead_at": "2026-12-08T19:07:02+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -7655,7 +7657,7 @@
      "url": "https://www.facebook.com/reel/4531298057137216/",
      "story_id": "1183818780844453",
      "views": 0,
-     "views_checked": "2026-12-08T18:48:00+05:30"
+     "views_checked": "2026-12-08T19:07:03+05:30"
     }
    },
    "variant": {
@@ -7721,10 +7723,56 @@
     "v": 2
    },
    "duplicate_of": null,
-   "platforms": {},
+   "platforms": {
+    "instagram": {
+     "status": "posted",
+     "attempts": 0,
+     "updated": "2026-12-08T19:03:12+05:30",
+     "container_id": "17870625804696997",
+     "at": "2026-12-08T19:03:12+05:30",
+     "day": "2026-12-08",
+     "id": "18101593868394496",
+     "url": "https://www.instagram.com/reel/DgsHpKCCj_T/",
+     "story_id": "18085789571453940",
+     "reach": 0,
+     "watch_s": 0.0,
+     "skip": 0.0,
+     "shares": 0,
+     "saved": 0,
+     "views": 0,
+     "views_checked": "2026-12-08T19:07:03+05:30"
+    },
+    "facebook": {
+     "status": "posted",
+     "attempts": 0,
+     "updated": "2026-12-08T19:04:52+05:30",
+     "video_id": "1529152169270713",
+     "finished": true,
+     "at": "2026-12-08T19:04:52+05:30",
+     "day": "2026-12-08",
+     "id": "1529152169270713",
+     "url": "https://www.facebook.com/reel/1529152169270713/",
+     "story_id": "1029431853555043",
+     "views": 0,
+     "views_checked": "2026-12-08T19:07:03+05:30"
+    }
+   },
    "variant": {
     "style": "question",
-    "tags": 5
+    "tags": 5,
+    "hour": 19,
+    "trend": {
+     "tags": [],
+     "style": false,
+     "hour": false,
+     "tag_count": true,
+     "research": "2026-12-05"
+    },
+    "edit": {
+     "max_s": 45.0,
+     "hook": "GHOST BUS CHASE IN NIGHT",
+     "trimmed": false
+    }
    },
    "prepared_at": "2026-12-07T19:07:59+05:30"
   },
@@ -7777,11 +7825,11 @@
      "story_id": "17910781428671136",
      "reach": 102,
      "watch_s": 12.4,
-     "skip": 16.7,
+     "skip": 16.5,
      "shares": 0,
      "saved": 0,
-     "views": 116,
-     "views_checked": "2026-12-08T18:47:57+05:30"
+     "views": 117,
+     "views_checked": "2026-12-08T19:07:00+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -7794,8 +7842,8 @@
      "id": "2645587619254094",
      "url": "https://www.facebook.com/reel/2645587619254094/",
      "story_id": "1503096458431751",
-     "views": 229,
-     "views_checked": "2026-12-08T18:47:58+05:30"
+     "views": 230,
+     "views_checked": "2026-12-08T19:07:01+05:30"
     }
    },
    "variant": {
@@ -7872,7 +7920,7 @@
      "shares": 0,
      "saved": 0,
      "views": 0,
-     "views_checked": "2026-12-08T18:47:57+05:30"
+     "views_checked": "2026-12-08T19:07:00+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -7886,7 +7934,7 @@
      "url": "https://www.facebook.com/reel/1921510568849302/",
      "story_id": "1692768049161122",
      "views": 219,
-     "views_checked": "2026-12-08T18:47:58+05:30"
+     "views_checked": "2026-12-08T19:07:01+05:30"
     }
    },
    "variant": {
@@ -7957,13 +8005,13 @@
      "id": "18113151034944525",
      "url": "https://www.instagram.com/reel/Dgreallzb4t/",
      "story_id": "18134749574308101",
-     "reach": 50,
-     "watch_s": 1.8,
-     "skip": 82.4,
+     "reach": 52,
+     "watch_s": 1.7,
+     "skip": 86.3,
      "shares": 0,
      "saved": 0,
-     "views": 53,
-     "views_checked": "2026-12-08T18:47:55+05:30"
+     "views": 54,
+     "views_checked": "2026-12-08T19:06:57+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -7977,7 +8025,7 @@
      "url": "https://www.facebook.com/reel/1630780955474372/",
      "story_id": "1047063548415855",
      "views": 0,
-     "views_checked": "2026-12-08T18:47:56+05:30"
+     "views_checked": "2026-12-08T19:06:58+05:30"
     }
    },
    "variant": {
@@ -8090,34 +8138,54 @@
     "tags": 3
    },
    "prepared_at": "2026-12-08T13:11:40+05:30"
+  },
+  "e08b3f90414810d650f6110898ee0ba0": {
+   "file_id": "1NVq0U8SKMVAOiBNNmG8WRCxcX40BrMut",
+   "name": "31.mkv",
+   "niche": "horror",
+   "first_seen": "2026-12-08T19:05:05+05:30",
+   "phash": [
+    3395185473979357979,
+    10886065974014293172,
+    5996834869716060947
+   ],
+   "caption": {
+    "ig_caption": "Never go near the haunted lake after dark... Would you survive this white witch?\n.\n.\n#bhoot #darr #hindihorror #bhutiyakahani #horrorstories #scarystories #khauf #paranormalindia #witch #hauntedlake",
+    "yt_title": "Face to Face with the Lake Witch #shorts",
+    "yt_description": "Kids dared to visit the cursed lake at night and woke up a terrifying white witch. Can they survive her wrath?\n\n#bhoot #darr #hindihorror #bhutiyakahani #horrorstories",
+    "yt_tags": [
+     "bhoot",
+     "darr",
+     "hindihorror",
+     "bhutiyakahani",
+     "horrorstories",
+     "scarystories",
+     "khauf",
+     "paranormalindia",
+     "witchhorror",
+     "hauntedlake",
+     "horror",
+     "scary",
+     "creepy",
+     "paranormal",
+     "shorts"
+    ],
+    "screen_hook": "WITCH BURNING IN WHITE FLAMES",
+    "summary": "Kids face a terrifying white-clad witch near a haunted lake and fight back using a magical glowing amulet.",
+    "best_start": 28.0,
+    "source": "gemini-video",
+    "v": 2
+   },
+   "duplicate_of": null,
+   "platforms": {},
+   "variant": {
+    "style": "question",
+    "tags": 10
+   },
+   "prepared_at": "2026-12-08T19:06:21+05:30"
   }
  },
  "runs": [
-  {
-   "type": "post",
-   "errors": 0,
-   "rows": [
-    [
-     "aesthetic",
-     "all",
-     "—",
-     "daily limit reached (2)"
-    ],
-    [
-     "gta",
-     "all",
-     "—",
-     "nothing due — next slot 5pm (today: 12pm, 5pm)"
-    ],
-    [
-     "horror",
-     "all",
-     "—",
-     "daily limit reached (2)"
-    ]
-   ],
-   "at": "2026-12-06T15:32:12+05:30"
-  },
   {
    "type": "post",
    "errors": 0,
@@ -13386,16 +13454,65 @@
     ]
    ],
    "at": "2026-12-08T18:47:27+05:30"
+  },
+  {
+   "type": "post",
+   "errors": 0,
+   "rows": [
+    [
+     "aesthetic",
+     "all",
+     "—",
+     "daily limit reached (2)"
+    ],
+    [
+     "gta",
+     "all",
+     "—",
+     "daily limit reached (2)"
+    ],
+    [
+     "horror",
+     "instagram",
+     "34.mp4",
+     "✅ https://www.instagram.com/reel/DgsHpKCCj_T/"
+    ],
+    [
+     "horror",
+     "instagram story",
+     "34.mp4",
+     "✅ shared to Story"
+    ],
+    [
+     "horror",
+     "facebook",
+     "34.mp4",
+     "✅ https://www.facebook.com/reel/1529152169270713/"
+    ],
+    [
+     "horror",
+     "facebook story",
+     "34.mp4",
+     "✅ shared to Story"
+    ],
+    [
+     "horror",
+     "next",
+     "31.mkv",
+     "🧠 AI watched it — hook: WITCH BURNING IN WHITE FLAMES"
+    ]
+   ],
+   "at": "2026-12-08T19:06:23+05:30"
   }
  ],
  "stock": {
   "aesthetic": 2011,
   "gta": 577,
-  "horror": 839
+  "horror": 838
  },
  "inventory": {
   "aesthetic": {
-   "at": "2026-12-08T18:47:31+05:30",
+   "at": "2026-12-08T19:06:26+05:30",
    "in_drive": 2041,
    "inbox": 2011,
    "posted_folder": 29,
@@ -13430,7 +13547,7 @@
    "due_now": false
   },
   "gta": {
-   "at": "2026-12-08T18:47:33+05:30",
+   "at": "2026-12-08T19:06:28+05:30",
    "in_drive": 617,
    "inbox": 586,
    "posted_folder": 31,
@@ -13465,25 +13582,25 @@
    "due_now": false
   },
   "horror": {
-   "at": "2026-12-08T18:47:35+05:30",
+   "at": "2026-12-08T19:06:29+05:30",
    "in_drive": 866,
-   "inbox": 840,
-   "posted_folder": 26,
+   "inbox": 839,
+   "posted_folder": 27,
    "duplicates": 1,
    "failed": 0,
-   "new": 839,
+   "new": 838,
    "left": {
-    "instagram": 839,
-    "facebook": 839
+    "instagram": 838,
+    "facebook": 838
    },
    "posted": {
-    "instagram": 26,
-    "facebook": 26,
+    "instagram": 27,
+    "facebook": 27,
     "youtube": 0
    },
    "posted_today": {
-    "instagram": 0,
-    "facebook": 0,
+    "instagram": 1,
+    "facebook": 1,
     "youtube": 0
    },
    "per_day": 2,
@@ -13496,7 +13613,7 @@
     19,
     21
    ],
-   "next_hour": 19,
+   "next_hour": 21,
    "due_now": false
   }
  }
