@@ -569,7 +569,7 @@
   "2026-12-08": {
    "aesthetic/instagram": {
     "followers": 2,
-    "posts": 36,
+    "posts": 37,
     "username": "bliss_nglow"
    },
    "aesthetic/facebook": {
@@ -582,7 +582,7 @@
    },
    "gta/instagram": {
     "followers": 7,
-    "posts": 31,
+    "posts": 32,
     "username": "wanted_level_yts"
    },
    "gta/facebook": {
@@ -611,9 +611,9 @@
  "latest": {
   "aesthetic/instagram": {
    "followers": 2,
-   "posts": 36,
+   "posts": 37,
    "username": "bliss_nglow",
-   "at": "2026-12-08T12:47:40+05:30",
+   "at": "2026-12-08T13:11:58+05:30",
    "ok": true
   },
   "aesthetic/youtube": {
@@ -622,14 +622,14 @@
    "videos": 0,
    "handle": "@blissnglowshorts",
    "title": "Bliss N Glow",
-   "at": "2026-12-08T12:47:44+05:30",
+   "at": "2026-12-08T13:12:03+05:30",
    "ok": true
   },
   "gta/instagram": {
    "followers": 7,
-   "posts": 31,
+   "posts": 32,
    "username": "wanted_level_yts",
-   "at": "2026-12-08T12:47:47+05:30",
+   "at": "2026-12-08T13:12:08+05:30",
    "ok": true
   },
   "gta/youtube": {
@@ -638,7 +638,7 @@
    "videos": 0,
    "handle": "@wantedlevel-yts",
    "title": "Wanted Level",
-   "at": "2026-12-08T12:47:50+05:30",
+   "at": "2026-12-08T13:12:13+05:30",
    "ok": true
   },
   "horror/youtube": {
@@ -647,46 +647,54 @@
    "videos": 0,
    "handle": "@darrdiaries-yts",
    "title": "Darr Diaries",
-   "at": "2026-12-08T12:47:58+05:30",
+   "at": "2026-12-08T13:12:22+05:30",
    "ok": true
   },
   "aesthetic/facebook": {
    "followers": 0,
    "name": "Bliss N Glow",
    "url": "https://www.facebook.com/1363246033549819",
-   "at": "2026-12-08T12:47:43+05:30",
+   "at": "2026-12-08T13:12:03+05:30",
    "ok": true
   },
   "gta/facebook": {
    "followers": 0,
    "name": "Wanted Level",
    "url": "https://www.facebook.com/1381962041676039",
-   "at": "2026-12-08T12:47:50+05:30",
+   "at": "2026-12-08T13:12:12+05:30",
    "ok": true
   },
   "horror/instagram": {
    "followers": 2,
    "posts": 26,
    "username": "darrdiaries_yts",
-   "at": "2026-12-08T12:47:54+05:30",
+   "at": "2026-12-08T13:12:17+05:30",
    "ok": true
   },
   "horror/facebook": {
    "followers": 160,
    "name": "Darr Diaries",
    "url": "https://www.facebook.com/728218937273915",
-   "at": "2026-12-08T12:47:58+05:30",
+   "at": "2026-12-08T13:12:22+05:30",
    "ok": true
   }
  },
  "recent": {
   "aesthetic/instagram": [
    {
+    "url": "https://www.instagram.com/reel/Dgreallzb4t/",
+    "at": "2026-12-08T07:32:45+0000",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "caption": "Channeling cozy winter layers and quiet confidence. ✨🤍\nWhat is your go-to color "
+   },
+   {
     "url": "https://www.instagram.com/reel/DgrXkx5xJT7/",
     "at": "2026-12-08T06:33:03+0000",
     "likes": 0,
     "comments": 0,
-    "views": 0,
+    "views": 7,
     "caption": "Soft days in the city and finding joy in little moments ✨\n\nWhat is your go-to co"
    },
    {
@@ -768,18 +776,18 @@
     "comments": 0,
     "views": 32,
     "caption": "Soft mornings hit different ✨🤍🌸\n.\n.\n#aestheticreels #thatgirl #softlife #cozyhom"
-   },
-   {
-    "url": "https://www.instagram.com/reel/Dgcj9zxS74y/",
-    "at": "2026-12-02T12:32:42+0000",
-    "likes": 0,
-    "comments": 0,
-    "views": 107,
-    "caption": "Slow days are my favorite kind of luxury. 🤍✨\nWhere are we eating this weekend?\n."
    }
   ],
   "aesthetic/youtube": [],
   "gta/instagram": [
+   {
+    "url": "https://www.instagram.com/reel/DgrfHAjz10g/",
+    "at": "2026-12-08T07:38:53+0000",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "caption": "Too fast for Vice City 🔥🚘\n.\n.\n#gta6 #gta #gaming"
+   },
    {
     "url": "https://www.instagram.com/reel/Dgq8Nf_Koas/",
     "at": "2026-12-08T02:33:57+0000",
@@ -867,19 +875,19 @@
     "comments": 0,
     "views": 0,
     "caption": "Bro had everyone completely fooled for a second. 💀\nStrip club visits in GTA 6 ar"
-   },
-   {
-    "url": "https://www.instagram.com/reel/Dgckf9xSUNu/",
-    "at": "2026-12-02T12:37:27+0000",
-    "likes": 0,
-    "comments": 0,
-    "views": 2,
-    "caption": "These GTA 6 tricks are about to save you so much time and cash. 🔥\n\nWhich tip are"
    }
   ],
   "gta/youtube": [],
   "horror/youtube": [],
   "aesthetic/facebook": [
+   {
+    "url": "https://www.facebook.com/reel/1630780955474372/",
+    "at": "2026-12-08T07:33:27+0000",
+    "views": 0,
+    "likes": null,
+    "comments": null,
+    "caption": "Channeling cozy winter layers and quiet confidence. ✨🤍\nWhat is your go-to color "
+   },
    {
     "url": "https://www.facebook.com/reel/2110175642970795/",
     "at": "2026-12-08T06:33:47+0000",
@@ -967,21 +975,21 @@
     "likes": null,
     "comments": null,
     "caption": "Soft mornings hit different ✨🤍🌸\n.\n.\n#aestheticreels #thatgirl #softlife #cozyhom"
-   },
-   {
-    "url": "https://www.facebook.com/reel/1808572817106022/",
-    "at": "2026-12-02T12:33:30+0000",
-    "views": 28,
-    "likes": null,
-    "comments": null,
-    "caption": "Slow days are my favorite kind of luxury. 🤍✨\nWhere are we eating this weekend?\n."
    }
   ],
   "gta/facebook": [
    {
+    "url": "https://www.facebook.com/reel/1921510568849302/",
+    "at": "2026-12-08T07:39:47+0000",
+    "views": 0,
+    "likes": null,
+    "comments": null,
+    "caption": "Too fast for Vice City 🔥🚘\n.\n.\n#gta6 #gta #gaming"
+   },
+   {
     "url": "https://www.facebook.com/reel/2645587619254094/",
     "at": "2026-12-08T02:35:02+0000",
-    "views": 211,
+    "views": 212,
     "likes": null,
     "comments": null,
     "caption": "POV: you're just trying to buy souvenirs after surviving another shootout.\nWould"
@@ -1065,14 +1073,6 @@
     "likes": null,
     "comments": null,
     "caption": "Bro had everyone completely fooled for a second. 💀\nStrip club visits in GTA 6 ar"
-   },
-   {
-    "url": "https://www.facebook.com/reel/1193846466634936/",
-    "at": "2026-12-02T12:38:29+0000",
-    "views": 0,
-    "likes": null,
-    "comments": null,
-    "caption": "These GTA 6 tricks are about to save you so much time and cash. 🔥\n\nWhich tip are"
    }
   ],
   "horror/instagram": [
@@ -1272,5 +1272,5 @@
    }
   ]
  },
- "updated": "2026-12-08T12:47:58+05:30"
+ "updated": "2026-12-08T13:12:22+05:30"
 }
