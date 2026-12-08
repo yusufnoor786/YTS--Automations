@@ -136,3 +136,72 @@ Details: [TRENDS.md](TRENDS.md)
 ### 2026-12-05 — niche research
 aesthetic: Short, slowed-audio micro-moments under 15 seconds paired with soft romantic yearning and relatable gentle self-care are driving massive vir; gta: Emotional 'Goodbye GTA 5 / Hello Vice City' nostalgia transitions and viral meme trends mapped onto GTA 6 gameplay are driving tens of milli; horror: Short 35-45 second urban legends and uncanny family doppelgänger tropes (like someone seeing two versions of a loved one) are driving viral  Applied automatically: aesthetic: hashtag pool updated → #aestheticreels #thatgirl #softlife #glowup #selfcare #cozyseason; aesthetic: new 'trend' caption style → Soft Yearning: Craft a single tender, whisper-soft affirmation or relatable dream that evokes romantic peacefulness; gta: hashtag pool updated → #gta6 #gtavi #vicecity #gamingreels #gtaonline #rockstargames; gta: new 'trend' caption style → Nostalgic Hype: Open with an emotional GTA 5 nostalgia hook, flip instantly into high-octane GTA 6 Vice City hype wi; horror: started testing posting at 11pm (top niche posts go out then); horror: hashtag pool updated → #bhoot #darr #hindihorror #bhutiyakahani #horrorstories #scarystories; horror: new 'trend' caption style → Uncanny Chill: Hook with a creepy doppelgänger contradiction in Hinglish within two seconds, escalate dread rapidly
 Details: [TRENDS.md](TRENDS.md)
+
+## Week ending 2026-12-08 (automatic)
+
+| account | followers now | change (7d) |
+|---|---|---|
+| aesthetic/facebook | 0 | +0 |
+| aesthetic/instagram | 2 | +0 |
+| aesthetic/youtube | 1 | +0 |
+| gta/facebook | 0 | +0 |
+| gta/instagram | 7 | +0 |
+| gta/youtube | 0 | +0 |
+| horror/facebook | 159 | +6 |
+| horror/instagram | 2 | +0 |
+| horror/youtube | 2 | +0 |
+
+| account | posts (7d) | avg views | best post views |
+|---|---|---|---|
+| aesthetic/facebook | 16 | 16 | 194 |
+| aesthetic/instagram | 16 | 87 | 184 |
+| gta/facebook | 16 | 105 | 261 |
+| gta/instagram | 16 | 49 | 147 |
+| horror/facebook | 16 | 12 | 179 |
+| horror/instagram | 16 | 56 | 281 |
+
+**What's working (Growth Lab):**
+- aesthetic: hour: 10am, tags: 3 hashtags, style: question
+- gta: tags: 3 hashtags, style: relatable, hour: 8pm
+- horror: tags: 10 hashtags, style: question, hour: 10am
+
+**Changes the bot made this week:**
+- 2026-12-01: gta: best style is now **trend** (score +0.00, 3 posts) — was story
+- 2026-12-01: gta: best style is now **story** (score +0.08, 4 posts) — was trend
+- 2026-12-01: horror: best tags is now **5 hashtags** (score +1.04, 4 posts) — was 10 hashtags
+- 2026-12-01: gta: best style is now **relatable** (score +2.77, 4 posts) — was story
+- 2026-12-01: aesthetic: best hour is now **11pm** (score +1.32, 4 posts) — was 3pm
+- 2026-12-02: [auto from research] aesthetic: hashtag pool updated → #aestheticreels #thatgirl #softlife #glowup #cozyhome #selfcare
+- 2026-12-02: [auto from research] aesthetic: new 'trend' caption style → Relatable Softness: Blend a gentle micro-affirmation with relatable self-care comfort in two airy, poetic sentences.
+- 2026-12-02: [auto from research] gta: hashtag pool updated → #gta6 #gtavi #gamingreels #vicecity #rockstargames #gtaonline
+- 2026-12-02: [auto from research] gta: new 'trend' caption style → ChaosHype: Write punchy, gamer-slang captions that start with a chaotic scenario and end by asking the chat a w
+- 2026-12-02: [auto from research] horror: hashtag pool updated → #bhoot #horror #bhootwala #darr #hindihorror #ghoststories
+- 2026-12-02: [auto from research] horror: new 'trend' caption style → Cliffhanger Dread: End every video description with a chilling question that forces viewers to comment whether they wou
+- 2026-12-02: horror: best tags is now **10 hashtags** (score +0.77, 8 posts) — was 5 hashtags
+- 2026-12-02: gta: best hour is now **8pm** (score +3.65, 3 posts) — was 7pm
+- 2026-12-02: gta: best tags is now **10 hashtags** (score +0.73, 9 posts) — was 3 hashtags
+- 2026-12-03: [auto from research] aesthetic: hashtag pool updated → #aesthetic #relatable #thatgirl #softlife #glowup #selfcare
+- 2026-12-03: [auto from research] aesthetic: new 'trend' caption style → Dreamy Relatable: Write captions that blend soft, poetic self-love affirmations with deeply relatable everyday micro-h
+- 2026-12-03: [auto from research] gta: hashtag pool updated → #gta6 #gamingreels #vicecity #gtaonline #rockstargames #gtavi
+- 2026-12-03: [auto from research] gta: new 'trend' caption style → Hype-Comedy: Open with an ultra-relatable punchy hook using gamer slang, drop a chaotic gameplay reference, and e
+- 2026-12-03: [auto from research] horror: hashtag pool updated → #bhoot #bhootwala #horror #ghost #darr #hindihorror
+- 2026-12-03: [auto from research] horror: new 'trend' caption style → Fear-Bait: End every caption or video hook by challenging the viewer's bravery with an immersive 'Would you sur
+- 2026-12-03: horror: best hour is now **10pm** (score +1.85, 4 posts) — was 8pm
+- 2026-12-04: aesthetic: best hour is now **10am** (score +1.33, 4 posts) — was 11pm
+- 2026-12-04: aesthetic: best tags is now **6 hashtags** (score +1.21, 8 posts) — was 3 hashtags
+- 2026-12-05: horror: best style is now **short** (score +1.25, 8 posts) — was question
+- 2026-12-05: horror: best tags is now **3 hashtags** (score +0.95, 14 posts) — was 10 hashtags
+- 2026-12-05: horror: best tags is now **10 hashtags** (score +1.07, 10 posts) — was 3 hashtags
+- 2026-12-05: [auto from research] aesthetic: hashtag pool updated → #aestheticreels #thatgirl #softlife #glowup #selfcare #cozyseason
+- 2026-12-05: [auto from research] aesthetic: new 'trend' caption style → Soft Yearning: Craft a single tender, whisper-soft affirmation or relatable dream that evokes romantic peacefulness
+- 2026-12-05: [auto from research] gta: hashtag pool updated → #gta6 #gtavi #vicecity #gamingreels #gtaonline #rockstargames
+- 2026-12-05: [auto from research] gta: new 'trend' caption style → Nostalgic Hype: Open with an emotional GTA 5 nostalgia hook, flip instantly into high-octane GTA 6 Vice City hype wi
+- 2026-12-05: [auto from research] horror: started testing posting at 11pm (top niche posts go out then)
+- 2026-12-05: [auto from research] horror: hashtag pool updated → #bhoot #darr #hindihorror #bhutiyakahani #horrorstories #scarystories
+- 2026-12-05: [auto from research] horror: new 'trend' caption style → Uncanny Chill: Hook with a creepy doppelgänger contradiction in Hinglish within two seconds, escalate dread rapidly
+- 2026-12-05: aesthetic: best tags is now **3 hashtags** (score +1.11, 14 posts) — was 6 hashtags
+- 2026-12-05: gta: best tags is now **3 hashtags** (score +0.02, 14 posts) — was 10 hashtags
+- 2026-12-06: horror: best tags is now **3 hashtags** (score +0.95, 14 posts) — was 10 hashtags
+- 2026-12-06: horror: best style is now **question** (score +1.53, 6 posts) — was short
+- 2026-12-06: horror: best tags is now **10 hashtags** (score +1.05, 14 posts) — was 3 hashtags
+- 2026-12-07: horror: best hour is now **10am** (score +2.41, 4 posts) — was 10pm
