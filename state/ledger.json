@@ -7175,9 +7175,10 @@
      "shares": 0,
      "saved": 0,
      "views": 0,
-     "views_checked": "2026-12-09T16:48:02+05:30",
+     "views_checked": "2026-12-09T17:06:42+05:30",
      "dead": true,
-     "dead_at": "2026-12-08T17:18:05+05:30"
+     "dead_at": "2026-12-08T17:18:05+05:30",
+     "views_48h": 0
     },
     "facebook": {
      "status": "posted",
@@ -7191,7 +7192,7 @@
      "url": "https://www.facebook.com/reel/1142629495229548/",
      "story_id": "1202073206111243",
      "views": 0,
-     "views_checked": "2026-12-09T16:48:03+05:30"
+     "views_checked": "2026-12-09T17:06:44+05:30"
     }
    },
    "variant": {
@@ -7365,8 +7366,9 @@
      "shares": 0,
      "saved": 0,
      "views": 184,
-     "views_checked": "2026-12-09T16:47:55+05:30",
-     "dead": false
+     "views_checked": "2026-12-09T17:06:37+05:30",
+     "dead": false,
+     "views_48h": 184
     },
     "facebook": {
      "status": "posted",
@@ -7380,7 +7382,8 @@
      "url": "https://www.facebook.com/reel/2612368999280721/",
      "story_id": "4949891118579315",
      "views": 0,
-     "views_checked": "2026-12-09T16:47:57+05:30"
+     "views_checked": "2026-12-09T17:06:38+05:30",
+     "views_48h": 0
     }
    },
    "variant": {
@@ -7458,7 +7461,7 @@
      "shares": 0,
      "saved": 0,
      "views": 147,
-     "views_checked": "2026-12-09T16:47:58+05:30",
+     "views_checked": "2026-12-09T17:06:40+05:30",
      "dead": false
     },
     "facebook": {
@@ -7473,7 +7476,7 @@
      "url": "https://www.facebook.com/reel/1455410792946616/",
      "story_id": "2307695659804841",
      "views": 260,
-     "views_checked": "2026-12-09T16:48:00+05:30"
+     "views_checked": "2026-12-09T17:06:41+05:30"
     }
    },
    "variant": {
@@ -7551,7 +7554,7 @@
      "shares": 0,
      "saved": 0,
      "views": 34,
-     "views_checked": "2026-12-09T16:47:56+05:30",
+     "views_checked": "2026-12-09T17:06:37+05:30",
      "dead": false
     },
     "facebook": {
@@ -7566,7 +7569,7 @@
      "url": "https://www.facebook.com/reel/2110175642970795/",
      "story_id": "1824511001994075",
      "views": 0,
-     "views_checked": "2026-12-09T16:47:57+05:30"
+     "views_checked": "2026-12-09T17:06:39+05:30"
     }
    },
    "variant": {
@@ -7647,7 +7650,7 @@
      "shares": 0,
      "saved": 0,
      "views": 0,
-     "views_checked": "2026-12-09T16:48:02+05:30",
+     "views_checked": "2026-12-09T17:06:43+05:30",
      "dead": true,
      "dead_at": "2026-12-08T19:07:02+05:30"
     },
@@ -7663,7 +7666,7 @@
      "url": "https://www.facebook.com/reel/4531298057137216/",
      "story_id": "1183818780844453",
      "views": 0,
-     "views_checked": "2026-12-09T16:48:04+05:30"
+     "views_checked": "2026-12-09T17:06:45+05:30"
     }
    },
    "variant": {
@@ -7746,7 +7749,7 @@
      "shares": 0,
      "saved": 0,
      "views": 0,
-     "views_checked": "2026-12-09T16:48:02+05:30"
+     "views_checked": "2026-12-09T17:06:43+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -7760,7 +7763,7 @@
      "url": "https://www.facebook.com/reel/1529152169270713/",
      "story_id": "1029431853555043",
      "views": 1,
-     "views_checked": "2026-12-09T16:48:04+05:30"
+     "views_checked": "2026-12-09T17:06:45+05:30"
     }
    },
    "variant": {
@@ -7835,7 +7838,7 @@
      "shares": 0,
      "saved": 0,
      "views": 117,
-     "views_checked": "2026-12-09T16:47:59+05:30",
+     "views_checked": "2026-12-09T17:06:40+05:30",
      "dead": false
     },
     "facebook": {
@@ -7850,7 +7853,7 @@
      "url": "https://www.facebook.com/reel/2645587619254094/",
      "story_id": "1503096458431751",
      "views": 267,
-     "views_checked": "2026-12-09T16:48:00+05:30"
+     "views_checked": "2026-12-09T17:06:42+05:30"
     }
    },
    "variant": {
@@ -7927,7 +7930,7 @@
      "shares": 0,
      "saved": 0,
      "views": 0,
-     "views_checked": "2026-12-09T16:47:59+05:30",
+     "views_checked": "2026-12-09T17:06:41+05:30",
      "dead": true,
      "dead_at": "2026-12-09T13:18:07+05:30"
     },
@@ -7943,7 +7946,7 @@
      "url": "https://www.facebook.com/reel/1921510568849302/",
      "story_id": "1692768049161122",
      "views": 219,
-     "views_checked": "2026-12-09T16:48:01+05:30"
+     "views_checked": "2026-12-09T17:06:42+05:30"
     }
    },
    "variant": {
@@ -8020,7 +8023,7 @@
      "shares": 0,
      "saved": 0,
      "views": 100,
-     "views_checked": "2026-12-09T16:47:56+05:30",
+     "views_checked": "2026-12-09T17:06:37+05:30",
      "dead": false
     },
     "facebook": {
@@ -8035,7 +8038,7 @@
      "url": "https://www.facebook.com/reel/1630780955474372/",
      "story_id": "1047063548415855",
      "views": 0,
-     "views_checked": "2026-12-09T16:47:57+05:30"
+     "views_checked": "2026-12-09T17:06:39+05:30"
     }
    },
    "variant": {
@@ -8111,11 +8114,11 @@
      "story_id": "18119355119181222",
      "reach": 8,
      "watch_s": 1.1,
-     "skip": 100.0,
+     "skip": 77.8,
      "shares": 0,
      "saved": 0,
-     "views": 7,
-     "views_checked": "2026-12-09T16:47:56+05:30"
+     "views": 9,
+     "views_checked": "2026-12-09T17:06:38+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -8129,7 +8132,7 @@
      "url": "https://www.facebook.com/reel/1901681114303914/",
      "story_id": "29029932890021818",
      "views": 3,
-     "views_checked": "2026-12-09T16:47:58+05:30"
+     "views_checked": "2026-12-09T17:06:39+05:30"
     }
    },
    "variant": {
@@ -8207,7 +8210,7 @@
      "shares": 0,
      "saved": 0,
      "views": 129,
-     "views_checked": "2026-12-09T16:48:00+05:30"
+     "views_checked": "2026-12-09T17:06:41+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -8221,7 +8224,7 @@
      "url": "https://www.facebook.com/reel/1150813910985571/",
      "story_id": "1915219603238061",
      "views": 194,
-     "views_checked": "2026-12-09T16:48:01+05:30"
+     "views_checked": "2026-12-09T17:06:42+05:30"
     }
    },
    "variant": {
@@ -8300,7 +8303,7 @@
      "shares": 0,
      "saved": 0,
      "views": 2,
-     "views_checked": "2026-12-09T16:48:03+05:30"
+     "views_checked": "2026-12-09T17:06:44+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -8314,7 +8317,7 @@
      "url": "https://www.facebook.com/reel/2774398619660783/",
      "story_id": "1617423730057547",
      "views": 0,
-     "views_checked": "2026-12-09T16:48:04+05:30"
+     "views_checked": "2026-12-09T17:06:45+05:30"
     }
    },
    "variant": {
@@ -8424,10 +8427,56 @@
     "v": 2
    },
    "duplicate_of": null,
-   "platforms": {},
+   "platforms": {
+    "instagram": {
+     "status": "posted",
+     "attempts": 0,
+     "updated": "2026-12-09T17:02:53+05:30",
+     "container_id": "17924520774529906",
+     "at": "2026-12-09T17:02:53+05:30",
+     "day": "2026-12-09",
+     "id": "18003481689029305",
+     "url": "https://www.instagram.com/reel/DgueqLQAn9Y/",
+     "story_id": "18117007235188838",
+     "reach": 0,
+     "watch_s": 0.0,
+     "skip": 0.0,
+     "shares": 0,
+     "saved": 0,
+     "views": 0,
+     "views_checked": "2026-12-09T17:06:38+05:30"
+    },
+    "facebook": {
+     "status": "posted",
+     "attempts": 0,
+     "updated": "2026-12-09T17:04:16+05:30",
+     "video_id": "1204225311955052",
+     "finished": true,
+     "at": "2026-12-09T17:04:16+05:30",
+     "day": "2026-12-09",
+     "id": "1204225311955052",
+     "url": "https://www.facebook.com/reel/1204225311955052/",
+     "story_id": "1156407470307623",
+     "views": 0,
+     "views_checked": "2026-12-09T17:06:39+05:30"
+    }
+   },
    "variant": {
     "style": "question",
-    "tags": 3
+    "tags": 3,
+    "hour": 17,
+    "trend": {
+     "tags": [],
+     "style": false,
+     "hour": false,
+     "tag_count": false,
+     "research": "2026-12-09"
+    },
+    "edit": {
+     "max_s": 12.0,
+     "hook": "THAT GIRL COFFEE WALK AESTHETIC",
+     "trimmed": false
+    }
    },
    "prepared_at": "2026-12-09T12:05:51+05:30"
   },
@@ -8475,34 +8524,52 @@
     "tags": 6
    },
    "prepared_at": "2026-12-09T13:06:37+05:30"
+  },
+  "9ef7166f5c9b6ad154dfeb16d2c81a89": {
+   "file_id": "1XaAgRmngSEgIJK6KIOBuyBZzjcMsOiUY",
+   "name": "NI1CAC~1.MP4",
+   "niche": "aesthetic",
+   "first_seen": "2026-12-09T17:04:30+05:30",
+   "phash": [
+    2894733071866947689,
+    4478893366722325864,
+    3814777687564903460
+   ],
+   "caption": {
+    "ig_caption": "Slow mornings and oversized blazers. ✨🤍\n\nWhat is your go-to jacket for fall?\n.\n.\n#aestheticreels #thatgirl #softlife",
+    "yt_title": "City sidewalk style check ✨ #shorts",
+    "yt_description": "Embracing the soft life aesthetic with everyday city styling moments.\n\n#aesthetic #thatgirl #streetstyle #fallfashion #blazerstyle",
+    "yt_tags": [
+     "aesthetic",
+     "thatgirl",
+     "streetstyle",
+     "fallfashion",
+     "blazerstyle",
+     "softlife",
+     "citywalk",
+     "dailyvlog",
+     "glowup",
+     "aestheticvibes",
+     "reels",
+     "explorepage",
+     "shorts"
+    ],
+    "screen_hook": "COFFEE RUN IN LEATHER",
+    "summary": "A stylish woman in a leather blazer walks down the city sidewalk, adjusting her sunglasses and holding a handbag.",
+    "best_start": 0.0,
+    "source": "gemini-video",
+    "v": 2
+   },
+   "duplicate_of": null,
+   "platforms": {},
+   "variant": {
+    "style": "question",
+    "tags": 3
+   },
+   "prepared_at": "2026-12-09T17:05:45+05:30"
   }
  },
  "runs": [
-  {
-   "type": "post",
-   "errors": 0,
-   "rows": [
-    [
-     "aesthetic",
-     "all",
-     "—",
-     "nothing due — next slot 5pm (today: 8am, 5pm)"
-    ],
-    [
-     "gta",
-     "all",
-     "—",
-     "nothing due — next slot 1pm (today: 1pm, 10pm)"
-    ],
-    [
-     "horror",
-     "all",
-     "—",
-     "nothing due — next slot 5pm (today: 5pm, 7pm)"
-    ]
-   ],
-   "at": "2026-12-07T12:02:22+05:30"
-  },
   {
    "type": "post",
    "errors": 0,
@@ -13819,34 +13886,83 @@
     ]
    ],
    "at": "2026-12-09T16:47:16+05:30"
+  },
+  {
+   "type": "post",
+   "errors": 0,
+   "rows": [
+    [
+     "aesthetic",
+     "instagram",
+     "NI3B30~1.MP4",
+     "✅ https://www.instagram.com/reel/DgueqLQAn9Y/"
+    ],
+    [
+     "aesthetic",
+     "instagram story",
+     "NI3B30~1.MP4",
+     "✅ shared to Story"
+    ],
+    [
+     "aesthetic",
+     "facebook",
+     "NI3B30~1.MP4",
+     "✅ https://www.facebook.com/reel/1204225311955052/"
+    ],
+    [
+     "aesthetic",
+     "facebook story",
+     "NI3B30~1.MP4",
+     "✅ shared to Story"
+    ],
+    [
+     "aesthetic",
+     "next",
+     "NI1CAC~1.MP4",
+     "🧠 AI watched it — hook: COFFEE RUN IN LEATHER"
+    ],
+    [
+     "gta",
+     "all",
+     "—",
+     "nothing due — next slot 10pm (today: 1pm, 10pm)"
+    ],
+    [
+     "horror",
+     "all",
+     "—",
+     "nothing due — next slot 7pm (today: 7pm, 9pm)"
+    ]
+   ],
+   "at": "2026-12-09T17:06:03+05:30"
   }
  ],
  "stock": {
-  "aesthetic": 2010,
+  "aesthetic": 2009,
   "gta": 576,
   "horror": 837
  },
  "inventory": {
   "aesthetic": {
-   "at": "2026-12-09T16:47:20+05:30",
+   "at": "2026-12-09T17:06:11+05:30",
    "in_drive": 2041,
-   "inbox": 2010,
-   "posted_folder": 30,
+   "inbox": 2009,
+   "posted_folder": 31,
    "duplicates": 0,
    "failed": 1,
-   "new": 2010,
+   "new": 2009,
    "left": {
-    "instagram": 2010,
-    "facebook": 2010
+    "instagram": 2009,
+    "facebook": 2009
    },
    "posted": {
-    "instagram": 30,
-    "facebook": 30,
+    "instagram": 31,
+    "facebook": 31,
     "youtube": 0
    },
    "posted_today": {
-    "instagram": 1,
-    "facebook": 1,
+    "instagram": 2,
+    "facebook": 2,
     "youtube": 0
    },
    "per_day": 2,
@@ -13854,16 +13970,16 @@
     "instagram",
     "facebook"
    ],
-   "days_left": 1005,
+   "days_left": 1004,
    "plan_today": [
     12,
     17
    ],
-   "next_hour": 17,
+   "next_hour": null,
    "due_now": false
   },
   "gta": {
-   "at": "2026-12-09T16:47:23+05:30",
+   "at": "2026-12-09T17:06:14+05:30",
    "in_drive": 617,
    "inbox": 585,
    "posted_folder": 32,
@@ -13898,7 +14014,7 @@
    "due_now": false
   },
   "horror": {
-   "at": "2026-12-09T16:47:25+05:30",
+   "at": "2026-12-09T17:06:18+05:30",
    "in_drive": 866,
    "inbox": 838,
    "posted_folder": 28,

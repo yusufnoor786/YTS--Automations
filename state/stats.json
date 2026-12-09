@@ -610,7 +610,7 @@
   "2026-12-09": {
    "aesthetic/instagram": {
     "followers": 2,
-    "posts": 38,
+    "posts": 39,
     "username": "bliss_nglow"
    },
    "aesthetic/facebook": {
@@ -652,9 +652,9 @@
  "latest": {
   "aesthetic/instagram": {
    "followers": 2,
-   "posts": 38,
+   "posts": 39,
    "username": "bliss_nglow",
-   "at": "2026-12-09T16:47:30+05:30",
+   "at": "2026-12-09T17:06:21+05:30",
    "ok": true
   },
   "aesthetic/youtube": {
@@ -663,14 +663,14 @@
    "videos": 0,
    "handle": "@blissnglowshorts",
    "title": "Bliss N Glow",
-   "at": "2026-12-09T16:47:35+05:30",
+   "at": "2026-12-09T17:06:24+05:30",
    "ok": true
   },
   "gta/instagram": {
    "followers": 7,
    "posts": 33,
    "username": "wanted_level_yts",
-   "at": "2026-12-09T16:47:40+05:30",
+   "at": "2026-12-09T17:06:27+05:30",
    "ok": true
   },
   "gta/youtube": {
@@ -679,7 +679,7 @@
    "videos": 0,
    "handle": "@wantedlevel-yts",
    "title": "Wanted Level",
-   "at": "2026-12-09T16:47:45+05:30",
+   "at": "2026-12-09T17:06:30+05:30",
    "ok": true
   },
   "horror/youtube": {
@@ -688,46 +688,54 @@
    "videos": 0,
    "handle": "@darrdiaries-yts",
    "title": "Darr Diaries",
-   "at": "2026-12-09T16:47:54+05:30",
+   "at": "2026-12-09T17:06:36+05:30",
    "ok": true
   },
   "aesthetic/facebook": {
    "followers": 0,
    "name": "Bliss N Glow",
    "url": "https://www.facebook.com/1363246033549819",
-   "at": "2026-12-09T16:47:35+05:30",
+   "at": "2026-12-09T17:06:24+05:30",
    "ok": true
   },
   "gta/facebook": {
    "followers": 0,
    "name": "Wanted Level",
    "url": "https://www.facebook.com/1381962041676039",
-   "at": "2026-12-09T16:47:44+05:30",
+   "at": "2026-12-09T17:06:30+05:30",
    "ok": true
   },
   "horror/instagram": {
    "followers": 2,
    "posts": 28,
    "username": "darrdiaries_yts",
-   "at": "2026-12-09T16:47:50+05:30",
+   "at": "2026-12-09T17:06:33+05:30",
    "ok": true
   },
   "horror/facebook": {
    "followers": 159,
    "name": "Darr Diaries",
    "url": "https://www.facebook.com/728218937273915",
-   "at": "2026-12-09T16:47:54+05:30",
+   "at": "2026-12-09T17:06:36+05:30",
    "ok": true
   }
  },
  "recent": {
   "aesthetic/instagram": [
    {
+    "url": "https://www.instagram.com/reel/DgueqLQAn9Y/",
+    "at": "2026-12-09T11:32:47+0000",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "caption": "Romanticizing every little city coffee run. ✨☕\nWhat is your current go-to coffee"
+   },
+   {
     "url": "https://www.instagram.com/reel/Dgt8TuAxA_P/",
     "at": "2026-12-09T06:32:29+0000",
     "likes": 0,
     "comments": 0,
-    "views": 7,
+    "views": 9,
     "caption": "Building the ultimate self-care shelf one dreamy little detail at a time ✨🤍\n\nWha"
    },
    {
@@ -809,14 +817,6 @@
     "comments": 0,
     "views": 27,
     "caption": "Soft mornings and tailored days ✨🤍\n.\n.\n#thatgirl #softlife #aesthetic #neutralst"
-   },
-   {
-    "url": "https://www.instagram.com/reel/DgfdX26iaaY/",
-    "at": "2026-12-03T15:32:52+0000",
-    "likes": 0,
-    "comments": 0,
-    "views": 52,
-    "caption": "POV: your iced coffee instantly upgrades the entire mood ✨🖤\n\nWhat’s your everyda"
    }
   ],
   "aesthetic/youtube": [],
@@ -922,6 +922,14 @@
   "horror/youtube": [],
   "aesthetic/facebook": [
    {
+    "url": "https://www.facebook.com/reel/1204225311955052/",
+    "at": "2026-12-09T11:33:51+0000",
+    "views": 0,
+    "likes": null,
+    "comments": null,
+    "caption": "Romanticizing every little city coffee run. ✨☕\nWhat is your current go-to coffee"
+   },
+   {
     "url": "https://www.facebook.com/reel/1901681114303914/",
     "at": "2026-12-09T06:33:27+0000",
     "views": 3,
@@ -1008,14 +1016,6 @@
     "likes": null,
     "comments": null,
     "caption": "Soft mornings and tailored days ✨🤍\n.\n.\n#thatgirl #softlife #aesthetic #neutralst"
-   },
-   {
-    "url": "https://www.facebook.com/reel/1518935290096275/",
-    "at": "2026-12-03T15:33:38+0000",
-    "views": 0,
-    "likes": null,
-    "comments": null,
-    "caption": "POV: your iced coffee instantly upgrades the entire mood ✨🖤\n\nWhat’s your everyda"
    }
   ],
   "gta/facebook": [
@@ -1313,5 +1313,5 @@
    }
   ]
  },
- "updated": "2026-12-09T16:47:54+05:30"
+ "updated": "2026-12-09T17:06:36+05:30"
 }
