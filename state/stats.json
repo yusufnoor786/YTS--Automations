@@ -636,7 +636,7 @@
    },
    "horror/instagram": {
     "followers": 2,
-    "posts": 28,
+    "posts": 29,
     "username": "darrdiaries_yts"
    },
    "horror/facebook": {
@@ -654,7 +654,7 @@
    "followers": 2,
    "posts": 39,
    "username": "bliss_nglow",
-   "at": "2026-12-09T18:47:22+05:30",
+   "at": "2026-12-09T19:11:38+05:30",
    "ok": true
   },
   "aesthetic/youtube": {
@@ -663,14 +663,14 @@
    "videos": 0,
    "handle": "@blissnglowshorts",
    "title": "Bliss N Glow",
-   "at": "2026-12-09T18:47:26+05:30",
+   "at": "2026-12-09T19:11:41+05:30",
    "ok": true
   },
   "gta/instagram": {
    "followers": 7,
    "posts": 33,
    "username": "wanted_level_yts",
-   "at": "2026-12-09T18:47:29+05:30",
+   "at": "2026-12-09T19:11:43+05:30",
    "ok": true
   },
   "gta/youtube": {
@@ -679,7 +679,7 @@
    "videos": 0,
    "handle": "@wantedlevel-yts",
    "title": "Wanted Level",
-   "at": "2026-12-09T18:47:33+05:30",
+   "at": "2026-12-09T19:11:46+05:30",
    "ok": true
   },
   "horror/youtube": {
@@ -688,35 +688,35 @@
    "videos": 0,
    "handle": "@darrdiaries-yts",
    "title": "Darr Diaries",
-   "at": "2026-12-09T18:47:40+05:30",
+   "at": "2026-12-09T19:11:51+05:30",
    "ok": true
   },
   "aesthetic/facebook": {
    "followers": 0,
    "name": "Bliss N Glow",
    "url": "https://www.facebook.com/1363246033549819",
-   "at": "2026-12-09T18:47:25+05:30",
+   "at": "2026-12-09T19:11:41+05:30",
    "ok": true
   },
   "gta/facebook": {
    "followers": 0,
    "name": "Wanted Level",
    "url": "https://www.facebook.com/1381962041676039",
-   "at": "2026-12-09T18:47:32+05:30",
+   "at": "2026-12-09T19:11:46+05:30",
    "ok": true
   },
   "horror/instagram": {
    "followers": 2,
-   "posts": 28,
+   "posts": 29,
    "username": "darrdiaries_yts",
-   "at": "2026-12-09T18:47:37+05:30",
+   "at": "2026-12-09T19:11:48+05:30",
    "ok": true
   },
   "horror/facebook": {
    "followers": 159,
    "name": "Darr Diaries",
    "url": "https://www.facebook.com/728218937273915",
-   "at": "2026-12-09T18:47:40+05:30",
+   "at": "2026-12-09T19:11:50+05:30",
    "ok": true
   }
  },
@@ -727,7 +727,7 @@
     "at": "2026-12-09T11:32:47+0000",
     "likes": 0,
     "comments": 0,
-    "views": 24,
+    "views": 35,
     "caption": "Romanticizing every little city coffee run. ✨☕\nWhat is your current go-to coffee"
    },
    {
@@ -735,7 +735,7 @@
     "at": "2026-12-09T06:32:29+0000",
     "likes": 0,
     "comments": 0,
-    "views": 12,
+    "views": 13,
     "caption": "Building the ultimate self-care shelf one dreamy little detail at a time ✨🤍\n\nWha"
    },
    {
@@ -1118,6 +1118,14 @@
   ],
   "horror/instagram": [
    {
+    "url": "https://www.instagram.com/reel/DgusyJRsbDn/",
+    "at": "2026-12-09T13:36:04+0000",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "caption": "We thought the cursed temple was empty. Then the giant carved eyes opened.\n\nWoul"
+   },
+   {
     "url": "https://www.instagram.com/reel/DgsXcjMJDRU/",
     "at": "2026-12-08T17:17:24+0000",
     "likes": 0,
@@ -1204,17 +1212,17 @@
     "comments": 0,
     "views": 281,
     "caption": "Never leave your hair open at night. 😱\n.\n.\n#hauntedwell #hairwitch #horrorgirl #"
-   },
-   {
-    "url": "https://www.instagram.com/reel/DgeH31POW8k/",
-    "at": "2026-12-03T03:05:43+0000",
-    "likes": 4,
-    "comments": 0,
-    "views": 217,
-    "caption": "Muddy footprints where nobody walked. 👣\nWould you stay?\n.\n.\n#hindihorror #darr #"
    }
   ],
   "horror/facebook": [
+   {
+    "url": "https://www.facebook.com/reel/1393728792690397/",
+    "at": "2026-12-09T13:37:07+0000",
+    "views": 0,
+    "likes": null,
+    "comments": null,
+    "caption": "We thought the cursed temple was empty. Then the giant carved eyes opened.\n\nWoul"
+   },
    {
     "url": "https://www.facebook.com/reel/2774398619660783/",
     "at": "2026-12-08T15:37:38+0000",
@@ -1302,16 +1310,8 @@
     "likes": null,
     "comments": null,
     "caption": "Never leave your hair open at night. 😱\n.\n.\n#hauntedwell #hairwitch #horrorgirl #"
-   },
-   {
-    "url": "https://www.facebook.com/reel/2061482884518502/",
-    "at": "2026-12-03T02:37:11+0000",
-    "views": 2,
-    "likes": null,
-    "comments": null,
-    "caption": "Muddy footprints where nobody walked. 👣\nWould you stay?\n.\n.\n#hindihorror #darr #"
    }
   ]
  },
- "updated": "2026-12-09T18:47:40+05:30"
+ "updated": "2026-12-09T19:11:51+05:30"
 }
