@@ -610,7 +610,7 @@
   "2026-12-09": {
    "aesthetic/instagram": {
     "followers": 2,
-    "posts": 37,
+    "posts": 38,
     "username": "bliss_nglow"
    },
    "aesthetic/facebook": {
@@ -652,9 +652,9 @@
  "latest": {
   "aesthetic/instagram": {
    "followers": 2,
-   "posts": 37,
+   "posts": 38,
    "username": "bliss_nglow",
-   "at": "2026-12-09T11:47:39+05:30",
+   "at": "2026-12-09T12:06:12+05:30",
    "ok": true
   },
   "aesthetic/youtube": {
@@ -663,14 +663,14 @@
    "videos": 0,
    "handle": "@blissnglowshorts",
    "title": "Bliss N Glow",
-   "at": "2026-12-09T11:47:41+05:30",
+   "at": "2026-12-09T12:06:15+05:30",
    "ok": true
   },
   "gta/instagram": {
    "followers": 7,
    "posts": 32,
    "username": "wanted_level_yts",
-   "at": "2026-12-09T11:47:44+05:30",
+   "at": "2026-12-09T12:06:17+05:30",
    "ok": true
   },
   "gta/youtube": {
@@ -679,7 +679,7 @@
    "videos": 0,
    "handle": "@wantedlevel-yts",
    "title": "Wanted Level",
-   "at": "2026-12-09T11:47:46+05:30",
+   "at": "2026-12-09T12:06:20+05:30",
    "ok": true
   },
   "horror/youtube": {
@@ -688,40 +688,48 @@
    "videos": 0,
    "handle": "@darrdiaries-yts",
    "title": "Darr Diaries",
-   "at": "2026-12-09T11:47:51+05:30",
+   "at": "2026-12-09T12:06:25+05:30",
    "ok": true
   },
   "aesthetic/facebook": {
    "followers": 0,
    "name": "Bliss N Glow",
    "url": "https://www.facebook.com/1363246033549819",
-   "at": "2026-12-09T11:47:41+05:30",
+   "at": "2026-12-09T12:06:14+05:30",
    "ok": true
   },
   "gta/facebook": {
    "followers": 0,
    "name": "Wanted Level",
    "url": "https://www.facebook.com/1381962041676039",
-   "at": "2026-12-09T11:47:46+05:30",
+   "at": "2026-12-09T12:06:19+05:30",
    "ok": true
   },
   "horror/instagram": {
    "followers": 2,
    "posts": 28,
    "username": "darrdiaries_yts",
-   "at": "2026-12-09T11:47:49+05:30",
+   "at": "2026-12-09T12:06:22+05:30",
    "ok": true
   },
   "horror/facebook": {
    "followers": 159,
    "name": "Darr Diaries",
    "url": "https://www.facebook.com/728218937273915",
-   "at": "2026-12-09T11:47:51+05:30",
+   "at": "2026-12-09T12:06:25+05:30",
    "ok": true
   }
  },
  "recent": {
   "aesthetic/instagram": [
+   {
+    "url": "https://www.instagram.com/reel/Dgt8TuAxA_P/",
+    "at": "2026-12-09T06:32:29+0000",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "caption": "Building the ultimate self-care shelf one dreamy little detail at a time ✨🤍\n\nWha"
+   },
    {
     "url": "https://www.instagram.com/reel/Dgreallzb4t/",
     "at": "2026-12-08T07:32:45+0000",
@@ -735,7 +743,7 @@
     "at": "2026-12-08T06:33:03+0000",
     "likes": 0,
     "comments": 0,
-    "views": 33,
+    "views": 34,
     "caption": "Soft days in the city and finding joy in little moments ✨\n\nWhat is your go-to co"
    },
    {
@@ -809,14 +817,6 @@
     "comments": 0,
     "views": 52,
     "caption": "POV: your iced coffee instantly upgrades the entire mood ✨🖤\n\nWhat’s your everyda"
-   },
-   {
-    "url": "https://www.instagram.com/reel/DgfI17fxycC/",
-    "at": "2026-12-03T12:33:26+0000",
-    "likes": 0,
-    "comments": 0,
-    "views": 32,
-    "caption": "Soft mornings hit different ✨🤍🌸\n.\n.\n#aestheticreels #thatgirl #softlife #cozyhom"
    }
   ],
   "aesthetic/youtube": [],
@@ -922,6 +922,14 @@
   "horror/youtube": [],
   "aesthetic/facebook": [
    {
+    "url": "https://www.facebook.com/reel/1901681114303914/",
+    "at": "2026-12-09T06:33:27+0000",
+    "views": 0,
+    "likes": null,
+    "comments": null,
+    "caption": "Building the ultimate self-care shelf one dreamy little detail at a time ✨🤍\n\nWha"
+   },
+   {
     "url": "https://www.facebook.com/reel/1630780955474372/",
     "at": "2026-12-08T07:33:27+0000",
     "views": 0,
@@ -1008,14 +1016,6 @@
     "likes": null,
     "comments": null,
     "caption": "POV: your iced coffee instantly upgrades the entire mood ✨🖤\n\nWhat’s your everyda"
-   },
-   {
-    "url": "https://www.facebook.com/reel/1311180661174644/",
-    "at": "2026-12-03T12:34:08+0000",
-    "views": 0,
-    "likes": null,
-    "comments": null,
-    "caption": "Soft mornings hit different ✨🤍🌸\n.\n.\n#aestheticreels #thatgirl #softlife #cozyhom"
    }
   ],
   "gta/facebook": [
@@ -1313,5 +1313,5 @@
    }
   ]
  },
- "updated": "2026-12-09T11:47:51+05:30"
+ "updated": "2026-12-09T12:06:25+05:30"
 }
