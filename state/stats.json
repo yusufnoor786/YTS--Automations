@@ -677,7 +677,7 @@
    },
    "horror/instagram": {
     "followers": 2,
-    "posts": 31,
+    "posts": 32,
     "username": "darrdiaries_yts"
    },
    "horror/facebook": {
@@ -695,7 +695,7 @@
    "followers": 2,
    "posts": 41,
    "username": "bliss_nglow",
-   "at": "2026-12-10T20:47:50+05:30",
+   "at": "2026-12-10T21:06:57+05:30",
    "ok": true
   },
   "aesthetic/youtube": {
@@ -704,14 +704,14 @@
    "videos": 0,
    "handle": "@blissnglowshorts",
    "title": "Bliss N Glow",
-   "at": "2026-12-10T20:47:53+05:30",
+   "at": "2026-12-10T21:06:59+05:30",
    "ok": true
   },
   "gta/instagram": {
    "followers": 7,
    "posts": 35,
    "username": "wanted_level_yts",
-   "at": "2026-12-10T20:47:56+05:30",
+   "at": "2026-12-10T21:07:01+05:30",
    "ok": true
   },
   "gta/youtube": {
@@ -720,7 +720,7 @@
    "videos": 0,
    "handle": "@wantedlevel-yts",
    "title": "Wanted Level",
-   "at": "2026-12-10T20:47:58+05:30",
+   "at": "2026-12-10T21:07:03+05:30",
    "ok": true
   },
   "horror/youtube": {
@@ -729,35 +729,35 @@
    "videos": 0,
    "handle": "@darrdiaries-yts",
    "title": "Darr Diaries",
-   "at": "2026-12-10T20:48:03+05:30",
+   "at": "2026-12-10T21:07:08+05:30",
    "ok": true
   },
   "aesthetic/facebook": {
    "followers": 0,
    "name": "Bliss N Glow",
    "url": "https://www.facebook.com/1363246033549819",
-   "at": "2026-12-10T20:47:53+05:30",
+   "at": "2026-12-10T21:06:58+05:30",
    "ok": true
   },
   "gta/facebook": {
    "followers": 0,
    "name": "Wanted Level",
    "url": "https://www.facebook.com/1381962041676039",
-   "at": "2026-12-10T20:47:58+05:30",
+   "at": "2026-12-10T21:07:03+05:30",
    "ok": true
   },
   "horror/instagram": {
    "followers": 2,
-   "posts": 31,
+   "posts": 32,
    "username": "darrdiaries_yts",
-   "at": "2026-12-10T20:48:01+05:30",
+   "at": "2026-12-10T21:07:06+05:30",
    "ok": true
   },
   "horror/facebook": {
    "followers": 159,
    "name": "Darr Diaries",
    "url": "https://www.facebook.com/728218937273915",
-   "at": "2026-12-10T20:48:03+05:30",
+   "at": "2026-12-10T21:07:08+05:30",
    "ok": true
   }
  },
@@ -1159,6 +1159,14 @@
   ],
   "horror/instagram": [
    {
+    "url": "https://www.instagram.com/reel/Dgxe9vuM-Ht/",
+    "at": "2026-12-10T15:33:03+0000",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "caption": "Lift ka button 7th floor dabaya tha, par elevator sidha basement mein ruki... 🩸\n"
+   },
+   {
     "url": "https://www.instagram.com/reel/DgwTaiCzsBR/",
     "at": "2026-12-10T04:32:54+0000",
     "likes": 0,
@@ -1245,17 +1253,17 @@
     "comments": 0,
     "views": 164,
     "caption": "Entered for Holi sweets, stayed for skull biryani. 🕯️👻\nWould you survive a night"
-   },
-   {
-    "url": "https://www.instagram.com/reel/Dgha6f4Nxcq/",
-    "at": "2026-12-04T09:49:52+0000",
-    "likes": 3,
-    "comments": 0,
-    "views": 124,
-    "caption": "Train full of skeletons in the dark night. 💀\nWould you survive this ride?\n.\n.\n#b"
    }
   ],
   "horror/facebook": [
+   {
+    "url": "https://www.facebook.com/reel/1215167677505588/",
+    "at": "2026-12-10T15:33:50+0000",
+    "views": 0,
+    "likes": null,
+    "comments": null,
+    "caption": "Lift ka button 7th floor dabaya tha, par elevator sidha basement mein ruki... 🩸\n"
+   },
    {
     "url": "https://www.facebook.com/reel/2161766374704936/",
     "at": "2026-12-10T04:33:47+0000",
@@ -1343,16 +1351,8 @@
     "likes": null,
     "comments": null,
     "caption": "Entered for Holi sweets, stayed for skull biryani. 🕯️👻\nWould you survive a night"
-   },
-   {
-    "url": "https://www.facebook.com/reel/3667733966726328/",
-    "at": "2026-12-04T09:37:16+0000",
-    "views": 1,
-    "likes": null,
-    "comments": null,
-    "caption": "Train full of skeletons in the dark night. 💀\nWould you survive this ride?\n.\n.\n#b"
    }
   ]
  },
- "updated": "2026-12-10T20:48:03+05:30"
+ "updated": "2026-12-10T21:07:08+05:30"
 }
