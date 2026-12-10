@@ -651,7 +651,7 @@
   "2026-12-10": {
    "aesthetic/instagram": {
     "followers": 2,
-    "posts": 40,
+    "posts": 41,
     "username": "bliss_nglow"
    },
    "aesthetic/facebook": {
@@ -693,9 +693,9 @@
  "latest": {
   "aesthetic/instagram": {
    "followers": 2,
-   "posts": 40,
+   "posts": 41,
    "username": "bliss_nglow",
-   "at": "2026-12-10T14:47:39+05:30",
+   "at": "2026-12-10T15:05:51+05:30",
    "ok": true
   },
   "aesthetic/youtube": {
@@ -704,14 +704,14 @@
    "videos": 0,
    "handle": "@blissnglowshorts",
    "title": "Bliss N Glow",
-   "at": "2026-12-10T14:47:44+05:30",
+   "at": "2026-12-10T15:05:55+05:30",
    "ok": true
   },
   "gta/instagram": {
    "followers": 7,
    "posts": 35,
    "username": "wanted_level_yts",
-   "at": "2026-12-10T14:47:48+05:30",
+   "at": "2026-12-10T15:05:59+05:30",
    "ok": true
   },
   "gta/youtube": {
@@ -720,7 +720,7 @@
    "videos": 0,
    "handle": "@wantedlevel-yts",
    "title": "Wanted Level",
-   "at": "2026-12-10T14:47:53+05:30",
+   "at": "2026-12-10T15:06:03+05:30",
    "ok": true
   },
   "horror/youtube": {
@@ -729,46 +729,54 @@
    "videos": 0,
    "handle": "@darrdiaries-yts",
    "title": "Darr Diaries",
-   "at": "2026-12-10T14:48:01+05:30",
+   "at": "2026-12-10T15:06:12+05:30",
    "ok": true
   },
   "aesthetic/facebook": {
    "followers": 0,
    "name": "Bliss N Glow",
    "url": "https://www.facebook.com/1363246033549819",
-   "at": "2026-12-10T14:47:43+05:30",
+   "at": "2026-12-10T15:05:55+05:30",
    "ok": true
   },
   "gta/facebook": {
    "followers": 0,
    "name": "Wanted Level",
    "url": "https://www.facebook.com/1381962041676039",
-   "at": "2026-12-10T14:47:53+05:30",
+   "at": "2026-12-10T15:06:03+05:30",
    "ok": true
   },
   "horror/instagram": {
    "followers": 2,
    "posts": 31,
    "username": "darrdiaries_yts",
-   "at": "2026-12-10T14:47:57+05:30",
+   "at": "2026-12-10T15:06:07+05:30",
    "ok": true
   },
   "horror/facebook": {
    "followers": 159,
    "name": "Darr Diaries",
    "url": "https://www.facebook.com/728218937273915",
-   "at": "2026-12-10T14:48:01+05:30",
+   "at": "2026-12-10T15:06:11+05:30",
    "ok": true
   }
  },
  "recent": {
   "aesthetic/instagram": [
    {
+    "url": "https://www.instagram.com/reel/Dgw1uEdAOu6/",
+    "at": "2026-12-10T09:32:39+0000",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "caption": "Nobody noticed the quiet confidence that comes with romanticizing ordinary momen"
+   },
+   {
     "url": "https://www.instagram.com/reel/DgwhHEjArcw/",
     "at": "2026-12-10T06:32:34+0000",
     "likes": 0,
     "comments": 0,
-    "views": 66,
+    "views": 71,
     "caption": "Slow mornings and oversized blazers. ✨🤍\n\nWhat is your go-to jacket for fall?\n.\n."
    },
    {
@@ -850,14 +858,6 @@
     "comments": 0,
     "views": 134,
     "caption": "City steps and soft days. 🤍\n.\n.\n#thatgirl #softlife #aesthetic #aestheticreels #"
-   },
-   {
-    "url": "https://www.instagram.com/reel/Dgh7SphBUNk/",
-    "at": "2026-12-04T14:32:44+0000",
-    "likes": 1,
-    "comments": 0,
-    "views": 89,
-    "caption": "Soft skin era. ✨🤍🌸\n.\n.\n#skincare #glowup #aesthetic"
    }
   ],
   "aesthetic/youtube": [],
@@ -963,9 +963,17 @@
   "horror/youtube": [],
   "aesthetic/facebook": [
    {
+    "url": "https://www.facebook.com/reel/1694872465429924/",
+    "at": "2026-12-10T09:33:28+0000",
+    "views": 0,
+    "likes": null,
+    "comments": null,
+    "caption": "Nobody noticed the quiet confidence that comes with romanticizing ordinary momen"
+   },
+   {
     "url": "https://www.facebook.com/reel/30545086761748623/",
     "at": "2026-12-10T06:33:14+0000",
-    "views": 126,
+    "views": 132,
     "likes": null,
     "comments": null,
     "caption": "Slow mornings and oversized blazers. ✨🤍\n\nWhat is your go-to jacket for fall?\n.\n."
@@ -1049,14 +1057,6 @@
     "likes": null,
     "comments": null,
     "caption": "City steps and soft days. 🤍\n.\n.\n#thatgirl #softlife #aesthetic #aestheticreels #"
-   },
-   {
-    "url": "https://www.facebook.com/reel/1022214624268937/",
-    "at": "2026-12-04T14:33:28+0000",
-    "views": 0,
-    "likes": null,
-    "comments": null,
-    "caption": "Soft skin era. ✨🤍🌸\n.\n.\n#skincare #glowup #aesthetic"
    }
   ],
   "gta/facebook": [
@@ -1354,5 +1354,5 @@
    }
   ]
  },
- "updated": "2026-12-10T14:48:01+05:30"
+ "updated": "2026-12-10T15:06:12+05:30"
 }
