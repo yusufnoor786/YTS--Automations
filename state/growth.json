@@ -104,117 +104,117 @@
    "hour": {
     "22": {
      "n": 4,
-     "sum": 1.088,
-     "mean": 0.272
+     "sum": 1.098,
+     "mean": 0.274
     },
     "12": {
-     "n": 2,
-     "sum": 0.238,
-     "mean": 0.119
+     "n": 4,
+     "sum": -0.88,
+     "mean": -0.22
     },
     "15": {
      "n": 4,
-     "sum": 3.689,
-     "mean": 0.922
+     "sum": 3.699,
+     "mean": 0.925
     },
     "19": {
      "n": 4,
-     "sum": 2.618,
-     "mean": 0.654
+     "sum": 2.627,
+     "mean": 0.657
     },
     "20": {
      "n": 6,
-     "sum": -0.489,
-     "mean": -0.081
+     "sum": -0.475,
+     "mean": -0.079
     },
     "23": {
      "n": 4,
-     "sum": 5.336,
-     "mean": 1.334
+     "sum": 5.345,
+     "mean": 1.336
     },
     "17": {
      "n": 4,
-     "sum": 1.076,
-     "mean": 0.269
+     "sum": 1.086,
+     "mean": 0.271
     },
     "10": {
      "n": 4,
-     "sum": 5.394,
-     "mean": 1.348
+     "sum": 5.403,
+     "mean": 1.351
     },
     "13": {
      "n": 4,
-     "sum": 5.13,
-     "mean": 1.283
+     "sum": 5.14,
+     "mean": 1.285
     },
     "18": {
      "n": 6,
-     "sum": 2.227,
-     "mean": 0.371
+     "sum": 2.241,
+     "mean": 0.373
     },
     "21": {
      "n": 4,
-     "sum": -0.721,
-     "mean": -0.18
+     "sum": -0.712,
+     "mean": -0.178
     },
     "8": {
      "n": 8,
-     "sum": -1.469,
-     "mean": -0.184
+     "sum": -1.45,
+     "mean": -0.181
     }
    },
    "style": {
     "trend": {
      "n": 4,
-     "sum": -2.64,
-     "mean": -0.66
+     "sum": -2.631,
+     "mean": -0.658
     },
     "relatable": {
      "n": 8,
-     "sum": 5.669,
-     "mean": 0.709
+     "sum": 5.687,
+     "mean": 0.711
     },
     "short": {
      "n": 12,
-     "sum": -2.545,
-     "mean": -0.212
+     "sum": -2.517,
+     "mean": -0.21
     },
     "story": {
      "n": 6,
-     "sum": 4.44,
-     "mean": 0.74
+     "sum": 4.454,
+     "mean": 0.742
     },
     "question": {
-     "n": 16,
-     "sum": 14.012,
-     "mean": 0.876
+     "n": 18,
+     "sum": 12.927,
+     "mean": 0.718
     },
     "curiosity": {
      "n": 8,
-     "sum": 5.182,
-     "mean": 0.648
+     "sum": 5.201,
+     "mean": 0.65
     }
    },
    "tags": {
     "5": {
      "n": 6,
-     "sum": -0.844,
-     "mean": -0.141
+     "sum": -0.83,
+     "mean": -0.138
     },
     "6": {
-     "n": 18,
-     "sum": 6.436,
-     "mean": 0.358
+     "n": 20,
+     "sum": 5.356,
+     "mean": 0.268
     },
     "10": {
      "n": 8,
-     "sum": -2.025,
-     "mean": -0.253
+     "sum": -2.007,
+     "mean": -0.251
     },
     "3": {
      "n": 22,
-     "sum": 20.552,
-     "mean": 0.934
+     "sum": 20.603,
+     "mean": 0.937
     }
    }
   },
@@ -464,7 +464,7 @@
   "aesthetic": {
    "hour": "10",
    "tags": "3",
-   "style": "question"
+   "style": "story"
   },
   "gta": {
    "tags": "3",
@@ -825,6 +825,10 @@
   {
    "at": "2026-12-09T23:04:39+05:30",
    "text": "[auto from research] horror: new 'trend' caption style → Suspense Cliffhanger: Open with an eerie one-line true incident hook in Hinglish, cut abruptly at the scariest twist, and "
+  },
+  {
+   "at": "2026-12-10T12:05:58+05:30",
+   "text": "aesthetic: best style is now **story** (score +0.74, 6 posts) — was question"
   }
  ],
  "daily": {
@@ -1062,7 +1066,7 @@
     "horror/instagram": 2,
     "horror/facebook": 159
    },
-   "posts": 4
+   "posts": 6
   }
  },
  "last_weekly": "2026-12-08T22:57:32+05:30"
