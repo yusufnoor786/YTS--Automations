@@ -718,7 +718,7 @@
    },
    "horror/instagram": {
     "followers": 2,
-    "posts": 33,
+    "posts": 34,
     "username": "darrdiaries_yts"
    },
    "horror/facebook": {
@@ -736,7 +736,7 @@
    "followers": 2,
    "posts": 41,
    "username": "bliss_nglow",
-   "at": "2026-12-11T11:47:26+05:30",
+   "at": "2026-12-11T12:04:16+05:30",
    "ok": true
   },
   "aesthetic/youtube": {
@@ -745,14 +745,14 @@
    "videos": 0,
    "handle": "@blissnglowshorts",
    "title": "Bliss N Glow",
-   "at": "2026-12-11T11:47:31+05:30",
+   "at": "2026-12-11T12:04:19+05:30",
    "ok": true
   },
   "gta/instagram": {
    "followers": 7,
    "posts": 36,
    "username": "wanted_level_yts",
-   "at": "2026-12-11T11:47:36+05:30",
+   "at": "2026-12-11T12:04:21+05:30",
    "ok": true
   },
   "gta/youtube": {
@@ -761,7 +761,7 @@
    "videos": 0,
    "handle": "@wantedlevel-yts",
    "title": "Wanted Level",
-   "at": "2026-12-11T11:47:40+05:30",
+   "at": "2026-12-11T12:04:23+05:30",
    "ok": true
   },
   "horror/youtube": {
@@ -770,35 +770,35 @@
    "videos": 0,
    "handle": "@darrdiaries-yts",
    "title": "Darr Diaries",
-   "at": "2026-12-11T11:47:49+05:30",
+   "at": "2026-12-11T12:04:27+05:30",
    "ok": true
   },
   "aesthetic/facebook": {
    "followers": 0,
    "name": "Bliss N Glow",
    "url": "https://www.facebook.com/1363246033549819",
-   "at": "2026-12-11T11:47:31+05:30",
+   "at": "2026-12-11T12:04:19+05:30",
    "ok": true
   },
   "gta/facebook": {
    "followers": 0,
    "name": "Wanted Level",
    "url": "https://www.facebook.com/1381962041676039",
-   "at": "2026-12-11T11:47:40+05:30",
+   "at": "2026-12-11T12:04:23+05:30",
    "ok": true
   },
   "horror/instagram": {
    "followers": 2,
-   "posts": 33,
+   "posts": 34,
    "username": "darrdiaries_yts",
-   "at": "2026-12-11T11:47:45+05:30",
+   "at": "2026-12-11T12:04:25+05:30",
    "ok": true
   },
   "horror/facebook": {
    "followers": 159,
    "name": "Darr Diaries",
    "url": "https://www.facebook.com/728218937273915",
-   "at": "2026-12-11T11:47:49+05:30",
+   "at": "2026-12-11T12:04:27+05:30",
    "ok": true
   }
  },
@@ -1200,11 +1200,19 @@
   ],
   "horror/instagram": [
    {
+    "url": "https://www.instagram.com/reel/DgzF6rvTUo8/",
+    "at": "2026-12-11T06:32:39+0000",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "caption": "Never check the nursery in the dark. Would you dare look back into those eyes?\n."
+   },
+   {
     "url": "https://www.instagram.com/reel/Dgy4NwfhbZB/",
     "at": "2026-12-11T04:32:56+0000",
     "likes": 1,
     "comments": 0,
-    "views": 157,
+    "views": 160,
     "caption": "Woh takiya kabhi tumhara tha hi nahi. Would you stay in this room alone? 👻🕯️\n.\n."
    },
    {
@@ -1286,17 +1294,17 @@
     "comments": 0,
     "views": 0,
     "caption": "Maut ne sab cheen liya 💔\n.\n.\n#darr #scarystories #ghost #horror #paranormal #hin"
-   },
-   {
-    "url": "https://www.instagram.com/reel/Dgj90syAutJ/",
-    "at": "2026-12-05T09:33:20+0000",
-    "likes": 0,
-    "comments": 0,
-    "views": 0,
-    "caption": "Pahadi par bhatakta alien bhoot 👽\n.\n.\n#scarystories #hindihorror #darr"
    }
   ],
   "horror/facebook": [
+   {
+    "url": "https://www.facebook.com/reel/1707362557429471/",
+    "at": "2026-12-11T06:33:20+0000",
+    "views": 0,
+    "likes": null,
+    "comments": null,
+    "caption": "Never check the nursery in the dark. Would you dare look back into those eyes?\n."
+   },
    {
     "url": "https://www.facebook.com/reel/4255931021363544/",
     "at": "2026-12-11T04:33:52+0000",
@@ -1384,16 +1392,8 @@
     "likes": null,
     "comments": null,
     "caption": "Maut ne sab cheen liya 💔\n.\n.\n#darr #scarystories #ghost #horror #paranormal #hin"
-   },
-   {
-    "url": "https://www.facebook.com/reel/2842742246140346/",
-    "at": "2026-12-05T09:34:34+0000",
-    "views": 1,
-    "likes": null,
-    "comments": null,
-    "caption": "Pahadi par bhatakta alien bhoot 👽\n.\n.\n#scarystories #hindihorror #darr"
    }
   ]
  },
- "updated": "2026-12-11T11:47:49+05:30"
+ "updated": "2026-12-11T12:04:27+05:30"
 }
