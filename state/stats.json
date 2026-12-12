@@ -733,7 +733,7 @@
   "2026-12-12": {
    "aesthetic/instagram": {
     "followers": 2,
-    "posts": 43,
+    "posts": 44,
     "username": "bliss_nglow"
    },
    "aesthetic/facebook": {
@@ -759,7 +759,7 @@
    },
    "horror/instagram": {
     "followers": 2,
-    "posts": 34,
+    "posts": 35,
     "username": "darrdiaries_yts"
    },
    "horror/facebook": {
@@ -775,9 +775,9 @@
  "latest": {
   "aesthetic/instagram": {
    "followers": 2,
-   "posts": 43,
+   "posts": 44,
    "username": "bliss_nglow",
-   "at": "2026-12-12T09:47:44+05:30",
+   "at": "2026-12-12T10:06:48+05:30",
    "ok": true
   },
   "aesthetic/youtube": {
@@ -786,14 +786,14 @@
    "videos": 0,
    "handle": "@blissnglowshorts",
    "title": "Bliss N Glow",
-   "at": "2026-12-12T09:47:47+05:30",
+   "at": "2026-12-12T10:06:51+05:30",
    "ok": true
   },
   "gta/instagram": {
    "followers": 7,
    "posts": 38,
    "username": "wanted_level_yts",
-   "at": "2026-12-12T09:47:49+05:30",
+   "at": "2026-12-12T10:06:54+05:30",
    "ok": true
   },
   "gta/youtube": {
@@ -802,7 +802,7 @@
    "videos": 0,
    "handle": "@wantedlevel-yts",
    "title": "Wanted Level",
-   "at": "2026-12-12T09:47:52+05:30",
+   "at": "2026-12-12T10:06:57+05:30",
    "ok": true
   },
   "horror/youtube": {
@@ -811,40 +811,48 @@
    "videos": 0,
    "handle": "@darrdiaries-yts",
    "title": "Darr Diaries",
-   "at": "2026-12-12T09:47:57+05:30",
+   "at": "2026-12-12T10:07:02+05:30",
    "ok": true
   },
   "aesthetic/facebook": {
    "followers": 0,
    "name": "Bliss N Glow",
    "url": "https://www.facebook.com/1363246033549819",
-   "at": "2026-12-12T09:47:47+05:30",
+   "at": "2026-12-12T10:06:51+05:30",
    "ok": true
   },
   "gta/facebook": {
    "followers": 0,
    "name": "Wanted Level",
    "url": "https://www.facebook.com/1381962041676039",
-   "at": "2026-12-12T09:47:52+05:30",
+   "at": "2026-12-12T10:06:57+05:30",
    "ok": true
   },
   "horror/instagram": {
    "followers": 2,
-   "posts": 34,
+   "posts": 35,
    "username": "darrdiaries_yts",
-   "at": "2026-12-12T09:47:54+05:30",
+   "at": "2026-12-12T10:06:59+05:30",
    "ok": true
   },
   "horror/facebook": {
    "followers": 159,
    "name": "Darr Diaries",
    "url": "https://www.facebook.com/728218937273915",
-   "at": "2026-12-12T09:47:56+05:30",
+   "at": "2026-12-12T10:07:02+05:30",
    "ok": true
   }
  },
  "recent": {
   "aesthetic/instagram": [
+   {
+    "url": "https://www.instagram.com/reel/Dg1dBTHSZ-V/",
+    "at": "2026-12-12T04:32:55+0000",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "caption": "I booked this trip purely to reset my peace and do absolutely nothing. What is y"
+   },
    {
     "url": "https://www.instagram.com/reel/Dg0RkD0JhTm/",
     "at": "2026-12-11T17:33:41+0000",
@@ -932,14 +940,6 @@
     "comments": 0,
     "views": 129,
     "caption": "I used to think skincare hype was overrated until these entered my routine. ✨🤍\n\n"
-   },
-   {
-    "url": "https://www.instagram.com/reel/DglyePzxKTX/",
-    "at": "2026-12-06T02:32:39+0000",
-    "likes": 1,
-    "comments": 0,
-    "views": 37,
-    "caption": "Finding peace in quiet night flights and glowing city lights ✨🤍\nWhere is your dr"
    }
   ],
   "aesthetic/youtube": [],
@@ -1045,6 +1045,14 @@
   "horror/youtube": [],
   "aesthetic/facebook": [
    {
+    "url": "https://www.facebook.com/reel/29413738731585816/",
+    "at": "2026-12-12T04:33:37+0000",
+    "views": 0,
+    "likes": null,
+    "comments": null,
+    "caption": "I booked this trip purely to reset my peace and do absolutely nothing. What is y"
+   },
+   {
     "url": "https://www.facebook.com/reel/4216717638628345/",
     "at": "2026-12-11T17:34:22+0000",
     "views": 14,
@@ -1131,14 +1139,6 @@
     "likes": null,
     "comments": null,
     "caption": "I used to think skincare hype was overrated until these entered my routine. ✨🤍\n\n"
-   },
-   {
-    "url": "https://www.facebook.com/reel/1533273955575120/",
-    "at": "2026-12-06T02:33:22+0000",
-    "views": 0,
-    "likes": null,
-    "comments": null,
-    "caption": "Finding peace in quiet night flights and glowing city lights ✨🤍\nWhere is your dr"
    }
   ],
   "gta/facebook": [
@@ -1241,6 +1241,14 @@
   ],
   "horror/instagram": [
    {
+    "url": "https://www.instagram.com/reel/Dg1dPBZSy4H/",
+    "at": "2026-12-12T04:34:57+0000",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "caption": "POV: You hear violent banging inside your locked bathroom at 3 AM. 💀\n\nEk second "
+   },
+   {
     "url": "https://www.instagram.com/reel/DgzF6rvTUo8/",
     "at": "2026-12-11T06:32:39+0000",
     "likes": 5,
@@ -1327,17 +1335,17 @@
     "comments": 0,
     "views": 0,
     "caption": "Kala hiran le gaya aatma 💀\n.\n.\n#bhutiyakahani #horrorstories #hindihorror"
-   },
-   {
-    "url": "https://www.instagram.com/reel/DgmVF6IzuA6/",
-    "at": "2026-12-06T07:35:12+0000",
-    "likes": 0,
-    "comments": 0,
-    "views": 0,
-    "caption": "Maut ne sab cheen liya 💔\n.\n.\n#darr #scarystories #ghost #horror #paranormal #hin"
    }
   ],
   "horror/facebook": [
+   {
+    "url": "https://www.facebook.com/reel/1481540676638527/",
+    "at": "2026-12-12T04:35:46+0000",
+    "views": 0,
+    "likes": null,
+    "comments": null,
+    "caption": "POV: You hear violent banging inside your locked bathroom at 3 AM. 💀\n\nEk second "
+   },
    {
     "url": "https://www.facebook.com/reel/1707362557429471/",
     "at": "2026-12-11T06:33:20+0000",
@@ -1425,16 +1433,8 @@
     "likes": null,
     "comments": null,
     "caption": "Kala hiran le gaya aatma 💀\n.\n.\n#bhutiyakahani #horrorstories #hindihorror"
-   },
-   {
-    "url": "https://www.facebook.com/reel/1679571000240395/",
-    "at": "2026-12-06T07:39:59+0000",
-    "views": 0,
-    "likes": null,
-    "comments": null,
-    "caption": "Maut ne sab cheen liya 💔\n.\n.\n#darr #scarystories #ghost #horror #paranormal #hin"
    }
   ]
  },
- "updated": "2026-12-12T09:47:57+05:30"
+ "updated": "2026-12-12T10:07:02+05:30"
 }
