@@ -759,7 +759,7 @@
    },
    "horror/instagram": {
     "followers": 2,
-    "posts": 35,
+    "posts": 36,
     "username": "darrdiaries_yts"
    },
    "horror/facebook": {
@@ -777,7 +777,7 @@
    "followers": 2,
    "posts": 45,
    "username": "bliss_nglow",
-   "at": "2026-12-12T21:47:24+05:30",
+   "at": "2026-12-12T22:06:54+05:30",
    "ok": true
   },
   "aesthetic/youtube": {
@@ -786,14 +786,14 @@
    "videos": 0,
    "handle": "@blissnglowshorts",
    "title": "Bliss N Glow",
-   "at": "2026-12-12T21:47:28+05:30",
+   "at": "2026-12-12T22:06:57+05:30",
    "ok": true
   },
   "gta/instagram": {
    "followers": 7,
    "posts": 39,
    "username": "wanted_level_yts",
-   "at": "2026-12-12T21:47:33+05:30",
+   "at": "2026-12-12T22:06:59+05:30",
    "ok": true
   },
   "gta/youtube": {
@@ -802,7 +802,7 @@
    "videos": 0,
    "handle": "@wantedlevel-yts",
    "title": "Wanted Level",
-   "at": "2026-12-12T21:47:37+05:30",
+   "at": "2026-12-12T22:07:02+05:30",
    "ok": true
   },
   "horror/youtube": {
@@ -811,35 +811,35 @@
    "videos": 0,
    "handle": "@darrdiaries-yts",
    "title": "Darr Diaries",
-   "at": "2026-12-12T21:47:46+05:30",
+   "at": "2026-12-12T22:07:07+05:30",
    "ok": true
   },
   "aesthetic/facebook": {
    "followers": 0,
    "name": "Bliss N Glow",
    "url": "https://www.facebook.com/1363246033549819",
-   "at": "2026-12-12T21:47:28+05:30",
+   "at": "2026-12-12T22:06:57+05:30",
    "ok": true
   },
   "gta/facebook": {
    "followers": 0,
    "name": "Wanted Level",
    "url": "https://www.facebook.com/1381962041676039",
-   "at": "2026-12-12T21:47:36+05:30",
+   "at": "2026-12-12T22:07:02+05:30",
    "ok": true
   },
   "horror/instagram": {
    "followers": 2,
-   "posts": 35,
+   "posts": 36,
    "username": "darrdiaries_yts",
-   "at": "2026-12-12T21:47:41+05:30",
+   "at": "2026-12-12T22:07:04+05:30",
    "ok": true
   },
   "horror/facebook": {
    "followers": 159,
    "name": "Darr Diaries",
    "url": "https://www.facebook.com/728218937273915",
-   "at": "2026-12-12T21:47:45+05:30",
+   "at": "2026-12-12T22:07:07+05:30",
    "ok": true
   }
  },
@@ -1055,7 +1055,7 @@
    {
     "url": "https://www.facebook.com/reel/29413738731585816/",
     "at": "2026-12-12T04:33:37+0000",
-    "views": 135,
+    "views": 137,
     "likes": null,
     "comments": null,
     "caption": "I booked this trip purely to reset my peace and do absolutely nothing. What is y"
@@ -1241,6 +1241,14 @@
   ],
   "horror/instagram": [
    {
+    "url": "https://www.instagram.com/reel/Dg2vbj_T0GL/",
+    "at": "2026-12-12T16:33:07+0000",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "caption": "Never enter this hallway alone. 😱\n.\n.\n#darr #paranormal #scarystories"
+   },
+   {
     "url": "https://www.instagram.com/reel/Dg1dPBZSy4H/",
     "at": "2026-12-12T04:34:57+0000",
     "likes": 0,
@@ -1327,17 +1335,17 @@
     "comments": 0,
     "views": 0,
     "caption": "Jhooth bolte hi ped nigal gaya 😱\n.\n.\n#bhutiyakahani #hindihorror #darr"
-   },
-   {
-    "url": "https://www.instagram.com/reel/Dgmimhgy8rQ/",
-    "at": "2026-12-06T09:33:12+0000",
-    "likes": 0,
-    "comments": 0,
-    "views": 0,
-    "caption": "Kala hiran le gaya aatma 💀\n.\n.\n#bhutiyakahani #horrorstories #hindihorror"
    }
   ],
   "horror/facebook": [
+   {
+    "url": "https://www.facebook.com/reel/1034700169689152/",
+    "at": "2026-12-12T16:33:45+0000",
+    "views": 0,
+    "likes": null,
+    "comments": null,
+    "caption": "Never enter this hallway alone. 😱\n.\n.\n#darr #paranormal #scarystories"
+   },
    {
     "url": "https://www.facebook.com/reel/1481540676638527/",
     "at": "2026-12-12T04:35:46+0000",
@@ -1425,16 +1433,8 @@
     "likes": null,
     "comments": null,
     "caption": "Jhooth bolte hi ped nigal gaya 😱\n.\n.\n#bhutiyakahani #hindihorror #darr"
-   },
-   {
-    "url": "https://www.facebook.com/reel/2203418123860920/",
-    "at": "2026-12-06T09:34:20+0000",
-    "views": 1,
-    "likes": null,
-    "comments": null,
-    "caption": "Kala hiran le gaya aatma 💀\n.\n.\n#bhutiyakahani #horrorstories #hindihorror"
    }
   ]
  },
- "updated": "2026-12-12T21:47:46+05:30"
+ "updated": "2026-12-12T22:07:07+05:30"
 }
