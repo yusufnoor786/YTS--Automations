@@ -733,7 +733,7 @@
   "2026-12-12": {
    "aesthetic/instagram": {
     "followers": 2,
-    "posts": 44,
+    "posts": 45,
     "username": "bliss_nglow"
    },
    "aesthetic/facebook": {
@@ -775,9 +775,9 @@
  "latest": {
   "aesthetic/instagram": {
    "followers": 2,
-   "posts": 44,
+   "posts": 45,
    "username": "bliss_nglow",
-   "at": "2026-12-12T13:34:10+05:30",
+   "at": "2026-12-12T13:49:13+05:30",
    "ok": true
   },
   "aesthetic/youtube": {
@@ -786,14 +786,14 @@
    "videos": 0,
    "handle": "@blissnglowshorts",
    "title": "Bliss N Glow",
-   "at": "2026-12-12T13:34:13+05:30",
+   "at": "2026-12-12T13:49:16+05:30",
    "ok": true
   },
   "gta/instagram": {
    "followers": 7,
    "posts": 38,
    "username": "wanted_level_yts",
-   "at": "2026-12-12T13:34:17+05:30",
+   "at": "2026-12-12T13:49:20+05:30",
    "ok": true
   },
   "gta/youtube": {
@@ -802,7 +802,7 @@
    "videos": 0,
    "handle": "@wantedlevel-yts",
    "title": "Wanted Level",
-   "at": "2026-12-12T13:34:21+05:30",
+   "at": "2026-12-12T13:49:24+05:30",
    "ok": true
   },
   "horror/youtube": {
@@ -811,46 +811,54 @@
    "videos": 0,
    "handle": "@darrdiaries-yts",
    "title": "Darr Diaries",
-   "at": "2026-12-12T13:34:27+05:30",
+   "at": "2026-12-12T13:49:31+05:30",
    "ok": true
   },
   "aesthetic/facebook": {
    "followers": 0,
    "name": "Bliss N Glow",
    "url": "https://www.facebook.com/1363246033549819",
-   "at": "2026-12-12T13:34:13+05:30",
+   "at": "2026-12-12T13:49:16+05:30",
    "ok": true
   },
   "gta/facebook": {
    "followers": 0,
    "name": "Wanted Level",
    "url": "https://www.facebook.com/1381962041676039",
-   "at": "2026-12-12T13:34:20+05:30",
+   "at": "2026-12-12T13:49:24+05:30",
    "ok": true
   },
   "horror/instagram": {
    "followers": 2,
    "posts": 35,
    "username": "darrdiaries_yts",
-   "at": "2026-12-12T13:34:24+05:30",
+   "at": "2026-12-12T13:49:27+05:30",
    "ok": true
   },
   "horror/facebook": {
    "followers": 159,
    "name": "Darr Diaries",
    "url": "https://www.facebook.com/728218937273915",
-   "at": "2026-12-12T13:34:27+05:30",
+   "at": "2026-12-12T13:49:31+05:30",
    "ok": true
   }
  },
  "recent": {
   "aesthetic/instagram": [
    {
+    "url": "https://www.instagram.com/reel/Dg12tzvx-HN/",
+    "at": "2026-12-12T08:17:33+0000",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "caption": "Romanticizing my quiet morning errands in comfy layers. ✨🤍\nWhat’s your go-to cit"
+   },
+   {
     "url": "https://www.instagram.com/reel/Dg1dBTHSZ-V/",
     "at": "2026-12-12T04:32:55+0000",
     "likes": 0,
     "comments": 0,
-    "views": 123,
+    "views": 125,
     "caption": "I booked this trip purely to reset my peace and do absolutely nothing. What is y"
    },
    {
@@ -932,14 +940,6 @@
     "comments": 0,
     "views": 108,
     "caption": "Passenger princess duties on a chilly afternoon. ✨\nWhat is your go-to comfy erra"
-   },
-   {
-    "url": "https://www.instagram.com/reel/DgmUyuzzynQ/",
-    "at": "2026-12-06T07:32:32+0000",
-    "likes": 0,
-    "comments": 0,
-    "views": 129,
-    "caption": "I used to think skincare hype was overrated until these entered my routine. ✨🤍\n\n"
    }
   ],
   "aesthetic/youtube": [],
@@ -1055,7 +1055,7 @@
    {
     "url": "https://www.facebook.com/reel/29413738731585816/",
     "at": "2026-12-12T04:33:37+0000",
-    "views": 55,
+    "views": 59,
     "likes": null,
     "comments": null,
     "caption": "I booked this trip purely to reset my peace and do absolutely nothing. What is y"
@@ -1436,5 +1436,5 @@
    }
   ]
  },
- "updated": "2026-12-12T13:34:27+05:30"
+ "updated": "2026-12-12T13:49:31+05:30"
 }
