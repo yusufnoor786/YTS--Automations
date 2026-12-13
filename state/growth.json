@@ -394,9 +394,9 @@
      "mean": 1.033
     },
     "10": {
-     "n": 6,
-     "sum": 11.376,
-     "mean": 1.896
+     "n": 8,
+     "sum": 16.597,
+     "mean": 2.075
     },
     "15": {
      "n": 6,
@@ -421,9 +421,9 @@
      "mean": 0.203
     },
     "question": {
-     "n": 18,
-     "sum": 18.601,
-     "mean": 1.033
+     "n": 20,
+     "sum": 23.821,
+     "mean": 1.191
     },
     "relatable": {
      "n": 4,
@@ -448,9 +448,9 @@
      "mean": 0.736
     },
     "10": {
-     "n": 30,
-     "sum": 24.36,
-     "mean": 0.812
+     "n": 32,
+     "sum": 29.581,
+     "mean": 0.924
     },
     "5": {
      "n": 10,
@@ -474,7 +474,7 @@
   "horror": {
    "tags": "10",
    "style": "relatable",
-   "hour": "22"
+   "hour": "10"
   }
  },
  "changes": [
@@ -861,6 +861,10 @@
   {
    "at": "2026-12-13T00:28:41+05:30",
    "text": "[auto from research] horror: new 'trend' caption style → Khauf Cliffhanger: Open with an eerie everyday Hinglish hook, escalate the dread within 20 seconds, and end abruptly by"
+  },
+  {
+   "at": "2026-12-13T10:08:17+05:30",
+   "text": "horror: best hour is now **10am** (score +2.08, 8 posts) — was 10pm"
   }
  ],
  "daily": {
@@ -1140,7 +1144,7 @@
     "horror/instagram": 2,
     "horror/facebook": 159
    },
-   "posts": 0
+   "posts": 4
   }
  },
  "last_weekly": "2026-12-08T22:57:32+05:30"

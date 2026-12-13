@@ -774,7 +774,7 @@
   "2026-12-13": {
    "aesthetic/instagram": {
     "followers": 2,
-    "posts": 45,
+    "posts": 46,
     "username": "bliss_nglow"
    },
    "aesthetic/facebook": {
@@ -800,7 +800,7 @@
    },
    "horror/instagram": {
     "followers": 2,
-    "posts": 36,
+    "posts": 37,
     "username": "darrdiaries_yts"
    },
    "horror/facebook": {
@@ -816,9 +816,9 @@
  "latest": {
   "aesthetic/instagram": {
    "followers": 2,
-   "posts": 45,
+   "posts": 46,
    "username": "bliss_nglow",
-   "at": "2026-12-13T09:47:48+05:30",
+   "at": "2026-12-13T10:07:38+05:30",
    "ok": true
   },
   "aesthetic/youtube": {
@@ -827,14 +827,14 @@
    "videos": 0,
    "handle": "@blissnglowshorts",
    "title": "Bliss N Glow",
-   "at": "2026-12-13T09:47:52+05:30",
+   "at": "2026-12-13T10:07:43+05:30",
    "ok": true
   },
   "gta/instagram": {
    "followers": 7,
    "posts": 40,
    "username": "wanted_level_yts",
-   "at": "2026-12-13T09:47:55+05:30",
+   "at": "2026-12-13T10:07:48+05:30",
    "ok": true
   },
   "gta/youtube": {
@@ -843,7 +843,7 @@
    "videos": 0,
    "handle": "@wantedlevel-yts",
    "title": "Wanted Level",
-   "at": "2026-12-13T09:47:59+05:30",
+   "at": "2026-12-13T10:07:53+05:30",
    "ok": true
   },
   "horror/youtube": {
@@ -852,40 +852,48 @@
    "videos": 0,
    "handle": "@darrdiaries-yts",
    "title": "Darr Diaries",
-   "at": "2026-12-13T09:48:05+05:30",
+   "at": "2026-12-13T10:08:05+05:30",
    "ok": true
   },
   "aesthetic/facebook": {
    "followers": 0,
    "name": "Bliss N Glow",
    "url": "https://www.facebook.com/1363246033549819",
-   "at": "2026-12-13T09:47:52+05:30",
+   "at": "2026-12-13T10:07:43+05:30",
    "ok": true
   },
   "gta/facebook": {
    "followers": 0,
    "name": "Wanted Level",
    "url": "https://www.facebook.com/1381962041676039",
-   "at": "2026-12-13T09:47:58+05:30",
+   "at": "2026-12-13T10:07:53+05:30",
    "ok": true
   },
   "horror/instagram": {
    "followers": 2,
-   "posts": 36,
+   "posts": 37,
    "username": "darrdiaries_yts",
-   "at": "2026-12-13T09:48:02+05:30",
+   "at": "2026-12-13T10:07:58+05:30",
    "ok": true
   },
   "horror/facebook": {
    "followers": 159,
    "name": "Darr Diaries",
    "url": "https://www.facebook.com/728218937273915",
-   "at": "2026-12-13T09:48:05+05:30",
+   "at": "2026-12-13T10:08:05+05:30",
    "ok": true
   }
  },
  "recent": {
   "aesthetic/instagram": [
+   {
+    "url": "https://www.instagram.com/reel/Dg4BxHyIVcv/",
+    "at": "2026-12-13T04:32:31+0000",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "caption": "I used to rush everywhere, now I just romanticize moving at my own pace. ✨\nWhat "
+   },
    {
     "url": "https://www.instagram.com/reel/Dg12tzvx-HN/",
     "at": "2026-12-12T08:17:33+0000",
@@ -973,14 +981,6 @@
     "comments": 0,
     "views": 184,
     "caption": "We really swapped everything overnight and never looked back ✨🤍 Which skincare e"
-   },
-   {
-    "url": "https://www.instagram.com/reel/DgoXRI1Bci1/",
-    "at": "2026-12-07T02:32:34+0000",
-    "likes": 0,
-    "comments": 0,
-    "views": 108,
-    "caption": "Passenger princess duties on a chilly afternoon. ✨\nWhat is your go-to comfy erra"
    }
   ],
   "aesthetic/youtube": [],
@@ -1086,6 +1086,14 @@
   "horror/youtube": [],
   "aesthetic/facebook": [
    {
+    "url": "https://www.facebook.com/reel/2226532084740332/",
+    "at": "2026-12-13T04:33:17+0000",
+    "views": 0,
+    "likes": null,
+    "comments": null,
+    "caption": "I used to rush everywhere, now I just romanticize moving at my own pace. ✨\nWhat "
+   },
+   {
     "url": "https://www.facebook.com/reel/1943318479987636/",
     "at": "2026-12-12T08:02:46+0000",
     "views": 195,
@@ -1172,14 +1180,6 @@
     "likes": null,
     "comments": null,
     "caption": "We really swapped everything overnight and never looked back ✨🤍 Which skincare e"
-   },
-   {
-    "url": "https://www.facebook.com/reel/1182117874320828/",
-    "at": "2026-12-07T02:33:18+0000",
-    "views": 1,
-    "likes": null,
-    "comments": null,
-    "caption": "Passenger princess duties on a chilly afternoon. ✨\nWhat is your go-to comfy erra"
    }
   ],
   "gta/facebook": [
@@ -1282,6 +1282,14 @@
   ],
   "horror/instagram": [
    {
+    "url": "https://www.instagram.com/reel/Dg4CF6yImKV/",
+    "at": "2026-12-13T04:35:22+0000",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "caption": "POV: It's 2 AM and you check the baby monitor to see this staring back. 😱\nWho do"
+   },
+   {
     "url": "https://www.instagram.com/reel/Dg2vbj_T0GL/",
     "at": "2026-12-12T16:33:07+0000",
     "likes": 0,
@@ -1368,17 +1376,17 @@
     "comments": 0,
     "views": 0,
     "caption": "Monu fought back when the witch cornered him in the cursed woods. Would you have"
-   },
-   {
-    "url": "https://www.instagram.com/reel/DgpVchmhyOb/",
-    "at": "2026-12-07T11:35:51+0000",
-    "likes": 0,
-    "comments": 0,
-    "views": 0,
-    "caption": "Jhooth bolte hi ped nigal gaya 😱\n.\n.\n#bhutiyakahani #hindihorror #darr"
    }
   ],
   "horror/facebook": [
+   {
+    "url": "https://www.facebook.com/reel/1180157378315670/",
+    "at": "2026-12-13T04:36:07+0000",
+    "views": 0,
+    "likes": null,
+    "comments": null,
+    "caption": "POV: It's 2 AM and you check the baby monitor to see this staring back. 😱\nWho do"
+   },
    {
     "url": "https://www.facebook.com/reel/1034700169689152/",
     "at": "2026-12-12T16:33:45+0000",
@@ -1466,16 +1474,8 @@
     "likes": null,
     "comments": null,
     "caption": "Monu fought back when the witch cornered him in the cursed woods. Would you have"
-   },
-   {
-    "url": "https://www.facebook.com/reel/1142629495229548/",
-    "at": "2026-12-07T11:36:47+0000",
-    "views": 0,
-    "likes": null,
-    "comments": null,
-    "caption": "Jhooth bolte hi ped nigal gaya 😱\n.\n.\n#bhutiyakahani #hindihorror #darr"
    }
   ]
  },
- "updated": "2026-12-13T09:48:05+05:30"
+ "updated": "2026-12-13T10:08:05+05:30"
 }
