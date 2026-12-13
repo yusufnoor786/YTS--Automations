@@ -774,7 +774,7 @@
   "2026-12-13": {
    "aesthetic/instagram": {
     "followers": 2,
-    "posts": 46,
+    "posts": 47,
     "username": "bliss_nglow"
    },
    "aesthetic/facebook": {
@@ -816,9 +816,9 @@
  "latest": {
   "aesthetic/instagram": {
    "followers": 2,
-   "posts": 46,
+   "posts": 47,
    "username": "bliss_nglow",
-   "at": "2026-12-13T22:47:42+05:30",
+   "at": "2026-12-13T23:05:03+05:30",
    "ok": true
   },
   "aesthetic/youtube": {
@@ -827,14 +827,14 @@
    "videos": 0,
    "handle": "@blissnglowshorts",
    "title": "Bliss N Glow",
-   "at": "2026-12-13T22:47:45+05:30",
+   "at": "2026-12-13T23:05:07+05:30",
    "ok": true
   },
   "gta/instagram": {
    "followers": 7,
    "posts": 42,
    "username": "wanted_level_yts",
-   "at": "2026-12-13T22:47:47+05:30",
+   "at": "2026-12-13T23:05:14+05:30",
    "ok": true
   },
   "gta/youtube": {
@@ -843,7 +843,7 @@
    "videos": 0,
    "handle": "@wantedlevel-yts",
    "title": "Wanted Level",
-   "at": "2026-12-13T22:47:50+05:30",
+   "at": "2026-12-13T23:05:17+05:30",
    "ok": true
   },
   "horror/youtube": {
@@ -852,40 +852,48 @@
    "videos": 0,
    "handle": "@darrdiaries-yts",
    "title": "Darr Diaries",
-   "at": "2026-12-13T22:47:55+05:30",
+   "at": "2026-12-13T23:05:24+05:30",
    "ok": true
   },
   "aesthetic/facebook": {
    "followers": 0,
    "name": "Bliss N Glow",
    "url": "https://www.facebook.com/1363246033549819",
-   "at": "2026-12-13T22:47:45+05:30",
+   "at": "2026-12-13T23:05:06+05:30",
    "ok": true
   },
   "gta/facebook": {
    "followers": 0,
    "name": "Wanted Level",
    "url": "https://www.facebook.com/1381962041676039",
-   "at": "2026-12-13T22:47:50+05:30",
+   "at": "2026-12-13T23:05:17+05:30",
    "ok": true
   },
   "horror/instagram": {
    "followers": 2,
    "posts": 38,
    "username": "darrdiaries_yts",
-   "at": "2026-12-13T22:47:53+05:30",
+   "at": "2026-12-13T23:05:20+05:30",
    "ok": true
   },
   "horror/facebook": {
    "followers": 159,
    "name": "Darr Diaries",
    "url": "https://www.facebook.com/728218937273915",
-   "at": "2026-12-13T22:47:55+05:30",
+   "at": "2026-12-13T23:05:24+05:30",
    "ok": true
   }
  },
  "recent": {
   "aesthetic/instagram": [
+   {
+    "url": "https://www.instagram.com/reel/Dg5bBPSuSWl/",
+    "at": "2026-12-13T17:32:30+0000",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "caption": "I always book the late flight just to watch the glowing world sleep below me ✨\n\n"
+   },
    {
     "url": "https://www.instagram.com/reel/Dg4BxHyIVcv/",
     "at": "2026-12-13T04:32:31+0000",
@@ -973,14 +981,6 @@
     "comments": 0,
     "views": 34,
     "caption": "Soft days in the city and finding joy in little moments ✨\n\nWhat is your go-to co"
-   },
-   {
-    "url": "https://www.instagram.com/reel/DgpVENnhuvf/",
-    "at": "2026-12-07T11:32:39+0000",
-    "likes": 3,
-    "comments": 0,
-    "views": 184,
-    "caption": "We really swapped everything overnight and never looked back ✨🤍 Which skincare e"
    }
   ],
   "aesthetic/youtube": [],
@@ -1086,6 +1086,14 @@
   "horror/youtube": [],
   "aesthetic/facebook": [
    {
+    "url": "https://www.facebook.com/reel/2266215740986056/",
+    "at": "2026-12-13T17:33:12+0000",
+    "views": 0,
+    "likes": null,
+    "comments": null,
+    "caption": "I always book the late flight just to watch the glowing world sleep below me ✨\n\n"
+   },
+   {
     "url": "https://www.facebook.com/reel/2226532084740332/",
     "at": "2026-12-13T04:33:17+0000",
     "views": 9,
@@ -1172,21 +1180,13 @@
     "likes": null,
     "comments": null,
     "caption": "Soft days in the city and finding joy in little moments ✨\n\nWhat is your go-to co"
-   },
-   {
-    "url": "https://www.facebook.com/reel/2612368999280721/",
-    "at": "2026-12-07T11:33:22+0000",
-    "views": 0,
-    "likes": null,
-    "comments": null,
-    "caption": "We really swapped everything overnight and never looked back ✨🤍 Which skincare e"
    }
   ],
   "gta/facebook": [
    {
     "url": "https://www.facebook.com/reel/1857470552228123/",
     "at": "2026-12-13T14:33:59+0000",
-    "views": 146,
+    "views": 154,
     "likes": null,
     "comments": null,
     "caption": "POV: you spend three hours in the barber shop before even touching story mode. 🔥"
@@ -1286,7 +1286,7 @@
     "at": "2026-12-13T16:32:57+0000",
     "likes": 0,
     "comments": 0,
-    "views": 19,
+    "views": 28,
     "caption": "POV: That one friend who opens the cursed object even after being told not to 💀 "
    },
    {
@@ -1477,5 +1477,5 @@
    }
   ]
  },
- "updated": "2026-12-13T22:47:55+05:30"
+ "updated": "2026-12-13T23:05:24+05:30"
 }
