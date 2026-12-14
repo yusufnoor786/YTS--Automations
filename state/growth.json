@@ -374,9 +374,9 @@
      "mean": 0.137
     },
     "22": {
-     "n": 4,
-     "sum": 7.796,
-     "mean": 1.949
+     "n": 6,
+     "sum": 7.102,
+     "mean": 1.184
     },
     "18": {
      "n": 4,
@@ -406,9 +406,9 @@
    },
    "style": {
     "short": {
-     "n": 18,
-     "sum": 14.467,
-     "mean": 0.804
+     "n": 20,
+     "sum": 13.774,
+     "mean": 0.689
     },
     "story": {
      "n": 10,
@@ -443,9 +443,9 @@
      "mean": 0.376
     },
     "3": {
-     "n": 20,
-     "sum": 14.712,
-     "mean": 0.736
+     "n": 22,
+     "sum": 14.018,
+     "mean": 0.637
     },
     "10": {
      "n": 34,
@@ -474,7 +474,7 @@
   "horror": {
    "tags": "5",
    "style": "question",
-   "hour": "22"
+   "hour": "10"
   }
  },
  "changes": [
@@ -901,6 +901,10 @@
   {
    "at": "2026-12-14T20:47:59+05:30",
    "text": "gta: best hour is now **1pm** (score +2.87, 8 posts) — was 8pm"
+  },
+  {
+   "at": "2026-12-14T22:07:03+05:30",
+   "text": "horror: best hour is now **10am** (score +1.70, 10 posts) — was 10pm"
   }
  ],
  "daily": {
@@ -1194,7 +1198,7 @@
     "horror/instagram": 2,
     "horror/facebook": 159
    },
-   "posts": 10
+   "posts": 12
   }
  },
  "last_weekly": "2026-12-08T22:57:32+05:30"
