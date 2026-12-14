@@ -815,7 +815,7 @@
   "2026-12-14": {
    "aesthetic/instagram": {
     "followers": 2,
-    "posts": 47,
+    "posts": 48,
     "username": "bliss_nglow"
    },
    "aesthetic/facebook": {
@@ -841,7 +841,7 @@
    },
    "horror/instagram": {
     "followers": 2,
-    "posts": 38,
+    "posts": 39,
     "username": "darrdiaries_yts"
    },
    "horror/facebook": {
@@ -857,9 +857,9 @@
  "latest": {
   "aesthetic/instagram": {
    "followers": 2,
-   "posts": 47,
+   "posts": 48,
    "username": "bliss_nglow",
-   "at": "2026-12-14T12:00:35+05:30",
+   "at": "2026-12-14T12:10:07+05:30",
    "ok": true
   },
   "aesthetic/youtube": {
@@ -868,14 +868,14 @@
    "videos": 0,
    "handle": "@blissnglowshorts",
    "title": "Bliss N Glow",
-   "at": "2026-12-14T12:00:38+05:30",
+   "at": "2026-12-14T12:10:10+05:30",
    "ok": true
   },
   "gta/instagram": {
    "followers": 7,
    "posts": 42,
    "username": "wanted_level_yts",
-   "at": "2026-12-14T12:00:41+05:30",
+   "at": "2026-12-14T12:10:13+05:30",
    "ok": true
   },
   "gta/youtube": {
@@ -884,7 +884,7 @@
    "videos": 0,
    "handle": "@wantedlevel-yts",
    "title": "Wanted Level",
-   "at": "2026-12-14T12:00:44+05:30",
+   "at": "2026-12-14T12:10:16+05:30",
    "ok": true
   },
   "horror/youtube": {
@@ -893,46 +893,54 @@
    "videos": 0,
    "handle": "@darrdiaries-yts",
    "title": "Darr Diaries",
-   "at": "2026-12-14T12:00:50+05:30",
+   "at": "2026-12-14T12:10:21+05:30",
    "ok": true
   },
   "aesthetic/facebook": {
    "followers": 0,
    "name": "Bliss N Glow",
    "url": "https://www.facebook.com/1363246033549819",
-   "at": "2026-12-14T12:00:38+05:30",
+   "at": "2026-12-14T12:10:10+05:30",
    "ok": true
   },
   "gta/facebook": {
    "followers": 0,
    "name": "Wanted Level",
    "url": "https://www.facebook.com/1381962041676039",
-   "at": "2026-12-14T12:00:44+05:30",
+   "at": "2026-12-14T12:10:15+05:30",
    "ok": true
   },
   "horror/instagram": {
    "followers": 2,
-   "posts": 38,
+   "posts": 39,
    "username": "darrdiaries_yts",
-   "at": "2026-12-14T12:00:48+05:30",
+   "at": "2026-12-14T12:10:18+05:30",
    "ok": true
   },
   "horror/facebook": {
    "followers": 159,
    "name": "Darr Diaries",
    "url": "https://www.facebook.com/728218937273915",
-   "at": "2026-12-14T12:00:50+05:30",
+   "at": "2026-12-14T12:10:20+05:30",
    "ok": true
   }
  },
  "recent": {
   "aesthetic/instagram": [
    {
+    "url": "https://www.instagram.com/reel/Dg60QuxxfeJ/",
+    "at": "2026-12-14T06:32:19+0000",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "caption": "POV: you promised you were only having one drink 🍊✨\nTag the friend who needs thi"
+   },
+   {
     "url": "https://www.instagram.com/reel/Dg5bBPSuSWl/",
     "at": "2026-12-13T17:32:30+0000",
     "likes": 4,
     "comments": 0,
-    "views": 158,
+    "views": 159,
     "caption": "I always book the late flight just to watch the glowing world sleep below me ✨\n\n"
    },
    {
@@ -1014,14 +1022,6 @@
     "comments": 0,
     "views": 100,
     "caption": "Channeling cozy winter layers and quiet confidence. ✨🤍\nWhat is your go-to color "
-   },
-   {
-    "url": "https://www.instagram.com/reel/DgrXkx5xJT7/",
-    "at": "2026-12-08T06:33:03+0000",
-    "likes": 0,
-    "comments": 0,
-    "views": 34,
-    "caption": "Soft days in the city and finding joy in little moments ✨\n\nWhat is your go-to co"
    }
   ],
   "aesthetic/youtube": [],
@@ -1127,6 +1127,14 @@
   "horror/youtube": [],
   "aesthetic/facebook": [
    {
+    "url": "https://www.facebook.com/reel/1871328420846350/",
+    "at": "2026-12-14T06:33:13+0000",
+    "views": 0,
+    "likes": null,
+    "comments": null,
+    "caption": "POV: you promised you were only having one drink 🍊✨\nTag the friend who needs thi"
+   },
+   {
     "url": "https://www.facebook.com/reel/2266215740986056/",
     "at": "2026-12-13T17:33:12+0000",
     "views": 0,
@@ -1213,14 +1221,6 @@
     "likes": null,
     "comments": null,
     "caption": "Channeling cozy winter layers and quiet confidence. ✨🤍\nWhat is your go-to color "
-   },
-   {
-    "url": "https://www.facebook.com/reel/2110175642970795/",
-    "at": "2026-12-08T06:33:47+0000",
-    "views": 0,
-    "likes": null,
-    "comments": null,
-    "caption": "Soft days in the city and finding joy in little moments ✨\n\nWhat is your go-to co"
    }
   ],
   "gta/facebook": [
@@ -1323,6 +1323,14 @@
   ],
   "horror/instagram": [
    {
+    "url": "https://www.instagram.com/reel/Dg60wX7xTso/",
+    "at": "2026-12-14T06:37:12+0000",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "caption": "Nobody noticed what her phone recorded until 2 AM... 🕯️\r\nRagini was definitely n"
+   },
+   {
     "url": "https://www.instagram.com/reel/Dg5UNHVTxqm/",
     "at": "2026-12-13T16:32:57+0000",
     "likes": 0,
@@ -1409,17 +1417,17 @@
     "comments": 0,
     "views": 2,
     "caption": "Never go near the haunted lake after dark... Would you survive this white witch?"
-   },
-   {
-    "url": "https://www.instagram.com/reel/DgsHpKCCj_T/",
-    "at": "2026-12-08T13:33:06+0000",
-    "likes": 0,
-    "comments": 0,
-    "views": 0,
-    "caption": "Never board the last bus when the moon turns blood red... 🚍👻\nWould you survive t"
    }
   ],
   "horror/facebook": [
+   {
+    "url": "https://www.facebook.com/reel/1164353773244759/",
+    "at": "2026-12-14T06:19:28+0000",
+    "views": 0,
+    "likes": null,
+    "comments": null,
+    "caption": "Nobody noticed what her phone recorded until 2 AM... 🕯️\nRagini was definitely no"
+   },
    {
     "url": "https://www.facebook.com/reel/1543117107723750/",
     "at": "2026-12-13T16:33:46+0000",
@@ -1507,16 +1515,8 @@
     "likes": null,
     "comments": null,
     "caption": "Never go near the haunted lake after dark... Would you survive this white witch?"
-   },
-   {
-    "url": "https://www.facebook.com/reel/1529152169270713/",
-    "at": "2026-12-08T13:34:10+0000",
-    "views": 1,
-    "likes": null,
-    "comments": null,
-    "caption": "Never board the last bus when the moon turns blood red... 🚍👻\nWould you survive t"
    }
   ]
  },
- "updated": "2026-12-14T12:00:50+05:30"
+ "updated": "2026-12-14T12:10:21+05:30"
 }
