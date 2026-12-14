@@ -815,7 +815,7 @@
   "2026-12-14": {
    "aesthetic/instagram": {
     "followers": 2,
-    "posts": 48,
+    "posts": 49,
     "username": "bliss_nglow"
    },
    "aesthetic/facebook": {
@@ -857,9 +857,9 @@
  "latest": {
   "aesthetic/instagram": {
    "followers": 2,
-   "posts": 48,
+   "posts": 49,
    "username": "bliss_nglow",
-   "at": "2026-12-14T14:47:52+05:30",
+   "at": "2026-12-14T15:06:31+05:30",
    "ok": true
   },
   "aesthetic/youtube": {
@@ -868,14 +868,14 @@
    "videos": 0,
    "handle": "@blissnglowshorts",
    "title": "Bliss N Glow",
-   "at": "2026-12-14T14:47:56+05:30",
+   "at": "2026-12-14T15:06:34+05:30",
    "ok": true
   },
   "gta/instagram": {
    "followers": 7,
    "posts": 43,
    "username": "wanted_level_yts",
-   "at": "2026-12-14T14:47:59+05:30",
+   "at": "2026-12-14T15:06:37+05:30",
    "ok": true
   },
   "gta/youtube": {
@@ -884,7 +884,7 @@
    "videos": 0,
    "handle": "@wantedlevel-yts",
    "title": "Wanted Level",
-   "at": "2026-12-14T14:48:03+05:30",
+   "at": "2026-12-14T15:06:40+05:30",
    "ok": true
   },
   "horror/youtube": {
@@ -893,40 +893,48 @@
    "videos": 0,
    "handle": "@darrdiaries-yts",
    "title": "Darr Diaries",
-   "at": "2026-12-14T14:48:09+05:30",
+   "at": "2026-12-14T15:06:46+05:30",
    "ok": true
   },
   "aesthetic/facebook": {
    "followers": 0,
    "name": "Bliss N Glow",
    "url": "https://www.facebook.com/1363246033549819",
-   "at": "2026-12-14T14:47:56+05:30",
+   "at": "2026-12-14T15:06:34+05:30",
    "ok": true
   },
   "gta/facebook": {
    "followers": 0,
    "name": "Wanted Level",
    "url": "https://www.facebook.com/1381962041676039",
-   "at": "2026-12-14T14:48:02+05:30",
+   "at": "2026-12-14T15:06:40+05:30",
    "ok": true
   },
   "horror/instagram": {
    "followers": 2,
    "posts": 39,
    "username": "darrdiaries_yts",
-   "at": "2026-12-14T14:48:06+05:30",
+   "at": "2026-12-14T15:06:43+05:30",
    "ok": true
   },
   "horror/facebook": {
    "followers": 159,
    "name": "Darr Diaries",
    "url": "https://www.facebook.com/728218937273915",
-   "at": "2026-12-14T14:48:09+05:30",
+   "at": "2026-12-14T15:06:46+05:30",
    "ok": true
   }
  },
  "recent": {
   "aesthetic/instagram": [
+   {
+    "url": "https://www.instagram.com/reel/Dg7I6bKqBC-/",
+    "at": "2026-12-14T09:32:43+0000",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "caption": "POV: Romanticizing your morning coffee walk because you deserve soft moments ✨🤍\n"
+   },
    {
     "url": "https://www.instagram.com/reel/Dg60QuxxfeJ/",
     "at": "2026-12-14T06:32:19+0000",
@@ -1014,14 +1022,6 @@
     "comments": 0,
     "views": 15,
     "caption": "Building the ultimate self-care shelf one dreamy little detail at a time ✨🤍\n\nWha"
-   },
-   {
-    "url": "https://www.instagram.com/reel/Dgreallzb4t/",
-    "at": "2026-12-08T07:32:45+0000",
-    "likes": 0,
-    "comments": 0,
-    "views": 100,
-    "caption": "Channeling cozy winter layers and quiet confidence. ✨🤍\nWhat is your go-to color "
    }
   ],
   "aesthetic/youtube": [],
@@ -1031,7 +1031,7 @@
     "at": "2026-12-14T07:32:50+0000",
     "likes": 0,
     "comments": 0,
-    "views": 0,
+    "views": 1,
     "caption": "These marsh physics and foliage details are unreal. 🔥🌴\n\nHow much time are you sp"
    },
    {
@@ -1127,6 +1127,14 @@
   "horror/youtube": [],
   "aesthetic/facebook": [
    {
+    "url": "https://www.facebook.com/reel/1189319610322694/",
+    "at": "2026-12-14T09:33:29+0000",
+    "views": 0,
+    "likes": null,
+    "comments": null,
+    "caption": "POV: Romanticizing your morning coffee walk because you deserve soft moments ✨🤍\n"
+   },
+   {
     "url": "https://www.facebook.com/reel/1871328420846350/",
     "at": "2026-12-14T06:33:13+0000",
     "views": 1,
@@ -1213,21 +1221,13 @@
     "likes": null,
     "comments": null,
     "caption": "Building the ultimate self-care shelf one dreamy little detail at a time ✨🤍\n\nWha"
-   },
-   {
-    "url": "https://www.facebook.com/reel/1630780955474372/",
-    "at": "2026-12-08T07:33:27+0000",
-    "views": 0,
-    "likes": null,
-    "comments": null,
-    "caption": "Channeling cozy winter layers and quiet confidence. ✨🤍\nWhat is your go-to color "
    }
   ],
   "gta/facebook": [
    {
     "url": "https://www.facebook.com/reel/1483769569882583/",
     "at": "2026-12-14T07:33:39+0000",
-    "views": 0,
+    "views": 3,
     "likes": null,
     "comments": null,
     "caption": "These marsh physics and foliage details are unreal. 🔥🌴\n\nHow much time are you sp"
@@ -1518,5 +1518,5 @@
    }
   ]
  },
- "updated": "2026-12-14T14:48:09+05:30"
+ "updated": "2026-12-14T15:06:46+05:30"
 }
