@@ -9717,7 +9717,7 @@
      "shares": 0,
      "saved": 0,
      "views": 123,
-     "views_checked": "2026-12-14T12:47:38+05:30"
+     "views_checked": "2026-12-14T13:05:48+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -9731,7 +9731,7 @@
      "url": "https://www.facebook.com/reel/1543117107723750/",
      "story_id": "2078587796180937",
      "views": 0,
-     "views_checked": "2026-12-14T12:47:39+05:30"
+     "views_checked": "2026-12-14T13:05:50+05:30"
     }
    },
    "variant": {
@@ -10201,7 +10201,7 @@
      "shares": 0,
      "saved": 0,
      "views": 0,
-     "views_checked": "2026-12-14T12:47:36+05:30",
+     "views_checked": "2026-12-14T13:05:44+05:30",
      "dead": true,
      "dead_at": "2026-12-13T20:47:38+05:30"
     },
@@ -10217,7 +10217,7 @@
      "url": "https://www.facebook.com/reel/2237142666907338/",
      "story_id": "1515588817146280",
      "views": 0,
-     "views_checked": "2026-12-14T12:47:37+05:30"
+     "views_checked": "2026-12-14T13:05:46+05:30"
     }
    },
    "variant": {
@@ -10316,7 +10316,7 @@
      "shares": 0,
      "saved": 0,
      "views": 0,
-     "views_checked": "2026-12-14T12:47:38+05:30",
+     "views_checked": "2026-12-14T13:05:49+05:30",
      "dead": true,
      "dead_at": "2026-12-13T22:06:18+05:30"
     },
@@ -10332,7 +10332,7 @@
      "url": "https://www.facebook.com/reel/1034700169689152/",
      "story_id": "1933632341128705",
      "views": 0,
-     "views_checked": "2026-12-14T12:47:39+05:30"
+     "views_checked": "2026-12-14T13:05:50+05:30"
     }
    },
    "variant": {
@@ -10406,7 +10406,7 @@
      "url": "https://www.facebook.com/reel/1943318479987636/",
      "story_id": "30264216526548980",
      "views": 199,
-     "views_checked": "2026-12-14T12:47:36+05:30"
+     "views_checked": "2026-12-14T13:05:43+05:30"
     },
     "instagram": {
      "status": "posted",
@@ -10424,7 +10424,7 @@
      "shares": 0,
      "saved": 0,
      "views": 119,
-     "views_checked": "2026-12-14T12:47:34+05:30",
+     "views_checked": "2026-12-14T13:05:40+05:30",
      "dead": false,
      "dead_at": "2026-12-14T09:48:42+05:30"
     }
@@ -10506,7 +10506,7 @@
      "shares": 0,
      "saved": 0,
      "views": 98,
-     "views_checked": "2026-12-14T12:47:35+05:30",
+     "views_checked": "2026-12-14T13:05:41+05:30",
      "dead": false,
      "dead_at": "2026-12-14T10:28:46+05:30"
     },
@@ -10522,7 +10522,7 @@
      "url": "https://www.facebook.com/reel/2226532084740332/",
      "story_id": "1561010402535937",
      "views": 9,
-     "views_checked": "2026-12-14T12:47:36+05:30"
+     "views_checked": "2026-12-14T13:05:43+05:30"
     }
    },
    "variant": {
@@ -10601,7 +10601,7 @@
      "shares": 0,
      "saved": 0,
      "views": 120,
-     "views_checked": "2026-12-14T12:47:36+05:30",
+     "views_checked": "2026-12-14T13:05:45+05:30",
      "dead": false,
      "dead_at": "2026-12-14T11:17:24+05:30"
     },
@@ -10617,7 +10617,7 @@
      "url": "https://www.facebook.com/reel/1896349261387701/",
      "story_id": "2408809646537935",
      "views": 197,
-     "views_checked": "2026-12-14T12:47:37+05:30"
+     "views_checked": "2026-12-14T13:05:47+05:30"
     }
    },
    "variant": {
@@ -10698,7 +10698,7 @@
      "shares": 0,
      "saved": 0,
      "views": 0,
-     "views_checked": "2026-12-14T12:47:38+05:30",
+     "views_checked": "2026-12-14T13:05:49+05:30",
      "dead": true,
      "dead_at": "2026-12-14T10:29:40+05:30"
     },
@@ -10714,7 +10714,7 @@
      "url": "https://www.facebook.com/reel/1180157378315670/",
      "story_id": "2995523450841392",
      "views": 1,
-     "views_checked": "2026-12-14T12:47:39+05:30"
+     "views_checked": "2026-12-14T13:05:51+05:30"
     }
    },
    "variant": {
@@ -10791,7 +10791,9 @@
      "shares": 0,
      "saved": 0,
      "views": 0,
-     "views_checked": "2026-12-14T12:47:37+05:30"
+     "views_checked": "2026-12-14T13:05:45+05:30",
+     "dead": true,
+     "dead_at": "2026-12-14T13:05:45+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -10805,7 +10807,7 @@
      "url": "https://www.facebook.com/reel/2201113961281587/",
      "story_id": "1472388041131624",
      "views": 0,
-     "views_checked": "2026-12-14T12:47:37+05:30"
+     "views_checked": "2026-12-14T13:05:47+05:30"
     }
    },
    "variant": {
@@ -10884,7 +10886,7 @@
      "shares": 0,
      "saved": 0,
      "views": 159,
-     "views_checked": "2026-12-14T12:47:35+05:30"
+     "views_checked": "2026-12-14T13:05:42+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -10898,7 +10900,7 @@
      "url": "https://www.facebook.com/reel/2266215740986056/",
      "story_id": "2225536935504391",
      "views": 0,
-     "views_checked": "2026-12-14T12:47:36+05:30"
+     "views_checked": "2026-12-14T13:05:43+05:30"
     }
    },
    "variant": {
@@ -11022,7 +11024,7 @@
      "shares": 0,
      "saved": 0,
      "views": 149,
-     "views_checked": "2026-12-14T12:47:37+05:30"
+     "views_checked": "2026-12-14T13:05:46+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -11036,7 +11038,7 @@
      "url": "https://www.facebook.com/reel/1857470552228123/",
      "story_id": "2628043361049982",
      "views": 221,
-     "views_checked": "2026-12-14T12:47:38+05:30"
+     "views_checked": "2026-12-14T13:05:47+05:30"
     }
    },
    "variant": {
@@ -11095,10 +11097,59 @@
     "v": 2
    },
    "duplicate_of": null,
-   "platforms": {},
+   "platforms": {
+    "instagram": {
+     "status": "posted",
+     "attempts": 0,
+     "updated": "2026-12-14T13:02:57+05:30",
+     "container_id": "17962730961259364",
+     "at": "2026-12-14T13:02:57+05:30",
+     "day": "2026-12-14",
+     "id": "17962569363017375",
+     "url": "https://www.instagram.com/reel/Dg67MHiz7xK/",
+     "story_id": "18077403221786687",
+     "reach": 0,
+     "watch_s": 0.0,
+     "skip": 0.0,
+     "shares": 0,
+     "saved": 0,
+     "views": 0,
+     "views_checked": "2026-12-14T13:05:46+05:30"
+    },
+    "facebook": {
+     "status": "posted",
+     "attempts": 0,
+     "updated": "2026-12-14T13:04:05+05:30",
+     "video_id": "1483769569882583",
+     "finished": true,
+     "at": "2026-12-14T13:04:05+05:30",
+     "day": "2026-12-14",
+     "id": "1483769569882583",
+     "url": "https://www.facebook.com/reel/1483769569882583/",
+     "story_id": "1696945618730745",
+     "views": 0,
+     "views_checked": "2026-12-14T13:05:48+05:30"
+    }
+   },
    "variant": {
     "style": "question",
-    "tags": 3
+    "tags": 3,
+    "hour": 13,
+    "trend": {
+     "tags": [
+      "gtavi",
+      "gamingreels"
+     ],
+     "style": false,
+     "hour": false,
+     "tag_count": false,
+     "research": "2026-12-13"
+    },
+    "edit": {
+     "max_s": 60.0,
+     "hook": "SURVIVING THE MANGROVE SWAMPS",
+     "trimmed": false
+    }
    },
    "prepared_at": "2026-12-13T20:06:04+05:30"
   },
@@ -11296,7 +11347,7 @@
      "url": "https://www.facebook.com/reel/1871328420846350/",
      "story_id": "1835283301052105",
      "views": 0,
-     "views_checked": "2026-12-14T12:47:36+05:30"
+     "views_checked": "2026-12-14T13:05:44+05:30"
     },
     "instagram": {
      "status": "posted",
@@ -11314,7 +11365,7 @@
      "shares": 0,
      "saved": 0,
      "views": 0,
-     "views_checked": "2026-12-14T12:47:35+05:30"
+     "views_checked": "2026-12-14T13:05:43+05:30"
     }
    },
    "variant": {
@@ -11390,7 +11441,7 @@
      "url": "https://www.facebook.com/reel/1164353773244759/",
      "story_id": "3248915958637065",
      "views": 0,
-     "views_checked": "2026-12-14T12:47:39+05:30"
+     "views_checked": "2026-12-14T13:05:51+05:30"
     },
     "instagram": {
      "status": "posted",
@@ -11408,7 +11459,7 @@
      "shares": 0,
      "saved": 0,
      "views": 0,
-     "views_checked": "2026-12-14T12:47:39+05:30"
+     "views_checked": "2026-12-14T13:05:50+05:30"
     }
    },
    "variant": {
@@ -11523,34 +11574,53 @@
     "tags": 5
    },
    "prepared_at": "2026-12-14T12:09:46+05:30"
+  },
+  "d704e8d8d7d6390aa9063b4089a364f1": {
+   "file_id": "1HagGWGAEBF809sOiP2wcfb_ZP2Zff_wf",
+   "name": "Assetsgalaxy (683).mp4",
+   "niche": "gta",
+   "first_seen": "2026-12-14T13:04:20+05:30",
+   "phash": [
+    3833756854556040213,
+    3833721448445337792,
+    3847267738340547033
+   ],
+   "caption": {
+    "ig_caption": "POV: You finally check Lucia's criminal profile in GTA 6 and realize she's built different 🔥\nAre you playing as Jason or Lucia first?\n.\n.\n#jasonandlucia #gta6 #gtavi",
+    "yt_title": "Checking Lucia's Criminal Rank in GTA 6 💀 #shorts",
+    "yt_description": "Taking a look at the character profile menu and phone details for Jason and Lucia in GTA 6 gameplay. Which character will you play as first?\n\n#gta6 #gtavi #luciagta6 #jasonandlucia #gta6gameplay",
+    "yt_tags": [
+     "gta6",
+     "gtavi",
+     "luciagta6",
+     "jasonandlucia",
+     "gta6gameplay",
+     "gta6reaction",
+     "grandtheftautovi",
+     "rockstargames",
+     "gamingshorts",
+     "vicecity",
+     "gta",
+     "gaming",
+     "gtaonline",
+     "shorts"
+    ],
+    "screen_hook": "CHECKING LUCIA STATS IN GTA 6",
+    "summary": "A streamer reacts to exploring the phone interface and checking Jason and Lucia's stats menu in GTA 6 gameplay.",
+    "best_start": 26.0,
+    "source": "gemini-video",
+    "v": 2
+   },
+   "duplicate_of": null,
+   "platforms": {},
+   "variant": {
+    "style": "relatable",
+    "tags": 3
+   },
+   "prepared_at": "2026-12-14T13:04:45+05:30"
   }
  },
  "runs": [
-  {
-   "type": "post",
-   "errors": 0,
-   "rows": [
-    [
-     "aesthetic",
-     "all",
-     "—",
-     "nothing due — next slot 1pm (today: 10am, 1pm)"
-    ],
-    [
-     "gta",
-     "all",
-     "—",
-     "nothing due — next slot 8pm (today: 8pm, 11pm)"
-    ],
-    [
-     "horror",
-     "all",
-     "—",
-     "nothing due — next slot 10pm (today: 10am, 10pm)"
-    ]
-   ],
-   "at": "2026-12-12T10:32:21+05:30"
-  },
   {
    "type": "post",
    "errors": 0,
@@ -16897,16 +16967,65 @@
     ]
    ],
    "at": "2026-12-14T12:47:10+05:30"
+  },
+  {
+   "type": "post",
+   "errors": 0,
+   "rows": [
+    [
+     "aesthetic",
+     "all",
+     "—",
+     "nothing due — next slot 3pm (today: 10am, 3pm)"
+    ],
+    [
+     "gta",
+     "instagram",
+     "neonclipping-live-ef97629e081840f6a46795a404fc39ef.mp4",
+     "✅ https://www.instagram.com/reel/Dg67MHiz7xK/"
+    ],
+    [
+     "gta",
+     "instagram story",
+     "neonclipping-live-ef97629e081840f6a46795a404fc39ef.mp4",
+     "✅ shared to Story"
+    ],
+    [
+     "gta",
+     "facebook",
+     "neonclipping-live-ef97629e081840f6a46795a404fc39ef.mp4",
+     "✅ https://www.facebook.com/reel/1483769569882583/"
+    ],
+    [
+     "gta",
+     "facebook story",
+     "neonclipping-live-ef97629e081840f6a46795a404fc39ef.mp4",
+     "✅ shared to Story"
+    ],
+    [
+     "gta",
+     "next",
+     "Assetsgalaxy (683).mp4",
+     "🧠 AI watched it — hook: CHECKING LUCIA STATS IN GTA 6"
+    ],
+    [
+     "horror",
+     "all",
+     "—",
+     "nothing due — next slot 10pm (today: 10am, 10pm)"
+    ]
+   ],
+   "at": "2026-12-14T13:04:55+05:30"
   }
  ],
  "stock": {
   "aesthetic": 1998,
-  "gta": 567,
+  "gta": 566,
   "horror": 825
  },
  "inventory": {
   "aesthetic": {
-   "at": "2026-12-14T12:47:15+05:30",
+   "at": "2026-12-14T13:05:03+05:30",
    "in_drive": 2041,
    "inbox": 1998,
    "posted_folder": 40,
@@ -16941,25 +17060,25 @@
    "due_now": false
   },
   "gta": {
-   "at": "2026-12-14T12:47:16+05:30",
+   "at": "2026-12-14T13:05:06+05:30",
    "in_drive": 617,
-   "inbox": 576,
-   "posted_folder": 41,
+   "inbox": 575,
+   "posted_folder": 42,
    "duplicates": 9,
    "failed": 0,
-   "new": 567,
+   "new": 566,
    "left": {
-    "instagram": 567,
-    "facebook": 567
+    "instagram": 566,
+    "facebook": 566
    },
    "posted": {
-    "instagram": 41,
-    "facebook": 41,
+    "instagram": 42,
+    "facebook": 42,
     "youtube": 0
    },
    "posted_today": {
-    "instagram": 0,
-    "facebook": 0,
+    "instagram": 1,
+    "facebook": 1,
     "youtube": 0
    },
    "per_day": 2,
@@ -16972,11 +17091,11 @@
     13,
     20
    ],
-   "next_hour": 13,
+   "next_hour": 20,
    "due_now": false
   },
   "horror": {
-   "at": "2026-12-14T12:47:18+05:30",
+   "at": "2026-12-14T13:05:10+05:30",
    "in_drive": 866,
    "inbox": 826,
    "posted_folder": 39,
