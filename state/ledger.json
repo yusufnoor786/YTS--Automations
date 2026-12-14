@@ -9717,7 +9717,7 @@
      "shares": 0,
      "saved": 0,
      "views": 0,
-     "views_checked": "2026-12-14T10:53:51+05:30"
+     "views_checked": "2026-12-14T11:17:46+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -10200,7 +10200,7 @@
      "shares": 0,
      "saved": 0,
      "views": 0,
-     "views_checked": "2026-12-14T10:52:47+05:30",
+     "views_checked": "2026-12-14T11:17:19+05:30",
      "dead": true,
      "dead_at": "2026-12-13T20:47:38+05:30"
     },
@@ -10315,7 +10315,7 @@
      "shares": 0,
      "saved": 0,
      "views": 0,
-     "views_checked": "2026-12-14T10:53:53+05:30",
+     "views_checked": "2026-12-14T11:17:51+05:30",
      "dead": true,
      "dead_at": "2026-12-13T22:06:18+05:30"
     },
@@ -10331,7 +10331,7 @@
      "url": "https://www.facebook.com/reel/1034700169689152/",
      "story_id": "1933632341128705",
      "views": 0,
-     "views_checked": "2026-12-14T10:53:55+05:30"
+     "views_checked": "2026-12-14T11:17:59+05:30"
     }
    },
    "variant": {
@@ -10423,7 +10423,7 @@
      "shares": 0,
      "saved": 0,
      "views": 0,
-     "views_checked": "2026-12-14T10:52:24+05:30",
+     "views_checked": "2026-12-14T11:16:57+05:30",
      "dead": true,
      "dead_at": "2026-12-14T09:48:42+05:30"
     }
@@ -10505,7 +10505,7 @@
      "shares": 0,
      "saved": 0,
      "views": 0,
-     "views_checked": "2026-12-14T10:52:29+05:30",
+     "views_checked": "2026-12-14T11:17:03+05:30",
      "dead": true,
      "dead_at": "2026-12-14T10:28:46+05:30"
     },
@@ -10521,7 +10521,7 @@
      "url": "https://www.facebook.com/reel/2226532084740332/",
      "story_id": "1561010402535937",
      "views": 9,
-     "views_checked": "2026-12-14T10:52:39+05:30"
+     "views_checked": "2026-12-14T11:17:11+05:30"
     }
    },
    "variant": {
@@ -10594,14 +10594,15 @@
      "id": "18119097446176641",
      "url": "https://www.instagram.com/reel/Dg22epch0vz/",
      "story_id": "18123051338000110",
-     "reach": 104,
-     "watch_s": 0.0,
+     "reach": 0,
+     "watch_s": 9.0,
      "skip": 0.0,
      "shares": 0,
      "saved": 0,
      "views": 0,
-     "views_checked": "2026-12-14T10:52:47+05:30",
-     "dead": false
+     "views_checked": "2026-12-14T11:17:24+05:30",
+     "dead": true,
+     "dead_at": "2026-12-14T11:17:24+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -10696,7 +10697,7 @@
      "shares": 0,
      "saved": 0,
      "views": 0,
-     "views_checked": "2026-12-14T10:53:53+05:30",
+     "views_checked": "2026-12-14T11:17:57+05:30",
      "dead": true,
      "dead_at": "2026-12-14T10:29:40+05:30"
     },
@@ -10712,7 +10713,7 @@
      "url": "https://www.facebook.com/reel/1180157378315670/",
      "story_id": "2995523450841392",
      "views": 1,
-     "views_checked": "2026-12-14T10:53:55+05:30"
+     "views_checked": "2026-12-14T11:17:59+05:30"
     }
    },
    "variant": {
@@ -10789,7 +10790,7 @@
      "shares": 0,
      "saved": 0,
      "views": 0,
-     "views_checked": "2026-12-14T10:52:53+05:30"
+     "views_checked": "2026-12-14T11:17:29+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -10882,7 +10883,7 @@
      "shares": 0,
      "saved": 0,
      "views": 0,
-     "views_checked": "2026-12-14T10:52:34+05:30"
+     "views_checked": "2026-12-14T11:17:08+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -11020,7 +11021,7 @@
      "shares": 0,
      "saved": 0,
      "views": 0,
-     "views_checked": "2026-12-14T10:52:58+05:30"
+     "views_checked": "2026-12-14T11:17:34+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -11034,7 +11035,7 @@
      "url": "https://www.facebook.com/reel/1857470552228123/",
      "story_id": "2628043361049982",
      "views": 220,
-     "views_checked": "2026-12-14T10:53:46+05:30"
+     "views_checked": "2026-12-14T11:17:41+05:30"
     }
    },
    "variant": {
@@ -11141,16 +11142,16 @@
    "platforms": {
     "instagram": {
      "status": "failed",
-     "attempts": 1,
-     "updated": "2026-12-14T10:41:06+05:30",
+     "attempts": 2,
+     "updated": "2026-12-14T11:09:45+05:30",
      "container_id": "17872010652696997",
      "error": "Meta 500"
     },
     "facebook": {
      "status": "publishing",
      "attempts": 0,
-     "updated": "2026-12-14T10:41:13+05:30",
-     "video_id": "1184557977271231"
+     "updated": "2026-12-14T11:09:48+05:30",
+     "video_id": "1879414953088982"
     }
    },
    "variant": {
@@ -11213,14 +11214,14 @@
    "platforms": {
     "instagram": {
      "status": "failed",
-     "attempts": 2,
+     "attempts": 3,
      "error": "Meta 500",
-     "updated": "2026-12-14T10:32:46+05:30"
+     "updated": "2026-12-14T11:02:29+05:30"
     },
     "facebook": {
-     "status": "publishing",
+     "status": null,
      "attempts": 0,
-     "updated": "2026-12-14T10:32:54+05:30",
+     "updated": "2026-12-14T11:02:30+05:30",
      "video_id": "1511168107534745"
     }
    },
@@ -11242,34 +11243,77 @@
     }
    },
    "prepared_at": "2026-12-13T23:04:42+05:30"
+  },
+  "10db248441c745599787409c7eca1c69": {
+   "file_id": "1vgDLlwaD48ZLY0tu26Tzr376XvXYd2pr",
+   "name": "LELEMI~2.MP4",
+   "niche": "aesthetic",
+   "first_seen": "2026-12-14T11:02:33+05:30",
+   "phash": [
+    7687193518749252154,
+    3582440759430593948,
+    7687193518749252154
+   ],
+   "caption": {
+    "ig_caption": "POV: you promised you were only having one drink 🍊✨\nTag the friend who needs this right now 🤍\n.\n.\n#relatable #softlife #aestheticreels",
+    "yt_title": "When you say you're only having one drink 🍊✨ #shorts",
+    "yt_description": "Just a small afternoon spritz for the soft life. Who would you share this with?\n\n#aperolspritz #giantdrink #relatablereels #softlife #thatgirlaesthetic",
+    "yt_tags": [
+     "aperolspritz",
+     "giantdrink",
+     "relatablereels",
+     "softlife",
+     "thatgirlaesthetic",
+     "aestheticshorts",
+     "summerdrinks",
+     "girlsdayout",
+     "funnyrelatable",
+     "cafeaesthetic",
+     "aesthetic",
+     "thatgirl",
+     "glowup",
+     "aestheticvibes",
+     "reels"
+    ],
+    "screen_hook": "ORDERING JUST ONE DRINK",
+    "summary": "A girl sips an Aperol Spritz with a straw from a comically oversized cocktail glass at an outdoor cafe.",
+    "best_start": 0.0,
+    "source": "gemini-video",
+    "v": 2
+   },
+   "duplicate_of": null,
+   "platforms": {
+    "facebook": {
+     "status": "publishing",
+     "attempts": 0,
+     "updated": "2026-12-14T11:03:38+05:30",
+     "video_id": "1204338255589292"
+    }
+   },
+   "variant": {
+    "style": "relatable",
+    "tags": 3,
+    "hour": 11,
+    "trend": {
+     "tags": [
+      "relatable",
+      "aestheticreels"
+     ],
+     "style": false,
+     "hour": false,
+     "tag_count": false,
+     "research": "2026-12-13"
+    },
+    "edit": {
+     "max_s": 12.0,
+     "hook": "ORDERING JUST ONE DRINK",
+     "trimmed": false
+    }
+   },
+   "prepared_at": "2026-12-14T11:03:29+05:30"
   }
  },
  "runs": [
-  {
-   "type": "post",
-   "errors": 0,
-   "rows": [
-    [
-     "aesthetic",
-     "all",
-     "—",
-     "nothing due — next slot 10am (today: 10am, 1pm)"
-    ],
-    [
-     "gta",
-     "all",
-     "—",
-     "nothing due — next slot 8pm (today: 8pm, 11pm)"
-    ],
-    [
-     "horror",
-     "all",
-     "—",
-     "nothing due — next slot 10am (today: 10am, 10pm)"
-    ]
-   ],
-   "at": "2026-12-12T08:47:12+05:30"
-  },
   {
    "type": "post",
    "errors": 0,
@@ -16574,25 +16618,62 @@
     ]
    ],
    "at": "2026-12-14T10:48:33+05:30"
+  },
+  {
+   "type": "post",
+   "errors": 4,
+   "rows": [
+    [
+     "aesthetic",
+     "instagram",
+     "NIE455~1.MP4",
+     "failed (3/3): Meta 500"
+    ],
+    [
+     "aesthetic",
+     "facebook",
+     "—",
+     "❌ FBError: video upload to Facebook failed: ? "
+    ],
+    [
+     "gta",
+     "all",
+     "—",
+     "nothing due — next slot 1pm (today: 1pm, 8pm)"
+    ],
+    [
+     "horror",
+     "instagram",
+     "116.mp4",
+     "failed (2/3): Meta 500"
+    ],
+    [
+     "horror",
+     "facebook",
+     "—",
+     "❌ FBError: video upload to Facebook failed: ? "
+    ]
+   ],
+   "at": "2026-12-14T11:15:03+05:30"
   }
  ],
  "stock": {
-  "aesthetic": 2000,
+  "aesthetic": 1999,
   "gta": 567,
   "horror": 827
  },
  "inventory": {
   "aesthetic": {
-   "at": "2026-12-14T10:48:41+05:30",
+   "at": "2026-12-14T11:15:07+05:30",
    "in_drive": 2041,
-   "inbox": 2000,
+   "inbox": 1999,
    "posted_folder": 39,
    "duplicates": 0,
-   "failed": 2,
-   "new": 2000,
+   "failed": 3,
+   "new": 1999,
    "left": {
-    "instagram": 2000,
-    "facebook": 2000
+    "instagram": 1999,
+    "facebook": 1999
    },
    "posted": {
     "instagram": 39,
@@ -16609,7 +16690,7 @@
     "instagram",
     "facebook"
    ],
-   "days_left": 1000,
+   "days_left": 999,
    "plan_today": [
     10,
     15
@@ -16618,7 +16699,7 @@
    "due_now": true
   },
   "gta": {
-   "at": "2026-12-14T10:48:44+05:30",
+   "at": "2026-12-14T11:15:09+05:30",
    "in_drive": 617,
    "inbox": 576,
    "posted_folder": 41,
@@ -16653,7 +16734,7 @@
    "due_now": false
   },
   "horror": {
-   "at": "2026-12-14T10:48:48+05:30",
+   "at": "2026-12-14T11:15:11+05:30",
    "in_drive": 866,
    "inbox": 828,
    "posted_folder": 38,
