@@ -217,3 +217,69 @@ Details: [TRENDS.md](TRENDS.md)
 ### 2026-12-13 — niche research
 aesthetic: Short 10-to-15 second clips featuring romanticized daily micro-moments, soft self-care, and gentle aesthetic crafts are driving peak viralit; gta: Ultra-short interactive 'choose correct' scenarios featuring Jason and Lucia alongside leaked Vice City character styles are pulling tens of; horror: Audiences are heavily engaging with fast-paced Hindi paranormal narratives featuring relatable settings turned eerie, such as empty rooms or Applied automatically: aesthetic: hashtag pool updated → #aestheticreels #thatgirl #softlife #glowup #slowliving #cozyhome; aesthetic: new 'trend' caption style → Soft Solace: Craft a tender, one-sentence relatable affirmation or cozy thought accompanied by two gentle emojis ; gta: hashtag pool updated → #gta6 #gtavi #vicecity #gamingreels #jasonandlucia #grandtheftauto6; gta: new 'trend' caption style → Vice Hype: Open with an adrenaline-fueled Vice City hook using raw gamer slang, showcase a rapid 5-star moment,; horror: hashtag pool updated → #bhoot #darr #hindihorror #khaufnaakhaadsa #scarystories #bhootwala; horror: new 'trend' caption style → Khauf Cliffhanger: Open with an eerie everyday Hinglish hook, escalate the dread within 20 seconds, and end abruptly by
 Details: [TRENDS.md](TRENDS.md)
+
+## Week ending 2026-12-15 (automatic)
+
+| account | followers now | change (7d) |
+|---|---|---|
+| aesthetic/facebook | 0 | +0 |
+| aesthetic/instagram | 2 | +0 |
+| aesthetic/youtube | 1 | +0 |
+| gta/facebook | 0 | +0 |
+| gta/instagram | 7 | +0 |
+| gta/youtube | 0 | +0 |
+| horror/facebook | 159 | +0 |
+| horror/instagram | 2 | +0 |
+| horror/youtube | 2 | +0 |
+
+| account | posts (7d) | avg views | best post views |
+|---|---|---|---|
+| aesthetic/facebook | 16 | 37 | 205 |
+| aesthetic/instagram | 16 | 75 | 163 |
+| gta/facebook | 16 | 117 | 267 |
+| gta/instagram | 16 | 85 | 159 |
+| horror/facebook | 16 | 11 | 156 |
+| horror/instagram | 16 | 37 | 184 |
+
+**What's working (Growth Lab):**
+- aesthetic: hour: 11pm, tags: 3 hashtags, style: story
+- gta: tags: 3 hashtags, style: relatable, hour: 8pm
+- horror: tags: 5 hashtags, style: question, hour: 10pm
+
+**Changes the bot made this week:**
+- 2026-12-09: [auto from research] aesthetic: hashtag pool updated → #aestheticreels #thatgirl #softlife #glowup #cozyvibes #selfcare
+- 2026-12-09: [auto from research] aesthetic: new 'trend' caption style → Nostalgic Affirmation: Write a 1-line tender affirmation or nostalgic reflection that invites quiet agreement, finished wit
+- 2026-12-09: [auto from research] gta: hashtag pool updated → #gta6 #gtavi #vicecity #gtaonline #gamingreels #rockstargames
+- 2026-12-09: [auto from research] gta: new 'trend' caption style → Adrenaline Bait: Open with an explosive leak or high-stakes dilemma using punchy gamer slang, and immediately challen
+- 2026-12-09: [auto from research] horror: hashtag pool updated → #bhoot #darr #hindihorror #bhutiya #scarystories #horrorstories
+- 2026-12-09: [auto from research] horror: new 'trend' caption style → Khaufnaak Hook: Open with an innocent everyday scenario turned terrifying, cut to black at the ultimate jump-scare m
+- 2026-12-09: [auto from research] aesthetic: started testing posting at 11pm (top niche posts go out then)
+- 2026-12-09: [auto from research] aesthetic: hashtag pool updated → #aestheticreels #thatgirl #softlife #cozyvibes #glowup #selfcare
+- 2026-12-09: [auto from research] aesthetic: new 'trend' caption style → Quiet Romanticism: Write a single tender, relatable sentence romanticizing a peaceful everyday comfort using gentle emo
+- 2026-12-09: [auto from research] gta: started testing posting at 11pm (top niche posts go out then)
+- 2026-12-09: [auto from research] gta: hashtag pool updated → #gta6 #gtavi #vicecity #rockstargames #gamingreels #gta6gameplay
+- 2026-12-09: [auto from research] gta: new 'trend' caption style → Adrenaline Bait: Hit viewers with a high-stakes gameplay claim in line one, use raw gamer slang, and force immediate 
+- 2026-12-09: [auto from research] horror: hashtag pool updated → #bhoot #darr #hindihorror #paranormal #scarystories #horrorstories
+- 2026-12-09: [auto from research] horror: new 'trend' caption style → Suspense Cliffhanger: Open with an eerie one-line true incident hook in Hinglish, cut abruptly at the scariest twist, and 
+- 2026-12-10: aesthetic: best style is now **story** (score +0.74, 6 posts) — was question
+- 2026-12-10: horror: best style is now **relatable** (score +1.24, 4 posts) — was question
+- 2026-12-12: horror: best hour is now **10pm** (score +1.95, 4 posts) — was 10am
+- 2026-12-13: [auto from research] aesthetic: hashtag pool updated → #aestheticreels #thatgirl #softlife #glowup #slowliving #cozyhome
+- 2026-12-13: [auto from research] aesthetic: new 'trend' caption style → Soft Solace: Craft a tender, one-sentence relatable affirmation or cozy thought accompanied by two gentle emojis 
+- 2026-12-13: [auto from research] gta: hashtag pool updated → #gta6 #gtavi #vicecity #gamingreels #jasonandlucia #grandtheftauto6
+- 2026-12-13: [auto from research] gta: new 'trend' caption style → Vice Hype: Open with an adrenaline-fueled Vice City hook using raw gamer slang, showcase a rapid 5-star moment,
+- 2026-12-13: [auto from research] horror: hashtag pool updated → #bhoot #darr #hindihorror #khaufnaakhaadsa #scarystories #bhootwala
+- 2026-12-13: [auto from research] horror: new 'trend' caption style → Khauf Cliffhanger: Open with an eerie everyday Hinglish hook, escalate the dread within 20 seconds, and end abruptly by
+- 2026-12-13: horror: best hour is now **10am** (score +2.08, 8 posts) — was 10pm
+- 2026-12-13: horror: best tags is now **5 hashtags** (score +1.00, 12 posts) — was 10 hashtags
+- 2026-12-13: aesthetic: best style is now **relatable** (score +0.71, 8 posts) — was story
+- 2026-12-13: aesthetic: best style is now **story** (score +0.72, 10 posts) — was relatable
+- 2026-12-14: aesthetic: best hour is now **11pm** (score +1.34, 6 posts) — was 10am
+- 2026-12-14: aesthetic: best style is now **relatable** (score +0.71, 8 posts) — was story
+- 2026-12-14: horror: best hour is now **10pm** (score +1.95, 4 posts) — was 10am
+- 2026-12-14: horror: best style is now **question** (score +1.19, 20 posts) — was relatable
+- 2026-12-14: aesthetic: best style is now **story** (score +0.92, 14 posts) — was relatable
+- 2026-12-14: gta: best hour is now **1pm** (score +2.87, 8 posts) — was 8pm
+- 2026-12-14: horror: best hour is now **10am** (score +1.70, 10 posts) — was 10pm
+- 2026-12-15: gta: best hour is now **8pm** (score +2.42, 6 posts) — was 1pm
+- 2026-12-15: horror: best hour is now **10pm** (score +1.32, 8 posts) — was 10am

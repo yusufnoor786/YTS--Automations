@@ -856,7 +856,7 @@
   "2026-12-15": {
    "aesthetic/instagram": {
     "followers": 2,
-    "posts": 50,
+    "posts": 51,
     "username": "bliss_nglow"
    },
    "aesthetic/facebook": {
@@ -898,9 +898,9 @@
  "latest": {
   "aesthetic/instagram": {
    "followers": 2,
-   "posts": 50,
+   "posts": 51,
    "username": "bliss_nglow",
-   "at": "2026-12-15T22:47:44+05:30",
+   "at": "2026-12-15T23:05:16+05:30",
    "ok": true
   },
   "aesthetic/youtube": {
@@ -909,14 +909,14 @@
    "videos": 0,
    "handle": "@blissnglowshorts",
    "title": "Bliss N Glow",
-   "at": "2026-12-15T22:47:48+05:30",
+   "at": "2026-12-15T23:05:18+05:30",
    "ok": true
   },
   "gta/instagram": {
    "followers": 7,
    "posts": 46,
    "username": "wanted_level_yts",
-   "at": "2026-12-15T22:47:52+05:30",
+   "at": "2026-12-15T23:05:21+05:30",
    "ok": true
   },
   "gta/youtube": {
@@ -925,7 +925,7 @@
    "videos": 0,
    "handle": "@wantedlevel-yts",
    "title": "Wanted Level",
-   "at": "2026-12-15T22:47:55+05:30",
+   "at": "2026-12-15T23:05:23+05:30",
    "ok": true
   },
   "horror/youtube": {
@@ -934,40 +934,48 @@
    "videos": 0,
    "handle": "@darrdiaries-yts",
    "title": "Darr Diaries",
-   "at": "2026-12-15T22:48:03+05:30",
+   "at": "2026-12-15T23:05:28+05:30",
    "ok": true
   },
   "aesthetic/facebook": {
    "followers": 0,
    "name": "Bliss N Glow",
    "url": "https://www.facebook.com/1363246033549819",
-   "at": "2026-12-15T22:47:47+05:30",
+   "at": "2026-12-15T23:05:18+05:30",
    "ok": true
   },
   "gta/facebook": {
    "followers": 0,
    "name": "Wanted Level",
    "url": "https://www.facebook.com/1381962041676039",
-   "at": "2026-12-15T22:47:55+05:30",
+   "at": "2026-12-15T23:05:23+05:30",
    "ok": true
   },
   "horror/instagram": {
    "followers": 2,
    "posts": 42,
    "username": "darrdiaries_yts",
-   "at": "2026-12-15T22:47:59+05:30",
+   "at": "2026-12-15T23:05:25+05:30",
    "ok": true
   },
   "horror/facebook": {
    "followers": 159,
    "name": "Darr Diaries",
    "url": "https://www.facebook.com/728218937273915",
-   "at": "2026-12-15T22:48:03+05:30",
+   "at": "2026-12-15T23:05:27+05:30",
    "ok": true
   }
  },
  "recent": {
   "aesthetic/instagram": [
+   {
+    "url": "https://www.instagram.com/reel/Dg-knh6s1v7/",
+    "at": "2026-12-15T17:32:26+0000",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "caption": "I put on my headphones and the world just softens ✨\nWhat song is on repeat for y"
+   },
    {
     "url": "https://www.instagram.com/reel/Dg9ZImiTacx/",
     "at": "2026-12-15T06:33:00+0000",
@@ -1055,14 +1063,6 @@
     "comments": 0,
     "views": 112,
     "caption": "Slow mornings and oversized blazers. ✨🤍\n\nWhat is your go-to jacket for fall?\n.\n."
-   },
-   {
-    "url": "https://www.instagram.com/reel/DgueqLQAn9Y/",
-    "at": "2026-12-09T11:32:47+0000",
-    "likes": 0,
-    "comments": 0,
-    "views": 104,
-    "caption": "Romanticizing every little city coffee run. ✨☕\nWhat is your current go-to coffee"
    }
   ],
   "aesthetic/youtube": [],
@@ -1168,6 +1168,14 @@
   "horror/youtube": [],
   "aesthetic/facebook": [
    {
+    "url": "https://www.facebook.com/reel/4599285013672187/",
+    "at": "2026-12-15T17:33:07+0000",
+    "views": 0,
+    "likes": null,
+    "comments": null,
+    "caption": "I put on my headphones and the world just softens ✨\nWhat song is on repeat for y"
+   },
+   {
     "url": "https://www.facebook.com/reel/1488106523431866/",
     "at": "2026-12-15T06:33:44+0000",
     "views": 19,
@@ -1254,14 +1262,6 @@
     "likes": null,
     "comments": null,
     "caption": "Slow mornings and oversized blazers. ✨🤍\n\nWhat is your go-to jacket for fall?\n.\n."
-   },
-   {
-    "url": "https://www.facebook.com/reel/1204225311955052/",
-    "at": "2026-12-09T11:33:51+0000",
-    "views": 0,
-    "likes": null,
-    "comments": null,
-    "caption": "Romanticizing every little city coffee run. ✨☕\nWhat is your current go-to coffee"
    }
   ],
   "gta/facebook": [
@@ -1368,7 +1368,7 @@
     "at": "2026-12-15T16:32:52+0000",
     "likes": 0,
     "comments": 0,
-    "views": 35,
+    "views": 47,
     "caption": "I kept watching after the power cut out, not knowing the screen was watching me "
    },
    {
@@ -1559,5 +1559,5 @@
    }
   ]
  },
- "updated": "2026-12-15T22:48:03+05:30"
+ "updated": "2026-12-15T23:05:28+05:30"
 }
