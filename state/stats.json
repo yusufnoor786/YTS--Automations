@@ -869,7 +869,7 @@
    },
    "gta/instagram": {
     "followers": 7,
-    "posts": 44,
+    "posts": 45,
     "username": "wanted_level_yts"
    },
    "gta/facebook": {
@@ -900,7 +900,7 @@
    "followers": 2,
    "posts": 49,
    "username": "bliss_nglow",
-   "at": "2026-12-15T08:08:23+05:30",
+   "at": "2026-12-15T08:18:52+05:30",
    "ok": true
   },
   "aesthetic/youtube": {
@@ -909,14 +909,14 @@
    "videos": 0,
    "handle": "@blissnglowshorts",
    "title": "Bliss N Glow",
-   "at": "2026-12-15T08:08:27+05:30",
+   "at": "2026-12-15T08:18:56+05:30",
    "ok": true
   },
   "gta/instagram": {
    "followers": 7,
-   "posts": 44,
+   "posts": 45,
    "username": "wanted_level_yts",
-   "at": "2026-12-15T08:08:31+05:30",
+   "at": "2026-12-15T08:19:01+05:30",
    "ok": true
   },
   "gta/youtube": {
@@ -925,7 +925,7 @@
    "videos": 0,
    "handle": "@wantedlevel-yts",
    "title": "Wanted Level",
-   "at": "2026-12-15T08:08:36+05:30",
+   "at": "2026-12-15T08:19:05+05:30",
    "ok": true
   },
   "horror/youtube": {
@@ -934,35 +934,35 @@
    "videos": 0,
    "handle": "@darrdiaries-yts",
    "title": "Darr Diaries",
-   "at": "2026-12-15T08:08:45+05:30",
+   "at": "2026-12-15T08:19:13+05:30",
    "ok": true
   },
   "aesthetic/facebook": {
    "followers": 0,
    "name": "Bliss N Glow",
    "url": "https://www.facebook.com/1363246033549819",
-   "at": "2026-12-15T08:08:27+05:30",
+   "at": "2026-12-15T08:18:56+05:30",
    "ok": true
   },
   "gta/facebook": {
    "followers": 0,
    "name": "Wanted Level",
    "url": "https://www.facebook.com/1381962041676039",
-   "at": "2026-12-15T08:08:36+05:30",
+   "at": "2026-12-15T08:19:05+05:30",
    "ok": true
   },
   "horror/instagram": {
    "followers": 2,
    "posts": 40,
    "username": "darrdiaries_yts",
-   "at": "2026-12-15T08:08:40+05:30",
+   "at": "2026-12-15T08:19:09+05:30",
    "ok": true
   },
   "horror/facebook": {
    "followers": 159,
    "name": "Darr Diaries",
    "url": "https://www.facebook.com/728218937273915",
-   "at": "2026-12-15T08:08:44+05:30",
+   "at": "2026-12-15T08:19:13+05:30",
    "ok": true
   }
  },
@@ -1068,6 +1068,14 @@
   "aesthetic/youtube": [],
   "gta/instagram": [
    {
+    "url": "https://www.instagram.com/reel/Dg89846ggMj/",
+    "at": "2026-12-15T02:47:04+0000",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "caption": "POV: Your getaway driver takes the heist way too seriously 💀\nBro really pulled a"
+   },
+   {
     "url": "https://www.instagram.com/reel/Dg7rTzzgTgo/",
     "at": "2026-12-14T14:33:20+0000",
     "likes": 0,
@@ -1154,14 +1162,6 @@
     "comments": 0,
     "views": 148,
     "caption": "POV: That one friend trying to flex VIP with zero followers 💀\nJimmy really thoug"
-   },
-   {
-    "url": "https://www.instagram.com/reel/DguDO-aSpLG/",
-    "at": "2026-12-09T07:33:02+0000",
-    "likes": 1,
-    "comments": 0,
-    "views": 129,
-    "caption": "Saying goodbye to GTA 5 feels unreal after all these years. Would you survive th"
    }
   ],
   "gta/youtube": [],
@@ -1559,5 +1559,5 @@
    }
   ]
  },
- "updated": "2026-12-15T08:08:45+05:30"
+ "updated": "2026-12-15T08:19:13+05:30"
 }
