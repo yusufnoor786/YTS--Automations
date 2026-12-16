@@ -910,7 +910,7 @@
    },
    "gta/instagram": {
     "followers": 7,
-    "posts": 46,
+    "posts": 47,
     "username": "wanted_level_yts"
    },
    "gta/facebook": {
@@ -941,7 +941,7 @@
    "followers": 2,
    "posts": 51,
    "username": "bliss_nglow",
-   "at": "2026-12-16T18:47:47+05:30",
+   "at": "2026-12-16T19:10:16+05:30",
    "ok": true
   },
   "aesthetic/youtube": {
@@ -950,14 +950,14 @@
    "videos": 0,
    "handle": "@blissnglowshorts",
    "title": "Bliss N Glow",
-   "at": "2026-12-16T18:47:50+05:30",
+   "at": "2026-12-16T19:10:19+05:30",
    "ok": true
   },
   "gta/instagram": {
    "followers": 7,
-   "posts": 46,
+   "posts": 47,
    "username": "wanted_level_yts",
-   "at": "2026-12-16T18:47:53+05:30",
+   "at": "2026-12-16T19:10:23+05:30",
    "ok": true
   },
   "gta/youtube": {
@@ -966,7 +966,7 @@
    "videos": 0,
    "handle": "@wantedlevel-yts",
    "title": "Wanted Level",
-   "at": "2026-12-16T18:47:55+05:30",
+   "at": "2026-12-16T19:10:26+05:30",
    "ok": true
   },
   "horror/youtube": {
@@ -975,35 +975,35 @@
    "videos": 0,
    "handle": "@darrdiaries-yts",
    "title": "Darr Diaries",
-   "at": "2026-12-16T18:48:00+05:30",
+   "at": "2026-12-16T19:10:32+05:30",
    "ok": true
   },
   "aesthetic/facebook": {
    "followers": 0,
    "name": "Bliss N Glow",
    "url": "https://www.facebook.com/1363246033549819",
-   "at": "2026-12-16T18:47:50+05:30",
+   "at": "2026-12-16T19:10:19+05:30",
    "ok": true
   },
   "gta/facebook": {
    "followers": 0,
    "name": "Wanted Level",
    "url": "https://www.facebook.com/1381962041676039",
-   "at": "2026-12-16T18:47:55+05:30",
+   "at": "2026-12-16T19:10:26+05:30",
    "ok": true
   },
   "horror/instagram": {
    "followers": 2,
    "posts": 43,
    "username": "darrdiaries_yts",
-   "at": "2026-12-16T18:47:58+05:30",
+   "at": "2026-12-16T19:10:29+05:30",
    "ok": true
   },
   "horror/facebook": {
    "followers": 159,
    "name": "Darr Diaries",
    "url": "https://www.facebook.com/728218937273915",
-   "at": "2026-12-16T18:48:00+05:30",
+   "at": "2026-12-16T19:10:32+05:30",
    "ok": true
   }
  },
@@ -1014,7 +1014,7 @@
     "at": "2026-12-15T17:32:26+0000",
     "likes": 1,
     "comments": 0,
-    "views": 22,
+    "views": 25,
     "caption": "I put on my headphones and the world just softens ✨\nWhat song is on repeat for y"
    },
    {
@@ -1109,6 +1109,14 @@
   "aesthetic/youtube": [],
   "gta/instagram": [
    {
+    "url": "https://www.instagram.com/reel/DhAuRcCsxJv/",
+    "at": "2026-12-16T13:35:33+0000",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "caption": "POV: You finally finish surviving Vice City missions and just want to relax. Wou"
+   },
+   {
     "url": "https://www.instagram.com/reel/Dg9iFbNh2un/",
     "at": "2026-12-15T07:51:21+0000",
     "likes": 0,
@@ -1195,14 +1203,6 @@
     "comments": 0,
     "views": 131,
     "caption": "POV: You thought the swamp was safe in GTA 6 🐊💀\nFlorida wildlife is really built"
-   },
-   {
-    "url": "https://www.instagram.com/reel/DgwJhcKscLy/",
-    "at": "2026-12-10T03:17:11+0000",
-    "likes": 0,
-    "comments": 0,
-    "views": 14,
-    "caption": "Went looking for a good time in Vice City and found pure chaos.\nWould you surviv"
    }
   ],
   "gta/youtube": [],
@@ -1307,6 +1307,14 @@
   ],
   "gta/facebook": [
    {
+    "url": "https://www.facebook.com/reel/1182076014267440/",
+    "at": "2026-12-16T13:37:33+0000",
+    "views": 0,
+    "likes": null,
+    "comments": null,
+    "caption": "POV: You finally finish surviving Vice City missions and just want to relax. Wou"
+   },
+   {
     "url": "https://www.facebook.com/reel/1050060071508761/",
     "at": "2026-12-15T07:37:40+0000",
     "views": 1,
@@ -1325,7 +1333,7 @@
    {
     "url": "https://www.facebook.com/reel/1853205072386728/",
     "at": "2026-12-14T14:34:26+0000",
-    "views": 260,
+    "views": 261,
     "likes": null,
     "comments": null,
     "caption": "POV: You finally check Lucia's criminal profile in GTA 6 and realize she's built"
@@ -1393,14 +1401,6 @@
     "likes": null,
     "comments": null,
     "caption": "POV: You thought the swamp was safe in GTA 6 🐊💀\nFlorida wildlife is really built"
-   },
-   {
-    "url": "https://www.facebook.com/reel/3082697655414216/",
-    "at": "2026-12-10T02:37:46+0000",
-    "views": 122,
-    "likes": null,
-    "comments": null,
-    "caption": "Went looking for a good time in Vice City and found pure chaos.\nWould you surviv"
    }
   ],
   "horror/instagram": [
@@ -1600,5 +1600,5 @@
    }
   ]
  },
- "updated": "2026-12-16T18:48:00+05:30"
+ "updated": "2026-12-16T19:10:32+05:30"
 }
