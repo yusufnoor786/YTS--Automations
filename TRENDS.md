@@ -9,35 +9,35 @@ What is getting views for other creators in each niche (last 7 days, India). The
 
 | top Shorts this week | channel | views/day | length |
 |---|---|---|---|
-| [Flower In A Hurricane – GTA 6 / lyrics / aesthetic / WhatsAp](https://youtube.com/shorts/9OU67B3ng5w) | ReactyShorts | 6,580,523 | 14s |
-| [Moments Jesus PROTECTION ✝️ #jesusprotects#faithshield#short](https://youtube.com/shorts/1rS2R93TI-c) | Zacarazy | 1,210,020 | 60s |
-| [😜 #trending #shorts #aesthetic](https://youtube.com/shorts/r3wEICFt5nc) | Aesthetic_aara | 1,123,606 | 14s |
-| [Money is made of paper..✨💸#aesthetic#fyp#edit#viral#trending](https://youtube.com/shorts/nR7FqYx28D0) | Remember my goal | 711,945 | 30s |
-| [Moments Jesus PROTECTION ✝️ #jesusprotects#faithshield#short](https://youtube.com/shorts/leq9tDOsMI8) | Zacarazy | 704,396 | 60s |
-| [Other’s School 😊 VS My School 💀 #aesthetic#shorts](https://youtube.com/shorts/LFm2ILV9fjE) | 𝗖𝗼𝘀𝘆𝗽𝗶𝗻𝗸𝘆🦄 | 678,201 | 43s |
+| [Moments Jesus PROTECTION ✝️ #jesusprotects#faithshield#short](https://youtube.com/shorts/1rS2R93TI-c) | Zacarazy | 1,026,541 | 60s |
+| [Other’s School 😊 VS My School 💀 #aesthetic#shorts](https://youtube.com/shorts/LFm2ILV9fjE) | 𝗖𝗼𝘀𝘆𝗽𝗶𝗻𝗸𝘆🦄 | 669,918 | 43s |
+| [Which bedroom brings you instant peace? #shorts #fypシ #nosta](https://youtube.com/shorts/-3eunGqboDQ) | le-vibes | 664,750 | 22s |
+| [Money is made of paper..✨💸#aesthetic#fyp#edit#viral#trending](https://youtube.com/shorts/nR7FqYx28D0) | Remember my goal | 664,221 | 30s |
+| [Moments Jesus PROTECTION ✝️ #jesusprotects#faithshield#short](https://youtube.com/shorts/leq9tDOsMI8) | Zacarazy | 661,438 | 60s |
+| [last one bro.. 😭🤙🏻☠️ #shorts #aesthetic #relatable #funny #f](https://youtube.com/shorts/HIK-9vub6zQ) | K-blooms_tq | 642,726 | 16s |
 
-**Hot YouTube hashtags:** #shorts #aesthetic #viral #trending #fyp #fypシ #shortsfeed #ytshorts #foryou #skincare
-**Typical length of top Shorts:** 19s
+**Hot YouTube hashtags:** #shorts #aesthetic #viral #trending #fyp #fypシ #edit #shortsfeed #foryou #glowup
+**Typical length of top Shorts:** 22s
 
 | Instagram hashtag | avg engagement (top posts) | reels share |
 |---|---|---|
-| #aestheticreels | 29,986 | 0% |
-| #thatgirl | 14,989 | 0% |
-| #glowup | 10,777 | 0% |
-| #aesthetic | 7,625 | 0% |
-| #softlife | 6,181 | 0% |
-| #selfcare | 2,260 | 0% |
+| #aestheticreels | 29,980 | 0% |
+| #thatgirl | 14,971 | 0% |
+| #glowup | 9,634 | 0% |
+| #softlife | 6,271 | 0% |
+| #selfcare | 2,585 | 0% |
+| #aesthetic | 1,826 | 0% |
 
-**Instagram — when top posts go out (IST):** 10pm, 2pm, 7pm, 11pm
+**Instagram — when top posts go out (IST):** 10pm, 2pm, 7pm, 6pm
 **Instagram — hashtags used by top posts:** about 5
-**Instagram — hashtags that appear with winners:** #explorepage #fyp #explore #selflove #viral #gewinnspiel #relatable #viralreels #slowliving #fypppppppppppppppppppppppppppppppppppppp
+**Instagram — hashtags that appear with winners:** #explorepage #fyp #explore #selflove #gewinnspiel #ootd #relatable #foryou #viral #viralreels
 
 **Instagram — opening lines of the most-liked posts:**
 - Back when life was simple and cartoons were everything — Oggy, Looney Tunes, Beyblade, Luc
 - Life is good (I ordered something online) 🥨🥞🤎🍂🎞️
-- ❤️‍🔥
 - I’ve been quiet about this part of my life, but I’m ready to share it.
 - ❤️✨😘
+- Hey, Avakins! 👋 Want to win 250 Crowns? 👑
 
 **Applied automatically this week:** extra posting hours tested: 2pm; extra hashtag count tested: 5; hashtag pool: #aestheticreels #thatgirl #softlife #slowliving #cozyhome #girlythings #glowup #selfcare
 
@@ -63,28 +63,28 @@ What is getting views for other creators in each niche (last 7 days, India). The
 
 | top Shorts this week | channel | views/day | length |
 |---|---|---|---|
-| [Choose correct! Grand auto theft 6 Lucia x Jason Duval#gta6 ](https://youtube.com/shorts/WtpQdZ89XNs) | Easy Crafts | 19,159,438 | 7s |
-| [爱满到溢出啦#gta  #gta6  #shorts](https://youtube.com/shorts/F1SJtn0JsFM) | GTA6-猎魔都市 | 15,618,705 | 11s |
-| [短短十几秒，反复看了好几遍 #gta  #gta6  #shorts](https://youtube.com/shorts/n97ho1-5cc8) | Sichuan couple | 10,859,831 | 16s |
-| [GTA 6 Jason Duval X Lucia #shorts](https://youtube.com/shorts/_MKZErwmc8g) | Creative art Zone  | 9,867,762 | 7s |
-| [Gangnam style Trend / VICE CITY / GTA 6 GAMEPLAY #shorts #vi](https://youtube.com/shorts/fcZLy45XhBI) | Rudra Khot  | 7,459,448 | 14s |
-| [变身美人鱼#gta  #gta6  #shorts](https://youtube.com/shorts/9qtPwxENJRw) | GTA6-猎魔都市 | 5,184,782 | 43s |
+| [Choose correct! Grand auto theft 6 Lucia x Jason Duval#gta6 ](https://youtube.com/shorts/WtpQdZ89XNs) | Easy Crafts | 18,879,343 | 7s |
+| [爱满到溢出啦#gta  #gta6  #shorts](https://youtube.com/shorts/F1SJtn0JsFM) | GTA6-猎魔都市 | 13,510,933 | 11s |
+| [GTA 6 Jason Duval X Lucia #shorts](https://youtube.com/shorts/_MKZErwmc8g) | Creative art Zone  | 9,220,581 | 7s |
+| [Gangnam style Trend / VICE CITY / GTA 6 GAMEPLAY #shorts #vi](https://youtube.com/shorts/fcZLy45XhBI) | Rudra Khot  | 7,371,776 | 14s |
+| [变身美人鱼#gta  #gta6  #shorts](https://youtube.com/shorts/9qtPwxENJRw) | GTA6-猎魔都市 | 4,956,685 | 43s |
+| [哇，有吃不完的巧克力了#gta  #gta6  #shorts](https://youtube.com/shorts/4zY_-kPsBYk) | 魔猎都市 | 4,468,301 | 20s |
 
-**Hot YouTube hashtags:** #gta6 #shorts #gta #gtavi #gaming #gta6gameplay #grandtheftauto #viralgaming #gta6trailer #gamer
-**Typical length of top Shorts:** 16s
+**Hot YouTube hashtags:** #gta6 #shorts #gta #gtavi #gaming #gta6gameplay #grandtheftauto #rockstargames #gta5gameplay #gamer
+**Typical length of top Shorts:** 14s
 
 | Instagram hashtag | avg engagement (top posts) | reels share |
 |---|---|---|
-| #gtaonline | 41,505 | 0% |
-| #gamingreels | 35,159 | 0% |
-| #vicecity | 12,906 | 0% |
-| #rockstargames | 11,088 | 0% |
-| #gtavi | 9,783 | 0% |
-| #gta6 | 4,292 | 0% |
+| #gtaonline | 41,415 | 0% |
+| #gamingreels | 35,154 | 0% |
+| #vicecity | 12,856 | 0% |
+| #gtavi | 10,465 | 0% |
+| #rockstargames | 8,762 | 0% |
+| #gta6 | 7,779 | 0% |
 
-**Instagram — when top posts go out (IST):** 9pm, 8pm, 10pm, 11pm
+**Instagram — when top posts go out (IST):** 9pm, 10pm, 1am, 8pm
 **Instagram — hashtags used by top posts:** about 5
-**Instagram — hashtags that appear with winners:** #gta6 #gtavi #gta #rockstargames #gaming #grandtheftauto6 #vicecity #gta5 #grandtheftauto #thegameawards
+**Instagram — hashtags that appear with winners:** #gta6 #gtavi #gta #rockstargames #gaming #vicecity #grandtheftauto6 #gta5 #grandtheftauto #thegameawards
 
 **Instagram — opening lines of the most-liked posts:**
 - Goodbye GTA 5. Thank you for 13 years of unforgettable memories‼️🥺
@@ -113,32 +113,32 @@ What is getting views for other creators in each niche (last 7 days, India). The
 
 ## Darr Diaries — horror
 
-**In short:** Folklore entities like the Chudail and localized 'true horror' encounters set during late-night hours are driving massive viral traffic across Indian shorts. Videos clocking around 30 seconds with instant eerie visual hooks and dark ambient audio are retaining audiences best.
+**In short:** Horror cartoon stories and true scary Hindi narratives with high-stakes mysteries are dominating views in India. Short, fast-paced videos averaging around 33 seconds with suspenseful hooks perform best.
 
 | top Shorts this week | channel | views/day | length |
 |---|---|---|---|
-| [गंजी चुड़ैल के खौफनाक अंडे का रहस्य 😱😭#trending #bhoot #shor](https://youtube.com/shorts/LwJxZz0Sb2U) | KUNAL MS STUDIO114 | 484,005 | 55s |
-| [Chudel 🧟‍♂️ne Pakad liya 😱#mkstudiovlog #story #viral #bhoot](https://youtube.com/shorts/X3cLtOK_lBw) | Mk Studio Vlog | 378,905 | 30s |
-| [Ek ram bhakt ki kahani 🙏❤️// Jay shree ram ji status // ram ](https://youtube.com/shorts/kZShie9xksk) | Akash Vlogers 07 | 288,956 | 60s |
-| [😱True Horror Story / bhoot wala / bhoot wala cartoon / bhuti](https://youtube.com/shorts/CYNXUh3YDsA) | Khooni Drama | 260,541 | 30s |
-| [😱True Horror Story / bhoot wala / bhoot wala cartoon / bhuti](https://youtube.com/shorts/kUfSyqe44w4) | Bhutiya kahaniya  | 226,857 | 25s |
-| [भुट्टे की चोरी या दावत? 🌽 / काका का बड़ा दिल #cartoon #bhoot](https://youtube.com/shorts/sY3fhIuKwTo) | Desi Life Stories | 187,770 | 71s |
+| [गंजी चुड़ैल के खौफनाक अंडे का रहस्य 😱😭#trending #bhoot #shor](https://youtube.com/shorts/LwJxZz0Sb2U) | KUNAL MS STUDIO114 | 467,160 | 55s |
+| [Chudel 🧟‍♂️ne Pakad liya 😱#mkstudiovlog #story #viral #bhoot](https://youtube.com/shorts/X3cLtOK_lBw) | Mk Studio Vlog | 366,361 | 30s |
+| [Ek ram bhakt ki kahani 🙏❤️// Jay shree ram ji status // ram ](https://youtube.com/shorts/kZShie9xksk) | Akash Vlogers 07 | 293,725 | 60s |
+| [mummy Bhoot ban gayi 😱👻//minivlog 🤣#shorts #comedy #relatabl](https://youtube.com/shorts/ZmqQrPq8rIM) | Rakesh comedian official  | 279,504 | 26s |
+| [😱True Horror Story / bhoot wala / bhoot wala cartoon / bhuti](https://youtube.com/shorts/CYNXUh3YDsA) | Khooni Drama | 243,673 | 30s |
+| [😱True Horror Story / bhoot wala / bhoot wala cartoon / bhuti](https://youtube.com/shorts/kUfSyqe44w4) | Bhutiya kahaniya  | 205,845 | 25s |
 
-**Hot YouTube hashtags:** #shorts #bhoot #bhootwalacartoon #cartoon #bhootbhoot #bhootwala #ghost #horrorstories #latesttruehorrorstory #ghoststories
+**Hot YouTube hashtags:** #shorts #bhoot #bhootwalacartoon #cartoon #bhootbhoot #ghost #bhootwala #scarystories #jinn #horrorstories
 **Typical length of top Shorts:** 33s
 
 | Instagram hashtag | avg engagement (top posts) | reels share |
 |---|---|---|
-| #bhoot | 46,950 | 47% |
-| #paranormal | 23,578 | 0% |
-| #horrorstories | 8,956 | 0% |
-| #scarystories | 8,930 | 0% |
-| #darr | 7,351 | 43% |
+| #bhoot | 46,947 | 47% |
+| #paranormal | 23,581 | 0% |
+| #horrorstories | 8,951 | 0% |
+| #scarystories | 8,931 | 0% |
+| #darr | 7,350 | 43% |
 | #hindihorror | 1,493 | 7% |
 
 **Instagram — when top posts go out (IST):** 10pm, 8pm, 10am, 9pm
 **Instagram — hashtags used by top posts:** about 5
-**Instagram — hashtags that appear with winners:** #horror #ghost #horrorstory #scary #bollywood #shahrukhkhan #halloween #creepy #srk #ghoststories
+**Instagram — hashtags that appear with winners:** #horror #scary #ghost #horrorstory #bollywood #shahrukhkhan #halloween #creepy #srk #ghoststories
 
 **Instagram — opening lines of the most-liked posts:**
 - Paid promotion available 💸
@@ -147,20 +147,20 @@ What is getting views for other creators in each niche (last 7 days, India). The
 - Scary fact: Larry often rejected the advances of others.
 - Six more jellyfish in the sky. 🪼
 
-**Applied automatically this week:** extra hashtag count tested: 5; hashtag pool: #bhoot #darr #chudail #paranormal #khaufnaakhaadsa #horrorstories #hindihorror #bhutiya
+**Applied automatically this week:** extra hashtag count tested: 5; hashtag pool: #bhoot #bhootwalacartoon #horrorstories #darr #scarystories #hindihorror #ghost #paranormal
 
 **Content ideas for this week:**
-- Amavasya ki Raat: The midnight highway entity that knocks on your car window—kya aap akele rukte? 🕯️🚗
-- Ulte Pair Chudail of Kuldhara: Unexplained footsteps recorded outside an abandoned tent at 3 AM. 😱
-- The 404 Hotel Room: The bellboy who vanished inside a locked room, leaving only muddy footprints. 🏨
-- Purana Kuaan (The Old Well): Why villagers never answer their own name if whispered from the well after dark.
-- Real Call Recording: The voice of a relative who passed away a year ago asking to open the front door right now.
+- Amavas ki raat: A shadow that mimics your voice in an empty house—would you survive?
+- The cursed egg mystery: What happens when you boil an egg found outside your door at midnight?
+- Mummy ki ajeeb harkatein: When your mother locks herself in the kitchen at 3 AM and eats raw salt.
+- The Highway Lift: Picking up a bride in a red saree who has no reflection in your car mirror.
+- True Horror Story: The hostel room where the fan spins backward every time someone knocks.
 
 **Hook / title patterns that win:**
-- 😱 True Incident: Raat ke [Time] baje jab [Entity] ne darwaza khatkhataya...
-- [Location/Entity] Ka Khaufnaak Sach... Kya aap yahan ek raat survive kar paoge? 🕯️
-- Galti se bhi piche mat dekhna agar raat ko aawaz aaye... 😱
+- 😱 True Horror Story | [Topic in Hindi] | Khौफनाक रहस्य #shorts
+- [Character] ne pakad liya 😱 | Amavas ki raat ka darr
+- Ganja/Khौफनाक [Entity] ka raaz 😱😭 #bhoot #shorts
 
-**Hashtags the bot will test:** #bhoot #darr #chudail #paranormal #khaufnaakhaadsa #horrorstories #hindihorror #bhutiya
+**Hashtags the bot will test:** #bhoot #bhootwalacartoon #horrorstories #darr #scarystories #hindihorror #ghost #shorts
 
-**New caption style being tested:** *Eerie Cliffhanger* — Open with a breathless warning in Hinglish, narrate an ominous folklore encounter, and cut to black with a challenge asking viewers if they could survive the night.
+**New caption style being tested:** *Fear-Bait* — End every caption with an eerie question challenging the viewer's bravery to see if they would survive the encounter.
