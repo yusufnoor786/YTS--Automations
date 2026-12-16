@@ -923,7 +923,7 @@
    },
    "horror/instagram": {
     "followers": 2,
-    "posts": 43,
+    "posts": 44,
     "username": "darrdiaries_yts"
    },
    "horror/facebook": {
@@ -941,7 +941,7 @@
    "followers": 2,
    "posts": 52,
    "username": "bliss_nglow",
-   "at": "2026-12-16T21:47:24+05:30",
+   "at": "2026-12-16T22:07:50+05:30",
    "ok": true
   },
   "aesthetic/youtube": {
@@ -950,14 +950,14 @@
    "videos": 0,
    "handle": "@blissnglowshorts",
    "title": "Bliss N Glow",
-   "at": "2026-12-16T21:47:31+05:30",
+   "at": "2026-12-16T22:07:53+05:30",
    "ok": true
   },
   "gta/instagram": {
    "followers": 7,
    "posts": 48,
    "username": "wanted_level_yts",
-   "at": "2026-12-16T21:47:36+05:30",
+   "at": "2026-12-16T22:07:56+05:30",
    "ok": true
   },
   "gta/youtube": {
@@ -966,7 +966,7 @@
    "videos": 0,
    "handle": "@wantedlevel-yts",
    "title": "Wanted Level",
-   "at": "2026-12-16T21:47:41+05:30",
+   "at": "2026-12-16T22:07:58+05:30",
    "ok": true
   },
   "horror/youtube": {
@@ -975,35 +975,35 @@
    "videos": 0,
    "handle": "@darrdiaries-yts",
    "title": "Darr Diaries",
-   "at": "2026-12-16T21:47:51+05:30",
+   "at": "2026-12-16T22:08:04+05:30",
    "ok": true
   },
   "aesthetic/facebook": {
    "followers": 0,
    "name": "Bliss N Glow",
    "url": "https://www.facebook.com/1363246033549819",
-   "at": "2026-12-16T21:47:30+05:30",
+   "at": "2026-12-16T22:07:53+05:30",
    "ok": true
   },
   "gta/facebook": {
    "followers": 0,
    "name": "Wanted Level",
    "url": "https://www.facebook.com/1381962041676039",
-   "at": "2026-12-16T21:47:41+05:30",
+   "at": "2026-12-16T22:07:58+05:30",
    "ok": true
   },
   "horror/instagram": {
    "followers": 2,
-   "posts": 43,
+   "posts": 44,
    "username": "darrdiaries_yts",
-   "at": "2026-12-16T21:47:46+05:30",
+   "at": "2026-12-16T22:08:01+05:30",
    "ok": true
   },
   "horror/facebook": {
    "followers": 159,
    "name": "Darr Diaries",
    "url": "https://www.facebook.com/728218937273915",
-   "at": "2026-12-16T21:47:51+05:30",
+   "at": "2026-12-16T22:08:04+05:30",
    "ok": true
   }
  },
@@ -1022,7 +1022,7 @@
     "at": "2026-12-15T17:32:26+0000",
     "likes": 1,
     "comments": 0,
-    "views": 35,
+    "views": 37,
     "caption": "I put on my headphones and the world just softens ✨\nWhat song is on repeat for y"
    },
    {
@@ -1405,6 +1405,14 @@
   ],
   "horror/instagram": [
    {
+    "url": "https://www.instagram.com/reel/DhBCn8AOQw6/",
+    "at": "2026-12-16T16:33:16+0000",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "caption": "Raat ke 1 baje khidki kholne ki galti mat karna. 🕯️\nEk nazar aur aapki aatma ham"
+   },
+   {
     "url": "https://www.instagram.com/reel/Dg_wNYfAJx7/",
     "at": "2026-12-16T04:33:02+0000",
     "likes": 0,
@@ -1491,17 +1499,17 @@
     "comments": 0,
     "views": 184,
     "caption": "Woh takiya kabhi tumhara tha hi nahi. Would you stay in this room alone? 👻🕯️\n.\n."
-   },
-   {
-    "url": "https://www.instagram.com/reel/Dgxe9vuM-Ht/",
-    "at": "2026-12-10T15:33:03+0000",
-    "likes": 0,
-    "comments": 0,
-    "views": 7,
-    "caption": "Lift ka button 7th floor dabaya tha, par elevator sidha basement mein ruki... 🩸\n"
    }
   ],
   "horror/facebook": [
+   {
+    "url": "https://www.facebook.com/reel/1102696422794400/",
+    "at": "2026-12-16T16:34:15+0000",
+    "views": 0,
+    "likes": null,
+    "comments": null,
+    "caption": "Raat ke 1 baje khidki kholne ki galti mat karna. 🕯️\nEk nazar aur aapki aatma ham"
+   },
    {
     "url": "https://www.facebook.com/reel/1494347965993706/",
     "at": "2026-12-16T04:34:06+0000",
@@ -1589,16 +1597,8 @@
     "likes": null,
     "comments": null,
     "caption": "Woh takiya kabhi tumhara tha hi nahi. Would you stay in this room alone? 👻🕯️\n.\n."
-   },
-   {
-    "url": "https://www.facebook.com/reel/1215167677505588/",
-    "at": "2026-12-10T15:33:50+0000",
-    "views": 1,
-    "likes": null,
-    "comments": null,
-    "caption": "Lift ka button 7th floor dabaya tha, par elevator sidha basement mein ruki... 🩸\n"
    }
   ]
  },
- "updated": "2026-12-16T21:47:51+05:30"
+ "updated": "2026-12-16T22:08:04+05:30"
 }

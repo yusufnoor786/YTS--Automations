@@ -11670,8 +11670,9 @@
      "shares": 0,
      "saved": 0,
      "views": 31,
-     "views_checked": "2026-12-16T21:47:57+05:30",
-     "dead": false
+     "views_checked": "2026-12-16T22:08:11+05:30",
+     "dead": false,
+     "views_48h": 31
     },
     "facebook": {
      "status": "posted",
@@ -11685,7 +11686,8 @@
      "url": "https://www.facebook.com/reel/3531352477068865/",
      "story_id": "1471293164539091",
      "views": 1,
-     "views_checked": "2026-12-16T21:47:59+05:30"
+     "views_checked": "2026-12-16T22:08:13+05:30",
+     "views_48h": 1
     }
    },
    "variant": {
@@ -11862,7 +11864,7 @@
      "shares": 0,
      "saved": 0,
      "views": 122,
-     "views_checked": "2026-12-16T21:47:51+05:30",
+     "views_checked": "2026-12-16T22:08:05+05:30",
      "dead": false
     },
     "facebook": {
@@ -11877,7 +11879,7 @@
      "url": "https://www.facebook.com/reel/1488106523431866/",
      "story_id": "1798808154517169",
      "views": 19,
-     "views_checked": "2026-12-16T21:47:53+05:30"
+     "views_checked": "2026-12-16T22:08:07+05:30"
     }
    },
    "variant": {
@@ -11959,7 +11961,7 @@
      "shares": 0,
      "saved": 0,
      "views": 0,
-     "views_checked": "2026-12-16T21:47:54+05:30",
+     "views_checked": "2026-12-16T22:08:08+05:30",
      "dead": true,
      "dead_at": "2026-12-16T08:17:42+05:30"
     },
@@ -11975,7 +11977,7 @@
      "url": "https://www.facebook.com/reel/1164365396350013/",
      "story_id": "1183882267520593",
      "views": 0,
-     "views_checked": "2026-12-16T21:47:56+05:30"
+     "views_checked": "2026-12-16T22:08:10+05:30"
     }
    },
    "variant": {
@@ -12052,7 +12054,7 @@
      "shares": 0,
      "saved": 0,
      "views": 16,
-     "views_checked": "2026-12-16T21:47:58+05:30",
+     "views_checked": "2026-12-16T22:08:12+05:30",
      "dead": true,
      "dead_at": "2026-12-16T10:05:57+05:30"
     },
@@ -12068,7 +12070,7 @@
      "url": "https://www.facebook.com/reel/1873548114475526/",
      "story_id": "1193773399855282",
      "views": 158,
-     "views_checked": "2026-12-16T21:47:59+05:30"
+     "views_checked": "2026-12-16T22:08:13+05:30"
     }
    },
    "variant": {
@@ -12148,7 +12150,7 @@
      "shares": 0,
      "saved": 0,
      "views": 123,
-     "views_checked": "2026-12-16T21:47:55+05:30",
+     "views_checked": "2026-12-16T22:08:08+05:30",
      "dead": false
     },
     "facebook": {
@@ -12163,7 +12165,7 @@
      "url": "https://www.facebook.com/reel/1050060071508761/",
      "story_id": "1854290022523384",
      "views": 1,
-     "views_checked": "2026-12-16T21:47:56+05:30"
+     "views_checked": "2026-12-16T22:08:10+05:30"
     }
    },
    "variant": {
@@ -12242,7 +12244,8 @@
      "shares": 0,
      "saved": 0,
      "views": 76,
-     "views_checked": "2026-12-16T21:47:58+05:30"
+     "views_checked": "2026-12-16T22:08:12+05:30",
+     "dead": false
     },
     "facebook": {
      "status": "posted",
@@ -12256,7 +12259,7 @@
      "url": "https://www.facebook.com/reel/1168250689270981/",
      "story_id": "1162961800062812",
      "views": 0,
-     "views_checked": "2026-12-16T21:48:00+05:30"
+     "views_checked": "2026-12-16T22:08:14+05:30"
     }
    },
    "variant": {
@@ -12330,13 +12333,13 @@
      "id": "18122040169807956",
      "url": "https://www.instagram.com/reel/Dg-knh6s1v7/",
      "story_id": "18444264415177481",
-     "reach": 32,
+     "reach": 33,
      "watch_s": 2.1,
-     "skip": 83.9,
+     "skip": 81.8,
      "shares": 0,
      "saved": 0,
-     "views": 35,
-     "views_checked": "2026-12-16T21:47:52+05:30"
+     "views": 37,
+     "views_checked": "2026-12-16T22:08:05+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -12350,7 +12353,7 @@
      "url": "https://www.facebook.com/reel/4599285013672187/",
      "story_id": "2011034590281508",
      "views": 0,
-     "views_checked": "2026-12-16T21:47:53+05:30"
+     "views_checked": "2026-12-16T22:08:07+05:30"
     }
    },
    "variant": {
@@ -12426,7 +12429,7 @@
      "shares": 0,
      "saved": 0,
      "views": 0,
-     "views_checked": "2026-12-16T21:47:55+05:30"
+     "views_checked": "2026-12-16T22:08:09+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -12440,7 +12443,7 @@
      "url": "https://www.facebook.com/reel/1182076014267440/",
      "story_id": "1454146860039495",
      "views": 0,
-     "views_checked": "2026-12-16T21:47:56+05:30"
+     "views_checked": "2026-12-16T22:08:10+05:30"
     }
    },
    "variant": {
@@ -12519,7 +12522,7 @@
      "shares": 0,
      "saved": 0,
      "views": 0,
-     "views_checked": "2026-12-16T21:47:59+05:30"
+     "views_checked": "2026-12-16T22:08:13+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -12533,7 +12536,7 @@
      "url": "https://www.facebook.com/reel/1494347965993706/",
      "story_id": "1167191932869886",
      "views": 0,
-     "views_checked": "2026-12-16T21:48:00+05:30"
+     "views_checked": "2026-12-16T22:08:14+05:30"
     }
    },
    "variant": {
@@ -12615,7 +12618,7 @@
      "shares": 0,
      "saved": 0,
      "views": 0,
-     "views_checked": "2026-12-16T21:47:52+05:30"
+     "views_checked": "2026-12-16T22:08:07+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -12629,7 +12632,7 @@
      "url": "https://www.facebook.com/reel/2349152492606634/",
      "story_id": "1744649460639740",
      "views": 0,
-     "views_checked": "2026-12-16T21:47:54+05:30"
+     "views_checked": "2026-12-16T22:08:07+05:30"
     }
    },
    "variant": {
@@ -12691,10 +12694,59 @@
     "v": 2
    },
    "duplicate_of": null,
-   "platforms": {},
+   "platforms": {
+    "instagram": {
+     "status": "posted",
+     "attempts": 0,
+     "updated": "2026-12-16T22:03:22+05:30",
+     "container_id": "17872672167696997",
+     "at": "2026-12-16T22:03:22+05:30",
+     "day": "2026-12-16",
+     "id": "18202402342388227",
+     "url": "https://www.instagram.com/reel/DhBCn8AOQw6/",
+     "story_id": "17972547981228431",
+     "reach": 0,
+     "watch_s": 0.0,
+     "skip": 0.0,
+     "shares": 0,
+     "saved": 0,
+     "views": 0,
+     "views_checked": "2026-12-16T22:08:13+05:30"
+    },
+    "facebook": {
+     "status": "posted",
+     "attempts": 0,
+     "updated": "2026-12-16T22:04:40+05:30",
+     "video_id": "1102696422794400",
+     "finished": true,
+     "at": "2026-12-16T22:04:40+05:30",
+     "day": "2026-12-16",
+     "id": "1102696422794400",
+     "url": "https://www.facebook.com/reel/1102696422794400/",
+     "story_id": "29857090100583847",
+     "views": 0,
+     "views_checked": "2026-12-16T22:08:14+05:30"
+    }
+   },
    "variant": {
     "style": "question",
-    "tags": 5
+    "tags": 5,
+    "hour": 22,
+    "trend": {
+     "tags": [
+      "hindihorror",
+      "scarystories"
+     ],
+     "style": false,
+     "hour": false,
+     "tag_count": true,
+     "research": "2026-12-16"
+    },
+    "edit": {
+     "max_s": 45.0,
+     "hook": "NEVER LOOK OUT AT NIGHT",
+     "trimmed": false
+    }
    },
    "prepared_at": "2026-12-16T10:05:15+05:30"
   },
@@ -12751,7 +12803,7 @@
      "shares": 0,
      "saved": 0,
      "views": 0,
-     "views_checked": "2026-12-16T21:47:56+05:30"
+     "views_checked": "2026-12-16T22:08:09+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -12765,7 +12817,7 @@
      "url": "https://www.facebook.com/reel/1532670592092220/",
      "story_id": "1205850722097820",
      "views": 187,
-     "views_checked": "2026-12-16T21:47:57+05:30"
+     "views_checked": "2026-12-16T22:08:11+05:30"
     }
    },
    "variant": {
@@ -12842,34 +12894,54 @@
     "tags": 3
    },
    "prepared_at": "2026-12-16T21:35:43+05:30"
+  },
+  "482fef102dd1fd1b88fa669a78102c1a": {
+   "file_id": "1j7wRTp3TIC6eApQ0js9wTYrWaVpXgxDK",
+   "name": "147.mp4",
+   "niche": "horror",
+   "first_seen": "2026-12-16T22:04:52+05:30",
+   "phash": [
+    217249783945307750,
+    99478775246709091,
+    9498051460970958084
+   ],
+   "caption": {
+    "ig_caption": "POV: That late-night street food craving went terribly wrong. 🥟💀\nEk ajeeb momo aur agle din stall par tum khud khade ho...\nWould you survive this terrifying late-night encounter?\n.\n.\n#horrorstories #darrdiaries #bhootiyastory #spookyreels #scarystories",
+    "yt_title": "Never Eat From This Midnight Momo Stall... #shorts",
+    "yt_description": "A late-night street food craving turns into an inescapable nightmare when Rima finds something horrifying inside her momos. Would you dare to take a bite?\n\n#horrorstory #animatedhorrorstory #hindihorrorstories #bhootkikahani #darrdiaries",
+    "yt_tags": [
+     "horrorstory",
+     "animatedhorrorstory",
+     "hindihorrorstories",
+     "bhootkikahani",
+     "darrdiaries",
+     "momohorror",
+     "scarystreetfood",
+     "creepyhindistory",
+     "urbanlegendhindi",
+     "cursedstall",
+     "horror",
+     "scary",
+     "creepy",
+     "horrorstories",
+     "paranormal"
+    ],
+    "screen_hook": "CURSED MIDNIGHT MOMO STALL",
+    "summary": "A college student stops at a late-night street stall only to discover a human finger inside her momo, cursing her to become the next demonic vendor.",
+    "best_start": 22.0,
+    "source": "gemini-video",
+    "v": 2
+   },
+   "duplicate_of": null,
+   "platforms": {},
+   "variant": {
+    "style": "relatable",
+    "tags": 5
+   },
+   "prepared_at": "2026-12-16T22:07:28+05:30"
   }
  },
  "runs": [
-  {
-   "type": "post",
-   "errors": 0,
-   "rows": [
-    [
-     "aesthetic",
-     "all",
-     "—",
-     "daily limit reached (2)"
-    ],
-    [
-     "gta",
-     "all",
-     "—",
-     "nothing due — next slot 8pm (today: 1pm, 8pm)"
-    ],
-    [
-     "horror",
-     "all",
-     "—",
-     "nothing due — next slot 10pm (today: 10am, 10pm)"
-    ]
-   ],
-   "at": "2026-12-14T19:17:23+05:30"
-  },
   {
    "type": "post",
    "errors": 0,
@@ -18144,16 +18216,65 @@
     ]
    ],
    "at": "2026-12-16T21:47:11+05:30"
+  },
+  {
+   "type": "post",
+   "errors": 0,
+   "rows": [
+    [
+     "aesthetic",
+     "all",
+     "—",
+     "nothing due — next slot 11pm (today: 8pm, 11pm)"
+    ],
+    [
+     "gta",
+     "all",
+     "—",
+     "daily limit reached (2)"
+    ],
+    [
+     "horror",
+     "instagram",
+     "140.mp4",
+     "✅ https://www.instagram.com/reel/DhBCn8AOQw6/"
+    ],
+    [
+     "horror",
+     "instagram story",
+     "140.mp4",
+     "✅ shared to Story"
+    ],
+    [
+     "horror",
+     "facebook",
+     "140.mp4",
+     "✅ https://www.facebook.com/reel/1102696422794400/"
+    ],
+    [
+     "horror",
+     "facebook story",
+     "140.mp4",
+     "✅ shared to Story"
+    ],
+    [
+     "horror",
+     "next",
+     "147.mp4",
+     "🧠 AI watched it — hook: CURSED MIDNIGHT MOMO STALL"
+    ]
+   ],
+   "at": "2026-12-16T22:07:32+05:30"
   }
  ],
  "stock": {
   "aesthetic": 1994,
   "gta": 561,
-  "horror": 821
+  "horror": 820
  },
  "inventory": {
   "aesthetic": {
-   "at": "2026-12-16T21:47:15+05:30",
+   "at": "2026-12-16T22:07:40+05:30",
    "in_drive": 2041,
    "inbox": 1994,
    "posted_folder": 44,
@@ -18188,7 +18309,7 @@
    "due_now": false
   },
   "gta": {
-   "at": "2026-12-16T21:47:16+05:30",
+   "at": "2026-12-16T22:07:43+05:30",
    "in_drive": 617,
    "inbox": 570,
    "posted_folder": 47,
@@ -18223,25 +18344,25 @@
    "due_now": false
   },
   "horror": {
-   "at": "2026-12-16T21:47:18+05:30",
+   "at": "2026-12-16T22:07:48+05:30",
    "in_drive": 866,
-   "inbox": 822,
-   "posted_folder": 43,
+   "inbox": 821,
+   "posted_folder": 44,
    "duplicates": 1,
    "failed": 1,
-   "new": 821,
+   "new": 820,
    "left": {
-    "instagram": 821,
-    "facebook": 821
+    "instagram": 820,
+    "facebook": 820
    },
    "posted": {
-    "instagram": 43,
-    "facebook": 43,
+    "instagram": 44,
+    "facebook": 44,
     "youtube": 0
    },
    "posted_today": {
-    "instagram": 1,
-    "facebook": 1,
+    "instagram": 2,
+    "facebook": 2,
     "youtube": 0
    },
    "per_day": 2,
@@ -18254,7 +18375,7 @@
     10,
     22
    ],
-   "next_hour": 22,
+   "next_hour": null,
    "due_now": false
   }
  }
