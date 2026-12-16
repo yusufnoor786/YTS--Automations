@@ -897,7 +897,7 @@
   "2026-12-16": {
    "aesthetic/instagram": {
     "followers": 2,
-    "posts": 51,
+    "posts": 52,
     "username": "bliss_nglow"
    },
    "aesthetic/facebook": {
@@ -939,9 +939,9 @@
  "latest": {
   "aesthetic/instagram": {
    "followers": 2,
-   "posts": 51,
+   "posts": 52,
    "username": "bliss_nglow",
-   "at": "2026-12-16T19:47:53+05:30",
+   "at": "2026-12-16T20:10:47+05:30",
    "ok": true
   },
   "aesthetic/youtube": {
@@ -950,14 +950,14 @@
    "videos": 0,
    "handle": "@blissnglowshorts",
    "title": "Bliss N Glow",
-   "at": "2026-12-16T19:47:56+05:30",
+   "at": "2026-12-16T20:10:52+05:30",
    "ok": true
   },
   "gta/instagram": {
    "followers": 7,
    "posts": 47,
    "username": "wanted_level_yts",
-   "at": "2026-12-16T19:47:59+05:30",
+   "at": "2026-12-16T20:10:55+05:30",
    "ok": true
   },
   "gta/youtube": {
@@ -966,7 +966,7 @@
    "videos": 0,
    "handle": "@wantedlevel-yts",
    "title": "Wanted Level",
-   "at": "2026-12-16T19:48:02+05:30",
+   "at": "2026-12-16T20:11:00+05:30",
    "ok": true
   },
   "horror/youtube": {
@@ -975,46 +975,54 @@
    "videos": 0,
    "handle": "@darrdiaries-yts",
    "title": "Darr Diaries",
-   "at": "2026-12-16T19:48:07+05:30",
+   "at": "2026-12-16T20:11:07+05:30",
    "ok": true
   },
   "aesthetic/facebook": {
    "followers": 0,
    "name": "Bliss N Glow",
    "url": "https://www.facebook.com/1363246033549819",
-   "at": "2026-12-16T19:47:56+05:30",
+   "at": "2026-12-16T20:10:51+05:30",
    "ok": true
   },
   "gta/facebook": {
    "followers": 0,
    "name": "Wanted Level",
    "url": "https://www.facebook.com/1381962041676039",
-   "at": "2026-12-16T19:48:02+05:30",
+   "at": "2026-12-16T20:10:59+05:30",
    "ok": true
   },
   "horror/instagram": {
    "followers": 2,
    "posts": 43,
    "username": "darrdiaries_yts",
-   "at": "2026-12-16T19:48:05+05:30",
+   "at": "2026-12-16T20:11:03+05:30",
    "ok": true
   },
   "horror/facebook": {
    "followers": 159,
    "name": "Darr Diaries",
    "url": "https://www.facebook.com/728218937273915",
-   "at": "2026-12-16T19:48:07+05:30",
+   "at": "2026-12-16T20:11:07+05:30",
    "ok": true
   }
  },
  "recent": {
   "aesthetic/instagram": [
    {
+    "url": "https://www.instagram.com/reel/DhA00MlzQpy/",
+    "at": "2026-12-16T14:32:37+0000",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "caption": "Slow mornings hit differently when you take your time. 🤍✨\nWhat is your favorite "
+   },
+   {
     "url": "https://www.instagram.com/reel/Dg-knh6s1v7/",
     "at": "2026-12-15T17:32:26+0000",
     "likes": 1,
     "comments": 0,
-    "views": 25,
+    "views": 28,
     "caption": "I put on my headphones and the world just softens ✨\nWhat song is on repeat for y"
    },
    {
@@ -1096,14 +1104,6 @@
     "comments": 0,
     "views": 107,
     "caption": "Nobody noticed the quiet confidence that comes with romanticizing ordinary momen"
-   },
-   {
-    "url": "https://www.instagram.com/reel/DgwhHEjArcw/",
-    "at": "2026-12-10T06:32:34+0000",
-    "likes": 0,
-    "comments": 0,
-    "views": 112,
-    "caption": "Slow mornings and oversized blazers. ✨🤍\n\nWhat is your go-to jacket for fall?\n.\n."
    }
   ],
   "aesthetic/youtube": [],
@@ -1209,6 +1209,14 @@
   "horror/youtube": [],
   "aesthetic/facebook": [
    {
+    "url": "https://www.facebook.com/reel/2349152492606634/",
+    "at": "2026-12-16T14:33:21+0000",
+    "views": 0,
+    "likes": null,
+    "comments": null,
+    "caption": "Slow mornings hit differently when you take your time. 🤍✨\nWhat is your favorite "
+   },
+   {
     "url": "https://www.facebook.com/reel/4599285013672187/",
     "at": "2026-12-15T17:33:07+0000",
     "views": 0,
@@ -1295,17 +1303,17 @@
     "likes": null,
     "comments": null,
     "caption": "Nobody noticed the quiet confidence that comes with romanticizing ordinary momen"
-   },
-   {
-    "url": "https://www.facebook.com/reel/30545086761748623/",
-    "at": "2026-12-10T06:33:14+0000",
-    "views": 205,
-    "likes": null,
-    "comments": null,
-    "caption": "Slow mornings and oversized blazers. ✨🤍\n\nWhat is your go-to jacket for fall?\n.\n."
    }
   ],
   "gta/facebook": [
+   {
+    "url": "https://www.facebook.com/reel/1532670592092220/",
+    "at": "2026-12-16T14:39:02+0000",
+    "views": 0,
+    "likes": null,
+    "comments": null,
+    "caption": "POV: you finally get your hands on GTA 6 and just cruise Vice City listening to "
+   },
    {
     "url": "https://www.facebook.com/reel/1182076014267440/",
     "at": "2026-12-16T13:37:33+0000",
@@ -1393,14 +1401,6 @@
     "likes": null,
     "comments": null,
     "caption": "POV: You have no idea how to use a tow truck in traffic 💀🎮\nWould you pull this o"
-   },
-   {
-    "url": "https://www.facebook.com/reel/2656159688190914/",
-    "at": "2026-12-10T17:34:53+0000",
-    "views": 0,
-    "likes": null,
-    "comments": null,
-    "caption": "POV: You thought the swamp was safe in GTA 6 🐊💀\nFlorida wildlife is really built"
    }
   ],
   "horror/instagram": [
@@ -1600,5 +1600,5 @@
    }
   ]
  },
- "updated": "2026-12-16T19:48:07+05:30"
+ "updated": "2026-12-16T20:11:07+05:30"
 }
