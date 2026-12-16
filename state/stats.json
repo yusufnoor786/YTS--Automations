@@ -897,7 +897,7 @@
   "2026-12-16": {
    "aesthetic/instagram": {
     "followers": 2,
-    "posts": 52,
+    "posts": 53,
     "username": "bliss_nglow"
    },
    "aesthetic/facebook": {
@@ -939,9 +939,9 @@
  "latest": {
   "aesthetic/instagram": {
    "followers": 2,
-   "posts": 52,
+   "posts": 53,
    "username": "bliss_nglow",
-   "at": "2026-12-16T23:33:55+05:30",
+   "at": "2026-12-16T23:49:12+05:30",
    "ok": true
   },
   "aesthetic/youtube": {
@@ -950,14 +950,14 @@
    "videos": 0,
    "handle": "@blissnglowshorts",
    "title": "Bliss N Glow",
-   "at": "2026-12-16T23:33:58+05:30",
+   "at": "2026-12-16T23:49:15+05:30",
    "ok": true
   },
   "gta/instagram": {
    "followers": 7,
    "posts": 48,
    "username": "wanted_level_yts",
-   "at": "2026-12-16T23:34:01+05:30",
+   "at": "2026-12-16T23:49:19+05:30",
    "ok": true
   },
   "gta/youtube": {
@@ -966,7 +966,7 @@
    "videos": 0,
    "handle": "@wantedlevel-yts",
    "title": "Wanted Level",
-   "at": "2026-12-16T23:34:04+05:30",
+   "at": "2026-12-16T23:49:22+05:30",
    "ok": true
   },
   "horror/youtube": {
@@ -975,40 +975,48 @@
    "videos": 0,
    "handle": "@darrdiaries-yts",
    "title": "Darr Diaries",
-   "at": "2026-12-16T23:34:09+05:30",
+   "at": "2026-12-16T23:49:28+05:30",
    "ok": true
   },
   "aesthetic/facebook": {
    "followers": 0,
    "name": "Bliss N Glow",
    "url": "https://www.facebook.com/1363246033549819",
-   "at": "2026-12-16T23:33:58+05:30",
+   "at": "2026-12-16T23:49:15+05:30",
    "ok": true
   },
   "gta/facebook": {
    "followers": 0,
    "name": "Wanted Level",
    "url": "https://www.facebook.com/1381962041676039",
-   "at": "2026-12-16T23:34:03+05:30",
+   "at": "2026-12-16T23:49:21+05:30",
    "ok": true
   },
   "horror/instagram": {
    "followers": 2,
    "posts": 44,
    "username": "darrdiaries_yts",
-   "at": "2026-12-16T23:34:06+05:30",
+   "at": "2026-12-16T23:49:25+05:30",
    "ok": true
   },
   "horror/facebook": {
    "followers": 159,
    "name": "Darr Diaries",
    "url": "https://www.facebook.com/728218937273915",
-   "at": "2026-12-16T23:34:09+05:30",
+   "at": "2026-12-16T23:49:27+05:30",
    "ok": true
   }
  },
  "recent": {
   "aesthetic/instagram": [
+   {
+    "url": "https://www.instagram.com/reel/DhBOj9mJfQq/",
+    "at": "2026-12-16T18:17:49+0000",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "caption": "My biggest daily confession is trusting myself with iced coffee balanced right h"
+   },
    {
     "url": "https://www.instagram.com/reel/DhA00MlzQpy/",
     "at": "2026-12-16T14:32:37+0000",
@@ -1096,14 +1104,6 @@
     "comments": 0,
     "views": 104,
     "caption": "Styling my favourite monochrome pieces for a quick city stroll. What’s your go-t"
-   },
-   {
-    "url": "https://www.instagram.com/reel/Dgw1uEdAOu6/",
-    "at": "2026-12-10T09:32:39+0000",
-    "likes": 0,
-    "comments": 0,
-    "views": 107,
-    "caption": "Nobody noticed the quiet confidence that comes with romanticizing ordinary momen"
    }
   ],
   "aesthetic/youtube": [],
@@ -1600,5 +1600,5 @@
    }
   ]
  },
- "updated": "2026-12-16T23:34:09+05:30"
+ "updated": "2026-12-16T23:49:28+05:30"
 }
