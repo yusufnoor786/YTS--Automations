@@ -951,7 +951,7 @@
    },
    "gta/instagram": {
     "followers": 7,
-    "posts": 48,
+    "posts": 49,
     "username": "wanted_level_yts"
    },
    "gta/facebook": {
@@ -982,7 +982,7 @@
    "followers": 2,
    "posts": 53,
    "username": "bliss_nglow",
-   "at": "2026-12-17T13:09:19+05:30",
+   "at": "2026-12-17T13:19:17+05:30",
    "ok": true
   },
   "aesthetic/youtube": {
@@ -991,14 +991,14 @@
    "videos": 0,
    "handle": "@blissnglowshorts",
    "title": "Bliss N Glow",
-   "at": "2026-12-17T13:09:22+05:30",
+   "at": "2026-12-17T13:19:20+05:30",
    "ok": true
   },
   "gta/instagram": {
    "followers": 7,
-   "posts": 48,
+   "posts": 49,
    "username": "wanted_level_yts",
-   "at": "2026-12-17T13:09:25+05:30",
+   "at": "2026-12-17T13:19:23+05:30",
    "ok": true
   },
   "gta/youtube": {
@@ -1007,7 +1007,7 @@
    "videos": 0,
    "handle": "@wantedlevel-yts",
    "title": "Wanted Level",
-   "at": "2026-12-17T13:09:28+05:30",
+   "at": "2026-12-17T13:19:25+05:30",
    "ok": true
   },
   "horror/youtube": {
@@ -1016,35 +1016,35 @@
    "videos": 0,
    "handle": "@darrdiaries-yts",
    "title": "Darr Diaries",
-   "at": "2026-12-17T13:09:34+05:30",
+   "at": "2026-12-17T13:19:31+05:30",
    "ok": true
   },
   "aesthetic/facebook": {
    "followers": 0,
    "name": "Bliss N Glow",
    "url": "https://www.facebook.com/1363246033549819",
-   "at": "2026-12-17T13:09:22+05:30",
+   "at": "2026-12-17T13:19:20+05:30",
    "ok": true
   },
   "gta/facebook": {
    "followers": 0,
    "name": "Wanted Level",
    "url": "https://www.facebook.com/1381962041676039",
-   "at": "2026-12-17T13:09:28+05:30",
+   "at": "2026-12-17T13:19:25+05:30",
    "ok": true
   },
   "horror/instagram": {
    "followers": 2,
    "posts": 45,
    "username": "darrdiaries_yts",
-   "at": "2026-12-17T13:09:31+05:30",
+   "at": "2026-12-17T13:19:28+05:30",
    "ok": true
   },
   "horror/facebook": {
    "followers": 159,
    "name": "Darr Diaries",
    "url": "https://www.facebook.com/728218937273915",
-   "at": "2026-12-17T13:09:34+05:30",
+   "at": "2026-12-17T13:19:31+05:30",
    "ok": true
   }
  },
@@ -1150,6 +1150,14 @@
   "aesthetic/youtube": [],
   "gta/instagram": [
    {
+    "url": "https://www.instagram.com/reel/DhCp9uJKFxi/",
+    "at": "2026-12-17T07:47:21+0000",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "caption": "POV: You finally open the GTA 6 map after waiting 12 years. 🗺️🔥\n\nHow big do you "
+   },
+   {
     "url": "https://www.instagram.com/reel/DhA9zdXz74Z/",
     "at": "2026-12-16T16:02:12+0000",
     "likes": 0,
@@ -1236,14 +1244,6 @@
     "comments": 0,
     "views": 0,
     "caption": "POV: you realize GTA 6 physics won't let you flip your car back over 💀\nWho's tha"
-   },
-   {
-    "url": "https://www.instagram.com/reel/Dg0KyMgBIDd/",
-    "at": "2026-12-11T16:34:26+0000",
-    "likes": 0,
-    "comments": 0,
-    "views": 124,
-    "caption": "POV: You have no idea how to use a tow truck in traffic 💀🎮\nWould you pull this o"
    }
   ],
   "gta/youtube": [],
@@ -1641,5 +1641,5 @@
    }
   ]
  },
- "updated": "2026-12-17T13:09:34+05:30"
+ "updated": "2026-12-17T13:19:31+05:30"
 }
