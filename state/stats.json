@@ -951,7 +951,7 @@
    },
    "gta/instagram": {
     "followers": 7,
-    "posts": 49,
+    "posts": 50,
     "username": "wanted_level_yts"
    },
    "gta/facebook": {
@@ -982,7 +982,7 @@
    "followers": 2,
    "posts": 55,
    "username": "bliss_nglow",
-   "at": "2026-12-17T19:47:56+05:30",
+   "at": "2026-12-17T20:11:08+05:30",
    "ok": true
   },
   "aesthetic/youtube": {
@@ -991,14 +991,14 @@
    "videos": 0,
    "handle": "@blissnglowshorts",
    "title": "Bliss N Glow",
-   "at": "2026-12-17T19:48:00+05:30",
+   "at": "2026-12-17T20:11:11+05:30",
    "ok": true
   },
   "gta/instagram": {
    "followers": 7,
-   "posts": 49,
+   "posts": 50,
    "username": "wanted_level_yts",
-   "at": "2026-12-17T19:48:03+05:30",
+   "at": "2026-12-17T20:11:13+05:30",
    "ok": true
   },
   "gta/youtube": {
@@ -1007,7 +1007,7 @@
    "videos": 0,
    "handle": "@wantedlevel-yts",
    "title": "Wanted Level",
-   "at": "2026-12-17T19:48:06+05:30",
+   "at": "2026-12-17T20:11:16+05:30",
    "ok": true
   },
   "horror/youtube": {
@@ -1016,35 +1016,35 @@
    "videos": 0,
    "handle": "@darrdiaries-yts",
    "title": "Darr Diaries",
-   "at": "2026-12-17T19:48:12+05:30",
+   "at": "2026-12-17T20:11:22+05:30",
    "ok": true
   },
   "aesthetic/facebook": {
    "followers": 0,
    "name": "Bliss N Glow",
    "url": "https://www.facebook.com/1363246033549819",
-   "at": "2026-12-17T19:47:59+05:30",
+   "at": "2026-12-17T20:11:10+05:30",
    "ok": true
   },
   "gta/facebook": {
    "followers": 0,
    "name": "Wanted Level",
    "url": "https://www.facebook.com/1381962041676039",
-   "at": "2026-12-17T19:48:06+05:30",
+   "at": "2026-12-17T20:11:16+05:30",
    "ok": true
   },
   "horror/instagram": {
    "followers": 2,
    "posts": 45,
    "username": "darrdiaries_yts",
-   "at": "2026-12-17T19:48:09+05:30",
+   "at": "2026-12-17T20:11:19+05:30",
    "ok": true
   },
   "horror/facebook": {
    "followers": 159,
    "name": "Darr Diaries",
    "url": "https://www.facebook.com/728218937273915",
-   "at": "2026-12-17T19:48:12+05:30",
+   "at": "2026-12-17T20:11:22+05:30",
    "ok": true
   }
  },
@@ -1055,7 +1055,7 @@
     "at": "2026-12-17T13:32:39+0000",
     "likes": 0,
     "comments": 0,
-    "views": 2,
+    "views": 10,
     "caption": "Romanticizing every city walk in effortless neutral layers ✨🤍\nWhich outfit would"
    },
    {
@@ -1150,6 +1150,14 @@
   "aesthetic/youtube": [],
   "gta/instagram": [
    {
+    "url": "https://www.instagram.com/reel/DhDZtJYJXJq/",
+    "at": "2026-12-17T14:33:33+0000",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "caption": "POV: picking the absolute worst getaway vehicle in GTA 6. 💀\nBro really thought h"
+   },
+   {
     "url": "https://www.instagram.com/reel/DhCp9uJKFxi/",
     "at": "2026-12-17T07:47:21+0000",
     "likes": 0,
@@ -1236,14 +1244,6 @@
     "comments": 0,
     "views": 0,
     "caption": "Modern problems require modern solutions 💀\n.\n.\n#gtav #gtafunny #gaming"
-   },
-   {
-    "url": "https://www.instagram.com/reel/Dg0VvTnzkvT/",
-    "at": "2026-12-11T18:10:16+0000",
-    "likes": 0,
-    "comments": 0,
-    "views": 0,
-    "caption": "POV: you realize GTA 6 physics won't let you flip your car back over 💀\nWho's tha"
    }
   ],
   "gta/youtube": [],
@@ -1348,6 +1348,14 @@
   ],
   "gta/facebook": [
    {
+    "url": "https://www.facebook.com/reel/1919402862410688/",
+    "at": "2026-12-17T14:34:40+0000",
+    "views": 0,
+    "likes": null,
+    "comments": null,
+    "caption": "POV: picking the absolute worst getaway vehicle in GTA 6. 💀\nBro really thought h"
+   },
+   {
     "url": "https://www.facebook.com/reel/1213209744395259/",
     "at": "2026-12-17T07:37:34+0000",
     "views": 0,
@@ -1434,14 +1442,6 @@
     "likes": null,
     "comments": null,
     "caption": "Modern problems require modern solutions 💀\n.\n.\n#gtav #gtafunny #gaming"
-   },
-   {
-    "url": "https://www.facebook.com/reel/1930091327986248/",
-    "at": "2026-12-11T17:44:50+0000",
-    "views": 0,
-    "likes": null,
-    "comments": null,
-    "caption": "POV: you realize GTA 6 physics won't let you flip your car back over 💀\nWho's tha"
    }
   ],
   "horror/instagram": [
@@ -1641,5 +1641,5 @@
    }
   ]
  },
- "updated": "2026-12-17T19:48:12+05:30"
+ "updated": "2026-12-17T20:11:22+05:30"
 }
