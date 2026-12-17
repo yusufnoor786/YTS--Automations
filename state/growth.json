@@ -345,127 +345,127 @@
    "hour": {
     "0": {
      "n": 2,
-     "sum": 0.549,
-     "mean": 0.275
+     "sum": 0.0,
+     "mean": 0.0
     },
     "20": {
      "n": 4,
-     "sum": 3.185,
-     "mean": 0.796
+     "sum": 2.086,
+     "mean": 0.522
     },
     "17": {
      "n": 4,
-     "sum": -1.386,
-     "mean": -0.347
+     "sum": -2.485,
+     "mean": -0.621
     },
     "21": {
      "n": 8,
-     "sum": 4.049,
-     "mean": 0.506
+     "sum": 1.852,
+     "mean": 0.231
     },
     "13": {
      "n": 4,
-     "sum": -0.693,
-     "mean": -0.173
+     "sum": -1.792,
+     "mean": -0.448
     },
     "12": {
      "n": 6,
-     "sum": 5.071,
-     "mean": 0.845
+     "sum": 3.423,
+     "mean": 0.571
     },
     "19": {
      "n": 8,
-     "sum": -1.099,
-     "mean": -0.137
+     "sum": -3.296,
+     "mean": -0.412
     },
     "22": {
      "n": 10,
-     "sum": 12.65,
-     "mean": 1.265
+     "sum": 9.903,
+     "mean": 0.99
     },
     "18": {
      "n": 4,
-     "sum": -0.405,
-     "mean": -0.101
+     "sum": -1.504,
+     "mean": -0.376
     },
     "23": {
      "n": 4,
-     "sum": 2.918,
-     "mean": 0.729
+     "sum": 1.819,
+     "mean": 0.455
     },
     "8": {
      "n": 6,
-     "sum": 4.548,
-     "mean": 0.758
+     "sum": 2.9,
+     "mean": 0.483
     },
     "10": {
-     "n": 12,
-     "sum": 13.706,
-     "mean": 1.142
+     "n": 14,
+     "sum": 16.521,
+     "mean": 1.18
     },
     "15": {
      "n": 6,
-     "sum": 2.487,
-     "mean": 0.415
+     "sum": 0.839,
+     "mean": 0.14
     },
     "11": {
      "n": 2,
-     "sum": 0.144,
-     "mean": 0.072
+     "sum": -0.405,
+     "mean": -0.203
     }
    },
    "style": {
     "short": {
      "n": 20,
-     "sum": 8.281,
-     "mean": 0.414
+     "sum": 2.788,
+     "mean": 0.139
     },
     "story": {
      "n": 10,
-     "sum": 2.852,
-     "mean": 0.285
+     "sum": 0.105,
+     "mean": 0.011
     },
     "curiosity": {
      "n": 6,
-     "sum": -0.144,
-     "mean": -0.024
+     "sum": -1.792,
+     "mean": -0.299
     },
     "question": {
-     "n": 22,
-     "sum": 21.244,
-     "mean": 0.966
+     "n": 24,
+     "sum": 21.312,
+     "mean": 0.888
     },
     "relatable": {
      "n": 10,
-     "sum": 7.464,
-     "mean": 0.746
+     "sum": 4.717,
+     "mean": 0.472
     },
     "trend": {
      "n": 12,
-     "sum": 6.026,
-     "mean": 0.502
+     "sum": 2.73,
+     "mean": 0.228
     }
    },
    "tags": {
     "6": {
      "n": 4,
-     "sum": 0.405,
-     "mean": 0.101
+     "sum": -0.693,
+     "mean": -0.173
     },
     "3": {
      "n": 22,
-     "sum": 7.976,
-     "mean": 0.363
+     "sum": 1.934,
+     "mean": 0.088
     },
     "10": {
      "n": 38,
-     "sum": 24.378,
-     "mean": 0.642
+     "sum": 13.941,
+     "mean": 0.367
     },
     "5": {
-     "n": 16,
-     "sum": 12.964,
-     "mean": 0.81
+     "n": 18,
+     "sum": 14.68,
+     "mean": 0.816
     }
    }
   }
@@ -484,7 +484,7 @@
   "horror": {
    "tags": "5",
    "style": "question",
-   "hour": "22"
+   "hour": "10"
   }
  },
  "changes": [
@@ -963,6 +963,10 @@
   {
    "at": "2026-12-16T20:42:20+05:30",
    "text": "[auto from research] horror: new 'trend' caption style → Fear-Bait: End every caption with an eerie question challenging the viewer's bravery to see if they would survi"
+  },
+  {
+   "at": "2026-12-17T10:11:43+05:30",
+   "text": "horror: best hour is now **10am** (score +1.18, 14 posts) — was 10pm"
   }
  ],
  "daily": {
@@ -1298,7 +1302,7 @@
     "horror/instagram": 2,
     "horror/facebook": 159
    },
-   "posts": 0
+   "posts": 2
   }
  },
  "last_weekly": "2026-12-15T23:05:34+05:30"
