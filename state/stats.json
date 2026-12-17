@@ -938,7 +938,7 @@
   "2026-12-17": {
    "aesthetic/instagram": {
     "followers": 2,
-    "posts": 53,
+    "posts": 54,
     "username": "bliss_nglow"
    },
    "aesthetic/facebook": {
@@ -980,9 +980,9 @@
  "latest": {
   "aesthetic/instagram": {
    "followers": 2,
-   "posts": 53,
+   "posts": 54,
    "username": "bliss_nglow",
-   "at": "2026-12-17T13:47:21+05:30",
+   "at": "2026-12-17T14:06:18+05:30",
    "ok": true
   },
   "aesthetic/youtube": {
@@ -991,14 +991,14 @@
    "videos": 0,
    "handle": "@blissnglowshorts",
    "title": "Bliss N Glow",
-   "at": "2026-12-17T13:47:25+05:30",
+   "at": "2026-12-17T14:06:23+05:30",
    "ok": true
   },
   "gta/instagram": {
    "followers": 7,
    "posts": 49,
    "username": "wanted_level_yts",
-   "at": "2026-12-17T13:47:28+05:30",
+   "at": "2026-12-17T14:06:28+05:30",
    "ok": true
   },
   "gta/youtube": {
@@ -1007,7 +1007,7 @@
    "videos": 0,
    "handle": "@wantedlevel-yts",
    "title": "Wanted Level",
-   "at": "2026-12-17T13:47:32+05:30",
+   "at": "2026-12-17T14:06:33+05:30",
    "ok": true
   },
   "horror/youtube": {
@@ -1016,46 +1016,54 @@
    "videos": 0,
    "handle": "@darrdiaries-yts",
    "title": "Darr Diaries",
-   "at": "2026-12-17T13:47:40+05:30",
+   "at": "2026-12-17T14:06:43+05:30",
    "ok": true
   },
   "aesthetic/facebook": {
    "followers": 0,
    "name": "Bliss N Glow",
    "url": "https://www.facebook.com/1363246033549819",
-   "at": "2026-12-17T13:47:24+05:30",
+   "at": "2026-12-17T14:06:23+05:30",
    "ok": true
   },
   "gta/facebook": {
    "followers": 0,
    "name": "Wanted Level",
    "url": "https://www.facebook.com/1381962041676039",
-   "at": "2026-12-17T13:47:32+05:30",
+   "at": "2026-12-17T14:06:32+05:30",
    "ok": true
   },
   "horror/instagram": {
    "followers": 2,
    "posts": 45,
    "username": "darrdiaries_yts",
-   "at": "2026-12-17T13:47:35+05:30",
+   "at": "2026-12-17T14:06:37+05:30",
    "ok": true
   },
   "horror/facebook": {
    "followers": 159,
    "name": "Darr Diaries",
    "url": "https://www.facebook.com/728218937273915",
-   "at": "2026-12-17T13:47:39+05:30",
+   "at": "2026-12-17T14:06:42+05:30",
    "ok": true
   }
  },
  "recent": {
   "aesthetic/instagram": [
    {
+    "url": "https://www.instagram.com/reel/DhCwa9KqCRU/",
+    "at": "2026-12-17T08:32:43+0000",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "caption": "I pack three days in advance just to stress over my airport outfit at the last m"
+   },
+   {
     "url": "https://www.instagram.com/reel/DhBOj9mJfQq/",
     "at": "2026-12-16T18:17:49+0000",
     "likes": 0,
     "comments": 0,
-    "views": 5,
+    "views": 6,
     "caption": "My biggest daily confession is trusting myself with iced coffee balanced right h"
    },
    {
@@ -1137,14 +1145,6 @@
     "comments": 0,
     "views": 106,
     "caption": "My camera roll is basically 90% vanity setups and self-care moments. ✨🤍\n\nWhat is"
-   },
-   {
-    "url": "https://www.instagram.com/reel/DgzMzSqINml/",
-    "at": "2026-12-11T07:32:50+0000",
-    "likes": 0,
-    "comments": 0,
-    "views": 104,
-    "caption": "Styling my favourite monochrome pieces for a quick city stroll. What’s your go-t"
    }
   ],
   "aesthetic/youtube": [],
@@ -1250,6 +1250,14 @@
   "horror/youtube": [],
   "aesthetic/facebook": [
    {
+    "url": "https://www.facebook.com/reel/1143229681666782/",
+    "at": "2026-12-17T08:33:29+0000",
+    "views": 0,
+    "likes": null,
+    "comments": null,
+    "caption": "I pack three days in advance just to stress over my airport outfit at the last m"
+   },
+   {
     "url": "https://www.facebook.com/reel/1042471261518964/",
     "at": "2026-12-16T18:02:34+0000",
     "views": 0,
@@ -1336,14 +1344,6 @@
     "likes": null,
     "comments": null,
     "caption": "My camera roll is basically 90% vanity setups and self-care moments. ✨🤍\n\nWhat is"
-   },
-   {
-    "url": "https://www.facebook.com/reel/2072980070081019/",
-    "at": "2026-12-11T07:33:42+0000",
-    "views": 0,
-    "likes": null,
-    "comments": null,
-    "caption": "Styling my favourite monochrome pieces for a quick city stroll. What’s your go-t"
    }
   ],
   "gta/facebook": [
@@ -1641,5 +1641,5 @@
    }
   ]
  },
- "updated": "2026-12-17T13:47:40+05:30"
+ "updated": "2026-12-17T14:06:43+05:30"
 }
