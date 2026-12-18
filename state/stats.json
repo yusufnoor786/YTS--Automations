@@ -1005,7 +1005,7 @@
    },
    "horror/instagram": {
     "followers": 2,
-    "posts": 47,
+    "posts": 48,
     "username": "darrdiaries_yts"
    },
    "horror/facebook": {
@@ -1023,7 +1023,7 @@
    "followers": 2,
    "posts": 57,
    "username": "bliss_nglow",
-   "at": "2026-12-18T21:47:34+05:30",
+   "at": "2026-12-18T22:12:11+05:30",
    "ok": true
   },
   "aesthetic/youtube": {
@@ -1032,14 +1032,14 @@
    "videos": 0,
    "handle": "@blissnglowshorts",
    "title": "Bliss N Glow",
-   "at": "2026-12-18T21:47:39+05:30",
+   "at": "2026-12-18T22:12:14+05:30",
    "ok": true
   },
   "gta/instagram": {
    "followers": 7,
    "posts": 52,
    "username": "wanted_level_yts",
-   "at": "2026-12-18T21:47:45+05:30",
+   "at": "2026-12-18T22:12:17+05:30",
    "ok": true
   },
   "gta/youtube": {
@@ -1048,7 +1048,7 @@
    "videos": 0,
    "handle": "@wantedlevel-yts",
    "title": "Wanted Level",
-   "at": "2026-12-18T21:47:52+05:30",
+   "at": "2026-12-18T22:12:20+05:30",
    "ok": true
   },
   "horror/youtube": {
@@ -1057,35 +1057,35 @@
    "videos": 0,
    "handle": "@darrdiaries-yts",
    "title": "Darr Diaries",
-   "at": "2026-12-18T21:48:03+05:30",
+   "at": "2026-12-18T22:12:27+05:30",
    "ok": true
   },
   "aesthetic/facebook": {
    "followers": 0,
    "name": "Bliss N Glow",
    "url": "https://www.facebook.com/1363246033549819",
-   "at": "2026-12-18T21:47:39+05:30",
+   "at": "2026-12-18T22:12:14+05:30",
    "ok": true
   },
   "gta/facebook": {
    "followers": 0,
    "name": "Wanted Level",
    "url": "https://www.facebook.com/1381962041676039",
-   "at": "2026-12-18T21:47:51+05:30",
+   "at": "2026-12-18T22:12:20+05:30",
    "ok": true
   },
   "horror/instagram": {
    "followers": 2,
-   "posts": 47,
+   "posts": 48,
    "username": "darrdiaries_yts",
-   "at": "2026-12-18T21:47:57+05:30",
+   "at": "2026-12-18T22:12:23+05:30",
    "ok": true
   },
   "horror/facebook": {
    "followers": 159,
    "name": "Darr Diaries",
    "url": "https://www.facebook.com/728218937273915",
-   "at": "2026-12-18T21:48:03+05:30",
+   "at": "2026-12-18T22:12:27+05:30",
    "ok": true
   }
  },
@@ -1487,6 +1487,14 @@
   ],
   "horror/instagram": [
    {
+    "url": "https://www.instagram.com/reel/DhGMMWaOKsy/",
+    "at": "2026-12-18T16:33:04+0000",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "caption": "Raat ko akela dekh screen se bahar nikal aayi chudailen. 😱\nAgar tumhare computer"
+   },
+   {
     "url": "https://www.instagram.com/reel/DhE52EQN6y9/",
     "at": "2026-12-18T04:33:30+0000",
     "likes": 2,
@@ -1499,7 +1507,7 @@
     "at": "2026-12-17T16:33:36+0000",
     "likes": 12,
     "comments": 0,
-    "views": 821,
+    "views": 824,
     "caption": "Raat 12 baje chhat par khule baal rakhna itna bhaari pad gaya... 🕯️\nSubah sirf g"
    },
    {
@@ -1573,17 +1581,17 @@
     "comments": 0,
     "views": 0,
     "caption": "POV: It's 2 AM and you check the baby monitor to see this staring back. 😱\nWho do"
-   },
-   {
-    "url": "https://www.instagram.com/reel/Dg2vbj_T0GL/",
-    "at": "2026-12-12T16:33:07+0000",
-    "likes": 0,
-    "comments": 0,
-    "views": 0,
-    "caption": "Never enter this hallway alone. 😱\n.\n.\n#darr #paranormal #scarystories"
    }
   ],
   "horror/facebook": [
+   {
+    "url": "https://www.facebook.com/reel/1720682076310626/",
+    "at": "2026-12-18T16:33:55+0000",
+    "views": 0,
+    "likes": null,
+    "comments": null,
+    "caption": "Raat ko akela dekh screen se bahar nikal aayi chudailen. 😱\nAgar tumhare computer"
+   },
    {
     "url": "https://www.facebook.com/reel/1485013500279583/",
     "at": "2026-12-18T04:35:40+0000",
@@ -1671,16 +1679,8 @@
     "likes": null,
     "comments": null,
     "caption": "POV: It's 2 AM and you check the baby monitor to see this staring back. 😱\nWho do"
-   },
-   {
-    "url": "https://www.facebook.com/reel/1034700169689152/",
-    "at": "2026-12-12T16:33:45+0000",
-    "views": 0,
-    "likes": null,
-    "comments": null,
-    "caption": "Never enter this hallway alone. 😱\n.\n.\n#darr #paranormal #scarystories"
    }
   ]
  },
- "updated": "2026-12-18T21:48:03+05:30"
+ "updated": "2026-12-18T22:12:27+05:30"
 }
