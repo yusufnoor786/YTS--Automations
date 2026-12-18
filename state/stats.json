@@ -992,7 +992,7 @@
    },
    "gta/instagram": {
     "followers": 7,
-    "posts": 51,
+    "posts": 52,
     "username": "wanted_level_yts"
    },
    "gta/facebook": {
@@ -1023,7 +1023,7 @@
    "followers": 2,
    "posts": 57,
    "username": "bliss_nglow",
-   "at": "2026-12-18T19:47:30+05:30",
+   "at": "2026-12-18T20:12:16+05:30",
    "ok": true
   },
   "aesthetic/youtube": {
@@ -1032,14 +1032,14 @@
    "videos": 0,
    "handle": "@blissnglowshorts",
    "title": "Bliss N Glow",
-   "at": "2026-12-18T19:47:33+05:30",
+   "at": "2026-12-18T20:12:20+05:30",
    "ok": true
   },
   "gta/instagram": {
    "followers": 7,
-   "posts": 51,
+   "posts": 52,
    "username": "wanted_level_yts",
-   "at": "2026-12-18T19:47:36+05:30",
+   "at": "2026-12-18T20:12:23+05:30",
    "ok": true
   },
   "gta/youtube": {
@@ -1048,7 +1048,7 @@
    "videos": 0,
    "handle": "@wantedlevel-yts",
    "title": "Wanted Level",
-   "at": "2026-12-18T19:47:39+05:30",
+   "at": "2026-12-18T20:12:26+05:30",
    "ok": true
   },
   "horror/youtube": {
@@ -1057,35 +1057,35 @@
    "videos": 0,
    "handle": "@darrdiaries-yts",
    "title": "Darr Diaries",
-   "at": "2026-12-18T19:47:45+05:30",
+   "at": "2026-12-18T20:12:32+05:30",
    "ok": true
   },
   "aesthetic/facebook": {
    "followers": 0,
    "name": "Bliss N Glow",
    "url": "https://www.facebook.com/1363246033549819",
-   "at": "2026-12-18T19:47:33+05:30",
+   "at": "2026-12-18T20:12:19+05:30",
    "ok": true
   },
   "gta/facebook": {
    "followers": 0,
    "name": "Wanted Level",
    "url": "https://www.facebook.com/1381962041676039",
-   "at": "2026-12-18T19:47:39+05:30",
+   "at": "2026-12-18T20:12:26+05:30",
    "ok": true
   },
   "horror/instagram": {
    "followers": 2,
    "posts": 47,
    "username": "darrdiaries_yts",
-   "at": "2026-12-18T19:47:42+05:30",
+   "at": "2026-12-18T20:12:29+05:30",
    "ok": true
   },
   "horror/facebook": {
    "followers": 159,
    "name": "Darr Diaries",
    "url": "https://www.facebook.com/728218937273915",
-   "at": "2026-12-18T19:47:45+05:30",
+   "at": "2026-12-18T20:12:32+05:30",
    "ok": true
   }
  },
@@ -1191,6 +1191,14 @@
   "aesthetic/youtube": [],
   "gta/instagram": [
    {
+    "url": "https://www.instagram.com/reel/DhF-lQkNShK/",
+    "at": "2026-12-18T14:34:08+0000",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "caption": "POV: You boot up GTA 6 and your first mission is doing errands for Lucia. 😭💐\n\nWo"
+   },
+   {
     "url": "https://www.instagram.com/reel/DhF3uZNBFx1/",
     "at": "2026-12-18T13:34:15+0000",
     "likes": 0,
@@ -1277,14 +1285,6 @@
     "comments": 0,
     "views": 0,
     "caption": "POV: you realize GTA 6 mechanics actually force you to change clothes to lose th"
-   },
-   {
-    "url": "https://www.instagram.com/reel/Dg22epch0vz/",
-    "at": "2026-12-12T17:34:43+0000",
-    "likes": 0,
-    "comments": 0,
-    "views": 120,
-    "caption": "This map looks absolutely insane 🗺️\n.\n.\n#gta6 #gtavi #vicecity #gta6gameplay #ro"
    }
   ],
   "gta/youtube": [],
@@ -1389,6 +1389,14 @@
   ],
   "gta/facebook": [
    {
+    "url": "https://www.facebook.com/reel/2604772116681800/",
+    "at": "2026-12-18T14:35:01+0000",
+    "views": 0,
+    "likes": null,
+    "comments": null,
+    "caption": "POV: You boot up GTA 6 and your first mission is doing errands for Lucia. 😭💐\n\nWo"
+   },
+   {
     "url": "https://www.facebook.com/reel/1743688490875622/",
     "at": "2026-12-18T13:35:22+0000",
     "views": 0,
@@ -1475,14 +1483,6 @@
     "likes": null,
     "comments": null,
     "caption": "POV: you realize GTA 6 mechanics actually force you to change clothes to lose th"
-   },
-   {
-    "url": "https://www.facebook.com/reel/1896349261387701/",
-    "at": "2026-12-12T17:35:44+0000",
-    "views": 198,
-    "likes": null,
-    "comments": null,
-    "caption": "This map looks absolutely insane 🗺️\n.\n.\n#gta6 #gtavi #vicecity #gta6gameplay #ro"
    }
   ],
   "horror/instagram": [
@@ -1682,5 +1682,5 @@
    }
   ]
  },
- "updated": "2026-12-18T19:47:45+05:30"
+ "updated": "2026-12-18T20:12:32+05:30"
 }
