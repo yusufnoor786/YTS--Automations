@@ -992,7 +992,7 @@
    },
    "gta/instagram": {
     "followers": 7,
-    "posts": 50,
+    "posts": 51,
     "username": "wanted_level_yts"
    },
    "gta/facebook": {
@@ -1023,7 +1023,7 @@
    "followers": 2,
    "posts": 57,
    "username": "bliss_nglow",
-   "at": "2026-12-18T18:47:39+05:30",
+   "at": "2026-12-18T19:07:00+05:30",
    "ok": true
   },
   "aesthetic/youtube": {
@@ -1032,14 +1032,14 @@
    "videos": 0,
    "handle": "@blissnglowshorts",
    "title": "Bliss N Glow",
-   "at": "2026-12-18T18:47:44+05:30",
+   "at": "2026-12-18T19:07:07+05:30",
    "ok": true
   },
   "gta/instagram": {
    "followers": 7,
-   "posts": 50,
+   "posts": 51,
    "username": "wanted_level_yts",
-   "at": "2026-12-18T18:47:48+05:30",
+   "at": "2026-12-18T19:07:13+05:30",
    "ok": true
   },
   "gta/youtube": {
@@ -1048,7 +1048,7 @@
    "videos": 0,
    "handle": "@wantedlevel-yts",
    "title": "Wanted Level",
-   "at": "2026-12-18T18:47:54+05:30",
+   "at": "2026-12-18T19:07:21+05:30",
    "ok": true
   },
   "horror/youtube": {
@@ -1057,35 +1057,35 @@
    "videos": 0,
    "handle": "@darrdiaries-yts",
    "title": "Darr Diaries",
-   "at": "2026-12-18T18:48:03+05:30",
+   "at": "2026-12-18T19:07:37+05:30",
    "ok": true
   },
   "aesthetic/facebook": {
    "followers": 0,
    "name": "Bliss N Glow",
    "url": "https://www.facebook.com/1363246033549819",
-   "at": "2026-12-18T18:47:44+05:30",
+   "at": "2026-12-18T19:07:06+05:30",
    "ok": true
   },
   "gta/facebook": {
    "followers": 0,
    "name": "Wanted Level",
    "url": "https://www.facebook.com/1381962041676039",
-   "at": "2026-12-18T18:47:53+05:30",
+   "at": "2026-12-18T19:07:21+05:30",
    "ok": true
   },
   "horror/instagram": {
    "followers": 2,
    "posts": 47,
    "username": "darrdiaries_yts",
-   "at": "2026-12-18T18:47:58+05:30",
+   "at": "2026-12-18T19:07:29+05:30",
    "ok": true
   },
   "horror/facebook": {
    "followers": 159,
    "name": "Darr Diaries",
    "url": "https://www.facebook.com/728218937273915",
-   "at": "2026-12-18T18:48:03+05:30",
+   "at": "2026-12-18T19:07:37+05:30",
    "ok": true
   }
  },
@@ -1191,6 +1191,14 @@
   "aesthetic/youtube": [],
   "gta/instagram": [
    {
+    "url": "https://www.instagram.com/reel/DhF3uZNBFx1/",
+    "at": "2026-12-18T13:34:15+0000",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "caption": "POV: That friend who swore they weren’t scared of deep water 😭🌊\nBro survived one"
+   },
+   {
     "url": "https://www.instagram.com/reel/DhDZtJYJXJq/",
     "at": "2026-12-17T14:33:33+0000",
     "likes": 0,
@@ -1277,14 +1285,6 @@
     "comments": 0,
     "views": 120,
     "caption": "This map looks absolutely insane 🗺️\n.\n.\n#gta6 #gtavi #vicecity #gta6gameplay #ro"
-   },
-   {
-    "url": "https://www.instagram.com/reel/Dg2ldBZKwVO/",
-    "at": "2026-12-12T15:17:13+0000",
-    "likes": 0,
-    "comments": 0,
-    "views": 0,
-    "caption": "Modern problems require modern solutions 💀\n.\n.\n#gtav #gtafunny #gaming"
    }
   ],
   "gta/youtube": [],
@@ -1389,6 +1389,14 @@
   ],
   "gta/facebook": [
    {
+    "url": "https://www.facebook.com/reel/1743688490875622/",
+    "at": "2026-12-18T13:35:22+0000",
+    "views": 0,
+    "likes": null,
+    "comments": null,
+    "caption": "POV: That friend who swore they weren’t scared of deep water 😭🌊\nBro survived one"
+   },
+   {
     "url": "https://www.facebook.com/reel/1919402862410688/",
     "at": "2026-12-17T14:34:40+0000",
     "views": 0,
@@ -1475,14 +1483,6 @@
     "likes": null,
     "comments": null,
     "caption": "This map looks absolutely insane 🗺️\n.\n.\n#gta6 #gtavi #vicecity #gta6gameplay #ro"
-   },
-   {
-    "url": "https://www.facebook.com/reel/2237142666907338/",
-    "at": "2026-12-12T14:37:16+0000",
-    "views": 0,
-    "likes": null,
-    "comments": null,
-    "caption": "Modern problems require modern solutions 💀\n.\n.\n#gtav #gtafunny #gaming"
    }
   ],
   "horror/instagram": [
@@ -1491,7 +1491,7 @@
     "at": "2026-12-18T04:33:30+0000",
     "likes": 2,
     "comments": 0,
-    "views": 228,
+    "views": 231,
     "caption": "She thought it was just her reflection... until the ghost smiled back. Would you"
    },
    {
@@ -1499,7 +1499,7 @@
     "at": "2026-12-17T16:33:36+0000",
     "likes": 12,
     "comments": 0,
-    "views": 804,
+    "views": 806,
     "caption": "Raat 12 baje chhat par khule baal rakhna itna bhaari pad gaya... 🕯️\nSubah sirf g"
    },
    {
@@ -1682,5 +1682,5 @@
    }
   ]
  },
- "updated": "2026-12-18T18:48:03+05:30"
+ "updated": "2026-12-18T19:07:37+05:30"
 }
