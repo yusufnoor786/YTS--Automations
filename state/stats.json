@@ -1046,7 +1046,7 @@
    },
    "horror/instagram": {
     "followers": 2,
-    "posts": 49,
+    "posts": 50,
     "username": "darrdiaries_yts"
    },
    "horror/facebook": {
@@ -1064,7 +1064,7 @@
    "followers": 2,
    "posts": 59,
    "username": "bliss_nglow",
-   "at": "2026-12-19T21:47:48+05:30",
+   "at": "2026-12-19T22:08:19+05:30",
    "ok": true
   },
   "aesthetic/youtube": {
@@ -1073,14 +1073,14 @@
    "videos": 0,
    "handle": "@blissnglowshorts",
    "title": "Bliss N Glow",
-   "at": "2026-12-19T21:47:51+05:30",
+   "at": "2026-12-19T22:08:24+05:30",
    "ok": true
   },
   "gta/instagram": {
    "followers": 8,
    "posts": 54,
    "username": "wanted_level_yts",
-   "at": "2026-12-19T21:47:54+05:30",
+   "at": "2026-12-19T22:08:28+05:30",
    "ok": true
   },
   "gta/youtube": {
@@ -1089,7 +1089,7 @@
    "videos": 0,
    "handle": "@wantedlevel-yts",
    "title": "Wanted Level",
-   "at": "2026-12-19T21:47:57+05:30",
+   "at": "2026-12-19T22:08:32+05:30",
    "ok": true
   },
   "horror/youtube": {
@@ -1098,35 +1098,35 @@
    "videos": 0,
    "handle": "@darrdiaries-yts",
    "title": "Darr Diaries",
-   "at": "2026-12-19T21:48:03+05:30",
+   "at": "2026-12-19T22:08:41+05:30",
    "ok": true
   },
   "aesthetic/facebook": {
    "followers": 0,
    "name": "Bliss N Glow",
    "url": "https://www.facebook.com/1363246033549819",
-   "at": "2026-12-19T21:47:51+05:30",
+   "at": "2026-12-19T22:08:23+05:30",
    "ok": true
   },
   "gta/facebook": {
    "followers": 0,
    "name": "Wanted Level",
    "url": "https://www.facebook.com/1381962041676039",
-   "at": "2026-12-19T21:47:56+05:30",
+   "at": "2026-12-19T22:08:32+05:30",
    "ok": true
   },
   "horror/instagram": {
    "followers": 2,
-   "posts": 49,
+   "posts": 50,
    "username": "darrdiaries_yts",
-   "at": "2026-12-19T21:47:59+05:30",
+   "at": "2026-12-19T22:08:37+05:30",
    "ok": true
   },
   "horror/facebook": {
    "followers": 159,
    "name": "Darr Diaries",
    "url": "https://www.facebook.com/728218937273915",
-   "at": "2026-12-19T21:48:02+05:30",
+   "at": "2026-12-19T22:08:41+05:30",
    "ok": true
   }
  },
@@ -1432,7 +1432,7 @@
    {
     "url": "https://www.facebook.com/reel/1852862379192338/",
     "at": "2026-12-19T14:35:14+0000",
-    "views": 138,
+    "views": 199,
     "likes": null,
     "comments": null,
     "caption": "Vice City SWAT got zero chill when you're cornered inside a stairwell! 🔥\nRun and"
@@ -1528,6 +1528,14 @@
   ],
   "horror/instagram": [
    {
+    "url": "https://www.instagram.com/reel/DhIxFa3tCXY/",
+    "at": "2026-12-19T16:34:05+0000",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "caption": "Ek aam sa game... lekin screen se sach me bahar aa gayi maut. 📱💀\n\nAgar tum Sunny"
+   },
+   {
     "url": "https://www.instagram.com/reel/DhHeqQjNnZU/",
     "at": "2026-12-19T04:33:43+0000",
     "likes": 0,
@@ -1614,17 +1622,17 @@
     "comments": 0,
     "views": 3,
     "caption": "Nobody noticed what her phone recorded until 2 AM... 🕯️\r\nRagini was definitely n"
-   },
-   {
-    "url": "https://www.instagram.com/reel/Dg5UNHVTxqm/",
-    "at": "2026-12-13T16:32:57+0000",
-    "likes": 0,
-    "comments": 0,
-    "views": 124,
-    "caption": "POV: That one friend who opens the cursed object even after being told not to 💀 "
    }
   ],
   "horror/facebook": [
+   {
+    "url": "https://www.facebook.com/reel/3926970934107261/",
+    "at": "2026-12-19T16:34:58+0000",
+    "views": 0,
+    "likes": null,
+    "comments": null,
+    "caption": "Ek aam sa game... lekin screen se sach me bahar aa gayi maut. 📱💀\n\nAgar tum Sunny"
+   },
    {
     "url": "https://www.facebook.com/reel/2236012294466800/",
     "at": "2026-12-19T04:34:38+0000",
@@ -1712,16 +1720,8 @@
     "likes": null,
     "comments": null,
     "caption": "Nobody noticed what her phone recorded until 2 AM... 🕯️\nRagini was definitely no"
-   },
-   {
-    "url": "https://www.facebook.com/reel/1543117107723750/",
-    "at": "2026-12-13T16:33:46+0000",
-    "views": 1,
-    "likes": null,
-    "comments": null,
-    "caption": "POV: That one friend who opens the cursed object even after being told not to 💀 "
    }
   ]
  },
- "updated": "2026-12-19T21:48:03+05:30"
+ "updated": "2026-12-19T22:08:41+05:30"
 }
