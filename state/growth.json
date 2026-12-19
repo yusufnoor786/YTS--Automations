@@ -118,9 +118,9 @@
      "mean": 0.491
     },
     "19": {
-     "n": 5,
-     "sum": 2.726,
-     "mean": 0.545
+     "n": 6,
+     "sum": 8.029,
+     "mean": 1.338
     },
     "20": {
      "n": 8,
@@ -195,9 +195,9 @@
      "mean": 0.66
     },
     "question": {
-     "n": 27,
-     "sum": 17.851,
-     "mean": 0.661
+     "n": 28,
+     "sum": 23.154,
+     "mean": 0.827
     },
     "curiosity": {
      "n": 12,
@@ -217,9 +217,9 @@
      "mean": 0.448
     },
     "10": {
-     "n": 13,
-     "sum": -0.117,
-     "mean": -0.009
+     "n": 14,
+     "sum": 5.187,
+     "mean": 0.37
     },
     "3": {
      "n": 44,
@@ -477,7 +477,7 @@
  },
  "leaders": {
   "aesthetic": {
-   "hour": "13",
+   "hour": "19",
    "tags": "5",
    "style": "question"
   },
@@ -1020,6 +1020,10 @@
   {
    "at": "2026-12-19T15:12:00+05:30",
    "text": "[auto from research] horror: new 'trend' caption style → Ominous Warning: Open with an eerie forbidden rule, narrate the rapid horror of breaking it, and end on a cliff-hange"
+  },
+  {
+   "at": "2026-12-19T19:17:53+05:30",
+   "text": "aesthetic: best hour is now **7pm** (score +1.34, 6 posts) — was 1pm"
   }
  ],
  "daily": {
