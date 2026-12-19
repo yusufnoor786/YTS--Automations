@@ -1046,7 +1046,7 @@
    },
    "horror/instagram": {
     "followers": 2,
-    "posts": 48,
+    "posts": 49,
     "username": "darrdiaries_yts"
    },
    "horror/facebook": {
@@ -1064,7 +1064,7 @@
    "followers": 2,
    "posts": 57,
    "username": "bliss_nglow",
-   "at": "2026-12-19T09:47:22+05:30",
+   "at": "2026-12-19T10:08:39+05:30",
    "ok": true
   },
   "aesthetic/youtube": {
@@ -1073,14 +1073,14 @@
    "videos": 0,
    "handle": "@blissnglowshorts",
    "title": "Bliss N Glow",
-   "at": "2026-12-19T09:47:26+05:30",
+   "at": "2026-12-19T10:08:43+05:30",
    "ok": true
   },
   "gta/instagram": {
    "followers": 7,
    "posts": 52,
    "username": "wanted_level_yts",
-   "at": "2026-12-19T09:47:29+05:30",
+   "at": "2026-12-19T10:08:46+05:30",
    "ok": true
   },
   "gta/youtube": {
@@ -1089,7 +1089,7 @@
    "videos": 0,
    "handle": "@wantedlevel-yts",
    "title": "Wanted Level",
-   "at": "2026-12-19T09:47:33+05:30",
+   "at": "2026-12-19T10:08:49+05:30",
    "ok": true
   },
   "horror/youtube": {
@@ -1098,35 +1098,35 @@
    "videos": 0,
    "handle": "@darrdiaries-yts",
    "title": "Darr Diaries",
-   "at": "2026-12-19T09:47:41+05:30",
+   "at": "2026-12-19T10:08:55+05:30",
    "ok": true
   },
   "aesthetic/facebook": {
    "followers": 0,
    "name": "Bliss N Glow",
    "url": "https://www.facebook.com/1363246033549819",
-   "at": "2026-12-19T09:47:26+05:30",
+   "at": "2026-12-19T10:08:43+05:30",
    "ok": true
   },
   "gta/facebook": {
    "followers": 0,
    "name": "Wanted Level",
    "url": "https://www.facebook.com/1381962041676039",
-   "at": "2026-12-19T09:47:33+05:30",
+   "at": "2026-12-19T10:08:49+05:30",
    "ok": true
   },
   "horror/instagram": {
    "followers": 2,
-   "posts": 48,
+   "posts": 49,
    "username": "darrdiaries_yts",
-   "at": "2026-12-19T09:47:36+05:30",
+   "at": "2026-12-19T10:08:52+05:30",
    "ok": true
   },
   "horror/facebook": {
    "followers": 159,
    "name": "Darr Diaries",
    "url": "https://www.facebook.com/728218937273915",
-   "at": "2026-12-19T09:47:41+05:30",
+   "at": "2026-12-19T10:08:55+05:30",
    "ok": true
   }
  },
@@ -1528,6 +1528,14 @@
   ],
   "horror/instagram": [
    {
+    "url": "https://www.instagram.com/reel/DhHeqQjNnZU/",
+    "at": "2026-12-19T04:33:43+0000",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "caption": "Teenagers walked through the graveyard at midnight and met something ancient.\n\nW"
+   },
+   {
     "url": "https://www.instagram.com/reel/DhGMMWaOKsy/",
     "at": "2026-12-18T16:33:04+0000",
     "likes": 0,
@@ -1540,7 +1548,7 @@
     "at": "2026-12-18T04:33:30+0000",
     "likes": 2,
     "comments": 0,
-    "views": 242,
+    "views": 244,
     "caption": "She thought it was just her reflection... until the ghost smiled back. Would you"
    },
    {
@@ -1614,17 +1622,17 @@
     "comments": 0,
     "views": 124,
     "caption": "POV: That one friend who opens the cursed object even after being told not to 💀 "
-   },
-   {
-    "url": "https://www.instagram.com/reel/Dg4CF6yImKV/",
-    "at": "2026-12-13T04:35:22+0000",
-    "likes": 0,
-    "comments": 0,
-    "views": 0,
-    "caption": "POV: It's 2 AM and you check the baby monitor to see this staring back. 😱\nWho do"
    }
   ],
   "horror/facebook": [
+   {
+    "url": "https://www.facebook.com/reel/2236012294466800/",
+    "at": "2026-12-19T04:34:38+0000",
+    "views": 0,
+    "likes": null,
+    "comments": null,
+    "caption": "Teenagers walked through the graveyard at midnight and met something ancient.\n\nW"
+   },
    {
     "url": "https://www.facebook.com/reel/1720682076310626/",
     "at": "2026-12-18T16:33:55+0000",
@@ -1712,16 +1720,8 @@
     "likes": null,
     "comments": null,
     "caption": "POV: That one friend who opens the cursed object even after being told not to 💀 "
-   },
-   {
-    "url": "https://www.facebook.com/reel/1180157378315670/",
-    "at": "2026-12-13T04:36:07+0000",
-    "views": 1,
-    "likes": null,
-    "comments": null,
-    "caption": "POV: It's 2 AM and you check the baby monitor to see this staring back. 😱\nWho do"
    }
   ]
  },
- "updated": "2026-12-19T09:47:41+05:30"
+ "updated": "2026-12-19T10:08:55+05:30"
 }
