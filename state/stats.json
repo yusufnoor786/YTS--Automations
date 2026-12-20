@@ -1061,7 +1061,7 @@
   "2026-12-20": {
    "aesthetic/instagram": {
     "followers": 2,
-    "posts": 60,
+    "posts": 61,
     "username": "bliss_nglow"
    },
    "aesthetic/facebook": {
@@ -1103,9 +1103,9 @@
  "latest": {
   "aesthetic/instagram": {
    "followers": 2,
-   "posts": 60,
+   "posts": 61,
    "username": "bliss_nglow",
-   "at": "2026-12-20T19:37:47+05:30",
+   "at": "2026-12-20T19:54:30+05:30",
    "ok": true
   },
   "aesthetic/youtube": {
@@ -1114,14 +1114,14 @@
    "videos": 0,
    "handle": "@blissnglowshorts",
    "title": "Bliss N Glow",
-   "at": "2026-12-20T19:37:50+05:30",
+   "at": "2026-12-20T19:54:36+05:30",
    "ok": true
   },
   "gta/instagram": {
    "followers": 8,
    "posts": 54,
    "username": "wanted_level_yts",
-   "at": "2026-12-20T19:37:53+05:30",
+   "at": "2026-12-20T19:54:41+05:30",
    "ok": true
   },
   "gta/youtube": {
@@ -1130,7 +1130,7 @@
    "videos": 0,
    "handle": "@wantedlevel-yts",
    "title": "Wanted Level",
-   "at": "2026-12-20T19:37:56+05:30",
+   "at": "2026-12-20T19:54:46+05:30",
    "ok": true
   },
   "horror/youtube": {
@@ -1139,40 +1139,48 @@
    "videos": 0,
    "handle": "@darrdiaries-yts",
    "title": "Darr Diaries",
-   "at": "2026-12-20T19:38:03+05:30",
+   "at": "2026-12-20T19:54:57+05:30",
    "ok": true
   },
   "aesthetic/facebook": {
    "followers": 0,
    "name": "Bliss N Glow",
    "url": "https://www.facebook.com/1363246033549819",
-   "at": "2026-12-20T19:37:50+05:30",
+   "at": "2026-12-20T19:54:35+05:30",
    "ok": true
   },
   "gta/facebook": {
    "followers": 0,
    "name": "Wanted Level",
    "url": "https://www.facebook.com/1381962041676039",
-   "at": "2026-12-20T19:37:56+05:30",
+   "at": "2026-12-20T19:54:46+05:30",
    "ok": true
   },
   "horror/instagram": {
    "followers": 3,
    "posts": 51,
    "username": "darrdiaries_yts",
-   "at": "2026-12-20T19:37:59+05:30",
+   "at": "2026-12-20T19:54:51+05:30",
    "ok": true
   },
   "horror/facebook": {
    "followers": 160,
    "name": "Darr Diaries",
    "url": "https://www.facebook.com/728218937273915",
-   "at": "2026-12-20T19:38:02+05:30",
+   "at": "2026-12-20T19:54:56+05:30",
    "ok": true
   }
  },
  "recent": {
   "aesthetic/instagram": [
+   {
+    "url": "https://www.instagram.com/reel/DhLGSBDTM9_/",
+    "at": "2026-12-20T14:17:38+0000",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "caption": "Building a soft life starts in the closet ✨🤍\n\nWhich look is your favorite?\n.\n.\n#"
+   },
    {
     "url": "https://www.instagram.com/reel/DhKe0oEuDqi/",
     "at": "2026-12-20T08:32:47+0000",
@@ -1260,14 +1268,6 @@
     "comments": 0,
     "views": 122,
     "caption": "POV: you started romanticizing your everyday peace 🤍✨\nWhen was the last time you"
-   },
-   {
-    "url": "https://www.instagram.com/reel/Dg7I6bKqBC-/",
-    "at": "2026-12-14T09:32:43+0000",
-    "likes": 0,
-    "comments": 0,
-    "views": 21,
-    "caption": "POV: Romanticizing your morning coffee walk because you deserve soft moments ✨🤍\n"
    }
   ],
   "aesthetic/youtube": [],
@@ -1365,7 +1365,7 @@
     "at": "2026-12-14T07:32:50+0000",
     "likes": 0,
     "comments": 0,
-    "views": 159,
+    "views": 160,
     "caption": "These marsh physics and foliage details are unreal. 🔥🌴\n\nHow much time are you sp"
    }
   ],
@@ -1764,5 +1764,5 @@
    }
   ]
  },
- "updated": "2026-12-20T19:38:03+05:30"
+ "updated": "2026-12-20T19:54:57+05:30"
 }
