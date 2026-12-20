@@ -1073,8 +1073,8 @@
     "posts": 0
    },
    "gta/instagram": {
-    "followers": 8,
-    "posts": 55,
+    "followers": 7,
+    "posts": 56,
     "username": "wanted_level_yts"
    },
    "gta/facebook": {
@@ -1087,7 +1087,7 @@
    },
    "horror/instagram": {
     "followers": 3,
-    "posts": 51,
+    "posts": 52,
     "username": "darrdiaries_yts"
    },
    "horror/facebook": {
@@ -1105,7 +1105,7 @@
    "followers": 2,
    "posts": 61,
    "username": "bliss_nglow",
-   "at": "2026-12-20T21:47:31+05:30",
+   "at": "2026-12-20T22:17:10+05:30",
    "ok": true
   },
   "aesthetic/youtube": {
@@ -1114,14 +1114,14 @@
    "videos": 0,
    "handle": "@blissnglowshorts",
    "title": "Bliss N Glow",
-   "at": "2026-12-20T21:47:37+05:30",
+   "at": "2026-12-20T22:17:14+05:30",
    "ok": true
   },
   "gta/instagram": {
-   "followers": 8,
-   "posts": 55,
+   "followers": 7,
+   "posts": 56,
    "username": "wanted_level_yts",
-   "at": "2026-12-20T21:47:43+05:30",
+   "at": "2026-12-20T22:17:17+05:30",
    "ok": true
   },
   "gta/youtube": {
@@ -1130,7 +1130,7 @@
    "videos": 0,
    "handle": "@wantedlevel-yts",
    "title": "Wanted Level",
-   "at": "2026-12-20T21:47:49+05:30",
+   "at": "2026-12-20T22:17:21+05:30",
    "ok": true
   },
   "horror/youtube": {
@@ -1139,35 +1139,35 @@
    "videos": 0,
    "handle": "@darrdiaries-yts",
    "title": "Darr Diaries",
-   "at": "2026-12-20T21:48:01+05:30",
+   "at": "2026-12-20T22:17:30+05:30",
    "ok": true
   },
   "aesthetic/facebook": {
    "followers": 0,
    "name": "Bliss N Glow",
    "url": "https://www.facebook.com/1363246033549819",
-   "at": "2026-12-20T21:47:37+05:30",
+   "at": "2026-12-20T22:17:13+05:30",
    "ok": true
   },
   "gta/facebook": {
    "followers": 0,
    "name": "Wanted Level",
    "url": "https://www.facebook.com/1381962041676039",
-   "at": "2026-12-20T21:47:48+05:30",
+   "at": "2026-12-20T22:17:21+05:30",
    "ok": true
   },
   "horror/instagram": {
    "followers": 3,
-   "posts": 51,
+   "posts": 52,
    "username": "darrdiaries_yts",
-   "at": "2026-12-20T21:47:54+05:30",
+   "at": "2026-12-20T22:17:25+05:30",
    "ok": true
   },
   "horror/facebook": {
    "followers": 160,
    "name": "Darr Diaries",
    "url": "https://www.facebook.com/728218937273915",
-   "at": "2026-12-20T21:48:00+05:30",
+   "at": "2026-12-20T22:17:30+05:30",
    "ok": true
   }
  },
@@ -1178,7 +1178,7 @@
     "at": "2026-12-20T14:17:38+0000",
     "likes": 0,
     "comments": 0,
-    "views": 64,
+    "views": 70,
     "caption": "Building a soft life starts in the closet ✨🤍\n\nWhich look is your favorite?\n.\n.\n#"
    },
    {
@@ -1273,11 +1273,19 @@
   "aesthetic/youtube": [],
   "gta/instagram": [
    {
+    "url": "https://www.instagram.com/reel/DhLV4SsgmLd/",
+    "at": "2026-12-20T16:33:54+0000",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "caption": "Betrayal runs deep in Vice City! 🚔 Left stranded with Lucia, chat chose instant "
+   },
+   {
     "url": "https://www.instagram.com/reel/DhLLvHbNJY0/",
     "at": "2026-12-20T15:17:30+0000",
     "likes": 0,
     "comments": 0,
-    "views": 99,
+    "views": 112,
     "caption": "Blasting through the endgame at neon speed. 🔥 Pure gamer grindset activated to b"
    },
    {
@@ -1359,14 +1367,6 @@
     "comments": 0,
     "views": 0,
     "caption": "POV: Your getaway driver takes the heist way too seriously 💀\nBro really pulled a"
-   },
-   {
-    "url": "https://www.instagram.com/reel/Dg7rTzzgTgo/",
-    "at": "2026-12-14T14:33:20+0000",
-    "likes": 0,
-    "comments": 0,
-    "views": 148,
-    "caption": "POV: You finally check Lucia's criminal profile in GTA 6 and realize she's built"
    }
   ],
   "gta/youtube": [],
@@ -1375,7 +1375,7 @@
    {
     "url": "https://www.facebook.com/reel/2319948188786676/",
     "at": "2026-12-20T14:06:28+0000",
-    "views": 107,
+    "views": 154,
     "likes": null,
     "comments": null,
     "caption": "Building a soft life starts in the closet ✨🤍\n\nWhich look is your favorite?\n.\n.\n#"
@@ -1471,9 +1471,17 @@
   ],
   "gta/facebook": [
    {
+    "url": "https://www.facebook.com/reel/2847377438997837/",
+    "at": "2026-12-20T16:34:42+0000",
+    "views": 3,
+    "likes": null,
+    "comments": null,
+    "caption": "Betrayal runs deep in Vice City! 🚔 Left stranded with Lucia, chat chose instant "
+   },
+   {
     "url": "https://www.facebook.com/reel/1893917278473090/",
     "at": "2026-12-20T14:37:09+0000",
-    "views": 12,
+    "views": 21,
     "likes": null,
     "comments": null,
     "caption": "Blasting through the endgame at neon speed. 🔥 Pure gamer grindset activated to b"
@@ -1557,17 +1565,17 @@
     "likes": null,
     "comments": null,
     "caption": "POV: Your getaway driver takes the heist way too seriously 💀\nBro really pulled a"
-   },
-   {
-    "url": "https://www.facebook.com/reel/1853205072386728/",
-    "at": "2026-12-14T14:34:26+0000",
-    "views": 261,
-    "likes": null,
-    "comments": null,
-    "caption": "POV: You finally check Lucia's criminal profile in GTA 6 and realize she's built"
    }
   ],
   "horror/instagram": [
+   {
+    "url": "https://www.instagram.com/reel/DhLWnL8gWgW/",
+    "at": "2026-12-20T16:40:19+0000",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "caption": "Raat ke 3 baje khula ek ajeeb laal darwaza... aur andar se aayi chudailon ki aaw"
+   },
    {
     "url": "https://www.instagram.com/reel/DhKDaX1K1sa/",
     "at": "2026-12-20T04:33:20+0000",
@@ -1655,17 +1663,17 @@
     "comments": 0,
     "views": 16,
     "caption": "Sheru ne dar ka samna kiya aur bhoot se dosti kar li. Would you dare to enter th"
-   },
-   {
-    "url": "https://www.instagram.com/reel/Dg75Ap6BWor/",
-    "at": "2026-12-14T16:33:08+0000",
-    "likes": 0,
-    "comments": 0,
-    "views": 31,
-    "caption": "Purane bhootia school ka khaufnaak sach... 👻\nKya dikha blackboard par jo sab bha"
    }
   ],
   "horror/facebook": [
+   {
+    "url": "https://www.facebook.com/reel/2106895796676662/",
+    "at": "2026-12-20T16:44:54+0000",
+    "views": 0,
+    "likes": null,
+    "comments": null,
+    "caption": "Raat ke 3 baje khula ek ajeeb laal darwaza... aur andar se aayi chudailon ki aaw"
+   },
    {
     "url": "https://www.facebook.com/reel/1638426984239820/",
     "at": "2026-12-20T04:35:30+0000",
@@ -1753,16 +1761,8 @@
     "likes": null,
     "comments": null,
     "caption": "Sheru ne dar ka samna kiya aur bhoot se dosti kar li. Would you dare to enter th"
-   },
-   {
-    "url": "https://www.facebook.com/reel/3531352477068865/",
-    "at": "2026-12-14T16:34:00+0000",
-    "views": 1,
-    "likes": null,
-    "comments": null,
-    "caption": "Purane bhootia school ka khaufnaak sach... 👻\nKya dikha blackboard par jo sab bha"
    }
   ]
  },
- "updated": "2026-12-20T21:48:01+05:30"
+ "updated": "2026-12-20T22:17:30+05:30"
 }

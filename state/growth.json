@@ -384,9 +384,9 @@
      "mean": -0.065
     },
     "22": {
-     "n": 16,
-     "sum": 21.839,
-     "mean": 1.365
+     "n": 18,
+     "sum": 24.378,
+     "mean": 1.354
     },
     "18": {
      "n": 4,
@@ -436,9 +436,9 @@
      "mean": 0.048
     },
     "question": {
-     "n": 32,
-     "sum": 38.154,
-     "mean": 1.192
+     "n": 34,
+     "sum": 40.693,
+     "mean": 1.197
     },
     "relatable": {
      "n": 12,
@@ -468,9 +468,9 @@
      "mean": 0.713
     },
     "5": {
-     "n": 28,
-     "sum": 26.678,
-     "mean": 0.953
+     "n": 30,
+     "sum": 29.217,
+     "mean": 0.974
     }
    }
   }
@@ -1401,7 +1401,7 @@
    "followers": {
     "aesthetic/instagram": 2,
     "aesthetic/youtube": 1,
-    "gta/instagram": 8,
+    "gta/instagram": 7,
     "gta/youtube": 0,
     "horror/youtube": 2,
     "aesthetic/facebook": 0,
@@ -1409,7 +1409,7 @@
     "horror/instagram": 3,
     "horror/facebook": 160
    },
-   "posts": 8
+   "posts": 12
   }
  },
  "last_weekly": "2026-12-15T23:05:34+05:30"
