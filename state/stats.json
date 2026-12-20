@@ -1098,6 +1098,47 @@
     "views": 0,
     "posts": 0
    }
+  },
+  "2026-12-21": {
+   "aesthetic/instagram": {
+    "followers": 2,
+    "posts": 61,
+    "username": "bliss_nglow"
+   },
+   "aesthetic/facebook": {
+    "followers": 0
+   },
+   "aesthetic/youtube": {
+    "followers": 1,
+    "views": 10,
+    "posts": 0
+   },
+   "gta/instagram": {
+    "followers": 7,
+    "posts": 56,
+    "username": "wanted_level_yts"
+   },
+   "gta/facebook": {
+    "followers": 0
+   },
+   "gta/youtube": {
+    "followers": 0,
+    "views": 0,
+    "posts": 0
+   },
+   "horror/instagram": {
+    "followers": 3,
+    "posts": 52,
+    "username": "darrdiaries_yts"
+   },
+   "horror/facebook": {
+    "followers": 160
+   },
+   "horror/youtube": {
+    "followers": 2,
+    "views": 0,
+    "posts": 0
+   }
   }
  },
  "latest": {
@@ -1105,7 +1146,7 @@
    "followers": 2,
    "posts": 61,
    "username": "bliss_nglow",
-   "at": "2026-12-20T23:47:35+05:30",
+   "at": "2026-12-21T00:02:45+05:30",
    "ok": true
   },
   "aesthetic/youtube": {
@@ -1114,14 +1155,14 @@
    "videos": 0,
    "handle": "@blissnglowshorts",
    "title": "Bliss N Glow",
-   "at": "2026-12-20T23:47:41+05:30",
+   "at": "2026-12-21T00:02:53+05:30",
    "ok": true
   },
   "gta/instagram": {
    "followers": 7,
    "posts": 56,
    "username": "wanted_level_yts",
-   "at": "2026-12-20T23:47:46+05:30",
+   "at": "2026-12-21T00:02:58+05:30",
    "ok": true
   },
   "gta/youtube": {
@@ -1130,7 +1171,7 @@
    "videos": 0,
    "handle": "@wantedlevel-yts",
    "title": "Wanted Level",
-   "at": "2026-12-20T23:47:52+05:30",
+   "at": "2026-12-21T00:03:08+05:30",
    "ok": true
   },
   "horror/youtube": {
@@ -1139,35 +1180,35 @@
    "videos": 0,
    "handle": "@darrdiaries-yts",
    "title": "Darr Diaries",
-   "at": "2026-12-20T23:48:02+05:30",
+   "at": "2026-12-21T00:03:20+05:30",
    "ok": true
   },
   "aesthetic/facebook": {
    "followers": 0,
    "name": "Bliss N Glow",
    "url": "https://www.facebook.com/1363246033549819",
-   "at": "2026-12-20T23:47:41+05:30",
+   "at": "2026-12-21T00:02:53+05:30",
    "ok": true
   },
   "gta/facebook": {
    "followers": 0,
    "name": "Wanted Level",
    "url": "https://www.facebook.com/1381962041676039",
-   "at": "2026-12-20T23:47:51+05:30",
+   "at": "2026-12-21T00:03:07+05:30",
    "ok": true
   },
   "horror/instagram": {
    "followers": 3,
    "posts": 52,
    "username": "darrdiaries_yts",
-   "at": "2026-12-20T23:47:57+05:30",
+   "at": "2026-12-21T00:03:13+05:30",
    "ok": true
   },
   "horror/facebook": {
    "followers": 160,
    "name": "Darr Diaries",
    "url": "https://www.facebook.com/728218937273915",
-   "at": "2026-12-20T23:48:02+05:30",
+   "at": "2026-12-21T00:03:19+05:30",
    "ok": true
   }
  },
@@ -1473,7 +1514,7 @@
    {
     "url": "https://www.facebook.com/reel/2847377438997837/",
     "at": "2026-12-20T16:34:42+0000",
-    "views": 97,
+    "views": 116,
     "likes": null,
     "comments": null,
     "caption": "Betrayal runs deep in Vice City! 🚔 Left stranded with Lucia, chat chose instant "
@@ -1481,7 +1522,7 @@
    {
     "url": "https://www.facebook.com/reel/1893917278473090/",
     "at": "2026-12-20T14:37:09+0000",
-    "views": 95,
+    "views": 97,
     "likes": null,
     "comments": null,
     "caption": "Blasting through the endgame at neon speed. 🔥 Pure gamer grindset activated to b"
@@ -1764,5 +1805,5 @@
    }
   ]
  },
- "updated": "2026-12-20T23:48:02+05:30"
+ "updated": "2026-12-21T00:03:20+05:30"
 }
