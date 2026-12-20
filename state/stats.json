@@ -1074,7 +1074,7 @@
    },
    "gta/instagram": {
     "followers": 8,
-    "posts": 54,
+    "posts": 55,
     "username": "wanted_level_yts"
    },
    "gta/facebook": {
@@ -1105,7 +1105,7 @@
    "followers": 2,
    "posts": 61,
    "username": "bliss_nglow",
-   "at": "2026-12-20T20:37:05+05:30",
+   "at": "2026-12-20T20:48:31+05:30",
    "ok": true
   },
   "aesthetic/youtube": {
@@ -1114,14 +1114,14 @@
    "videos": 0,
    "handle": "@blissnglowshorts",
    "title": "Bliss N Glow",
-   "at": "2026-12-20T20:37:09+05:30",
+   "at": "2026-12-20T20:48:38+05:30",
    "ok": true
   },
   "gta/instagram": {
    "followers": 8,
-   "posts": 54,
+   "posts": 55,
    "username": "wanted_level_yts",
-   "at": "2026-12-20T20:37:12+05:30",
+   "at": "2026-12-20T20:48:43+05:30",
    "ok": true
   },
   "gta/youtube": {
@@ -1130,7 +1130,7 @@
    "videos": 0,
    "handle": "@wantedlevel-yts",
    "title": "Wanted Level",
-   "at": "2026-12-20T20:37:16+05:30",
+   "at": "2026-12-20T20:48:49+05:30",
    "ok": true
   },
   "horror/youtube": {
@@ -1139,35 +1139,35 @@
    "videos": 0,
    "handle": "@darrdiaries-yts",
    "title": "Darr Diaries",
-   "at": "2026-12-20T20:37:23+05:30",
+   "at": "2026-12-20T20:49:01+05:30",
    "ok": true
   },
   "aesthetic/facebook": {
    "followers": 0,
    "name": "Bliss N Glow",
    "url": "https://www.facebook.com/1363246033549819",
-   "at": "2026-12-20T20:37:09+05:30",
+   "at": "2026-12-20T20:48:38+05:30",
    "ok": true
   },
   "gta/facebook": {
    "followers": 0,
    "name": "Wanted Level",
    "url": "https://www.facebook.com/1381962041676039",
-   "at": "2026-12-20T20:37:16+05:30",
+   "at": "2026-12-20T20:48:48+05:30",
    "ok": true
   },
   "horror/instagram": {
    "followers": 3,
    "posts": 51,
    "username": "darrdiaries_yts",
-   "at": "2026-12-20T20:37:19+05:30",
+   "at": "2026-12-20T20:48:55+05:30",
    "ok": true
   },
   "horror/facebook": {
    "followers": 160,
    "name": "Darr Diaries",
    "url": "https://www.facebook.com/728218937273915",
-   "at": "2026-12-20T20:37:22+05:30",
+   "at": "2026-12-20T20:49:01+05:30",
    "ok": true
   }
  },
@@ -1178,7 +1178,7 @@
     "at": "2026-12-20T14:17:38+0000",
     "likes": 0,
     "comments": 0,
-    "views": 33,
+    "views": 47,
     "caption": "Building a soft life starts in the closet ✨🤍\n\nWhich look is your favorite?\n.\n.\n#"
    },
    {
@@ -1273,6 +1273,14 @@
   "aesthetic/youtube": [],
   "gta/instagram": [
    {
+    "url": "https://www.instagram.com/reel/DhLLvHbNJY0/",
+    "at": "2026-12-20T15:17:30+0000",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "caption": "Blasting through the endgame at neon speed. 🔥 Pure gamer grindset activated to b"
+   },
+   {
     "url": "https://www.instagram.com/reel/DhIjWpsBows/",
     "at": "2026-12-19T14:34:01+0000",
     "likes": 0,
@@ -1359,14 +1367,6 @@
     "comments": 0,
     "views": 148,
     "caption": "POV: You finally check Lucia's criminal profile in GTA 6 and realize she's built"
-   },
-   {
-    "url": "https://www.instagram.com/reel/Dg67MHiz7xK/",
-    "at": "2026-12-14T07:32:50+0000",
-    "likes": 0,
-    "comments": 0,
-    "views": 160,
-    "caption": "These marsh physics and foliage details are unreal. 🔥🌴\n\nHow much time are you sp"
    }
   ],
   "gta/youtube": [],
@@ -1375,7 +1375,7 @@
    {
     "url": "https://www.facebook.com/reel/2319948188786676/",
     "at": "2026-12-20T14:06:28+0000",
-    "views": 0,
+    "views": 1,
     "likes": null,
     "comments": null,
     "caption": "Building a soft life starts in the closet ✨🤍\n\nWhich look is your favorite?\n.\n.\n#"
@@ -1764,5 +1764,5 @@
    }
   ]
  },
- "updated": "2026-12-20T20:37:23+05:30"
+ "updated": "2026-12-20T20:49:01+05:30"
 }
