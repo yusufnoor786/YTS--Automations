@@ -1115,7 +1115,7 @@
    },
    "gta/instagram": {
     "followers": 7,
-    "posts": 56,
+    "posts": 57,
     "username": "wanted_level_yts"
    },
    "gta/facebook": {
@@ -1146,7 +1146,7 @@
    "followers": 2,
    "posts": 61,
    "username": "bliss_nglow",
-   "at": "2026-12-21T10:22:53+05:30",
+   "at": "2026-12-21T10:36:46+05:30",
    "ok": true
   },
   "aesthetic/youtube": {
@@ -1155,14 +1155,14 @@
    "videos": 0,
    "handle": "@blissnglowshorts",
    "title": "Bliss N Glow",
-   "at": "2026-12-21T10:22:57+05:30",
+   "at": "2026-12-21T10:36:49+05:30",
    "ok": true
   },
   "gta/instagram": {
    "followers": 7,
-   "posts": 56,
+   "posts": 57,
    "username": "wanted_level_yts",
-   "at": "2026-12-21T10:23:00+05:30",
+   "at": "2026-12-21T10:36:52+05:30",
    "ok": true
   },
   "gta/youtube": {
@@ -1171,7 +1171,7 @@
    "videos": 0,
    "handle": "@wantedlevel-yts",
    "title": "Wanted Level",
-   "at": "2026-12-21T10:23:04+05:30",
+   "at": "2026-12-21T10:36:55+05:30",
    "ok": true
   },
   "horror/youtube": {
@@ -1180,35 +1180,35 @@
    "videos": 0,
    "handle": "@darrdiaries-yts",
    "title": "Darr Diaries",
-   "at": "2026-12-21T10:23:11+05:30",
+   "at": "2026-12-21T10:37:01+05:30",
    "ok": true
   },
   "aesthetic/facebook": {
    "followers": 0,
    "name": "Bliss N Glow",
    "url": "https://www.facebook.com/1363246033549819",
-   "at": "2026-12-21T10:22:56+05:30",
+   "at": "2026-12-21T10:36:49+05:30",
    "ok": true
   },
   "gta/facebook": {
    "followers": 0,
    "name": "Wanted Level",
    "url": "https://www.facebook.com/1381962041676039",
-   "at": "2026-12-21T10:23:03+05:30",
+   "at": "2026-12-21T10:36:55+05:30",
    "ok": true
   },
   "horror/instagram": {
    "followers": 3,
    "posts": 53,
    "username": "darrdiaries_yts",
-   "at": "2026-12-21T10:23:07+05:30",
+   "at": "2026-12-21T10:36:58+05:30",
    "ok": true
   },
   "horror/facebook": {
    "followers": 160,
    "name": "Darr Diaries",
    "url": "https://www.facebook.com/728218937273915",
-   "at": "2026-12-21T10:23:11+05:30",
+   "at": "2026-12-21T10:37:00+05:30",
    "ok": true
   }
  },
@@ -1314,6 +1314,14 @@
   "aesthetic/youtube": [],
   "gta/instagram": [
    {
+    "url": "https://www.instagram.com/reel/DhMrztnoA2U/",
+    "at": "2026-12-21T05:04:56+0000",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "caption": "GTA 6 crash physics are totally unhinged! 💥 Crushing traffic or derailing a spee"
+   },
+   {
     "url": "https://www.instagram.com/reel/DhLV4SsgmLd/",
     "at": "2026-12-20T16:33:54+0000",
     "likes": 0,
@@ -1400,14 +1408,6 @@
     "comments": 0,
     "views": 123,
     "caption": "POV: that one friend driving the getaway car in GTA 6 💀\nSwearing he's a pro driv"
-   },
-   {
-    "url": "https://www.instagram.com/reel/Dg89846ggMj/",
-    "at": "2026-12-15T02:47:04+0000",
-    "likes": 0,
-    "comments": 0,
-    "views": 0,
-    "caption": "POV: Your getaway driver takes the heist way too seriously 💀\nBro really pulled a"
    }
   ],
   "gta/youtube": [],
@@ -1805,5 +1805,5 @@
    }
   ]
  },
- "updated": "2026-12-21T10:23:11+05:30"
+ "updated": "2026-12-21T10:37:01+05:30"
 }
