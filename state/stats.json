@@ -1102,7 +1102,7 @@
   "2026-12-21": {
    "aesthetic/instagram": {
     "followers": 2,
-    "posts": 61,
+    "posts": 62,
     "username": "bliss_nglow"
    },
    "aesthetic/facebook": {
@@ -1144,9 +1144,9 @@
  "latest": {
   "aesthetic/instagram": {
    "followers": 2,
-   "posts": 61,
+   "posts": 62,
    "username": "bliss_nglow",
-   "at": "2026-12-21T12:47:24+05:30",
+   "at": "2026-12-21T13:13:49+05:30",
    "ok": true
   },
   "aesthetic/youtube": {
@@ -1155,14 +1155,14 @@
    "videos": 0,
    "handle": "@blissnglowshorts",
    "title": "Bliss N Glow",
-   "at": "2026-12-21T12:47:26+05:30",
+   "at": "2026-12-21T13:13:55+05:30",
    "ok": true
   },
   "gta/instagram": {
    "followers": 7,
    "posts": 57,
    "username": "wanted_level_yts",
-   "at": "2026-12-21T12:47:28+05:30",
+   "at": "2026-12-21T13:13:59+05:30",
    "ok": true
   },
   "gta/youtube": {
@@ -1171,7 +1171,7 @@
    "videos": 0,
    "handle": "@wantedlevel-yts",
    "title": "Wanted Level",
-   "at": "2026-12-21T12:47:31+05:30",
+   "at": "2026-12-21T13:14:04+05:30",
    "ok": true
   },
   "horror/youtube": {
@@ -1180,40 +1180,48 @@
    "videos": 0,
    "handle": "@darrdiaries-yts",
    "title": "Darr Diaries",
-   "at": "2026-12-21T12:47:35+05:30",
+   "at": "2026-12-21T13:14:15+05:30",
    "ok": true
   },
   "aesthetic/facebook": {
    "followers": 0,
    "name": "Bliss N Glow",
    "url": "https://www.facebook.com/1363246033549819",
-   "at": "2026-12-21T12:47:26+05:30",
+   "at": "2026-12-21T13:13:54+05:30",
    "ok": true
   },
   "gta/facebook": {
    "followers": 0,
    "name": "Wanted Level",
    "url": "https://www.facebook.com/1381962041676039",
-   "at": "2026-12-21T12:47:30+05:30",
+   "at": "2026-12-21T13:14:04+05:30",
    "ok": true
   },
   "horror/instagram": {
    "followers": 3,
    "posts": 53,
    "username": "darrdiaries_yts",
-   "at": "2026-12-21T12:47:33+05:30",
+   "at": "2026-12-21T13:14:09+05:30",
    "ok": true
   },
   "horror/facebook": {
    "followers": 160,
    "name": "Darr Diaries",
    "url": "https://www.facebook.com/728218937273915",
-   "at": "2026-12-21T12:47:35+05:30",
+   "at": "2026-12-21T13:14:14+05:30",
    "ok": true
   }
  },
  "recent": {
   "aesthetic/instagram": [
+   {
+    "url": "https://www.instagram.com/reel/DhM8vvUgGaf/",
+    "at": "2026-12-21T07:32:47+0000",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "caption": "Turning ordinary moments into pure magic ✨🥂\nWould you try this for your next gir"
+   },
    {
     "url": "https://www.instagram.com/reel/DhLGSBDTM9_/",
     "at": "2026-12-20T14:17:38+0000",
@@ -1301,14 +1309,6 @@
     "comments": 0,
     "views": 38,
     "caption": "I put on my headphones and the world just softens ✨\nWhat song is on repeat for y"
-   },
-   {
-    "url": "https://www.instagram.com/reel/Dg9ZImiTacx/",
-    "at": "2026-12-15T06:33:00+0000",
-    "likes": 2,
-    "comments": 0,
-    "views": 122,
-    "caption": "POV: you started romanticizing your everyday peace 🤍✨\nWhen was the last time you"
    }
   ],
   "aesthetic/youtube": [],
@@ -1414,6 +1414,14 @@
   "horror/youtube": [],
   "aesthetic/facebook": [
    {
+    "url": "https://www.facebook.com/reel/1495139982797634/",
+    "at": "2026-12-21T07:33:32+0000",
+    "views": 0,
+    "likes": null,
+    "comments": null,
+    "caption": "Turning ordinary moments into pure magic ✨🥂\nWould you try this for your next gir"
+   },
+   {
     "url": "https://www.facebook.com/reel/2319948188786676/",
     "at": "2026-12-20T14:06:28+0000",
     "views": 197,
@@ -1500,17 +1508,17 @@
     "likes": null,
     "comments": null,
     "caption": "I put on my headphones and the world just softens ✨\nWhat song is on repeat for y"
-   },
-   {
-    "url": "https://www.facebook.com/reel/1488106523431866/",
-    "at": "2026-12-15T06:33:44+0000",
-    "views": 19,
-    "likes": null,
-    "comments": null,
-    "caption": "POV: you started romanticizing your everyday peace 🤍✨\nWhen was the last time you"
    }
   ],
   "gta/facebook": [
+   {
+    "url": "https://www.facebook.com/reel/1826399495315520/",
+    "at": "2026-12-21T07:42:00+0000",
+    "views": 0,
+    "likes": null,
+    "comments": null,
+    "caption": "Hit the ramp full throttle and stole first place mid-air! ⚡️🏍️\nPure sweat mode p"
+   },
    {
     "url": "https://www.facebook.com/reel/1894957734868269/",
     "at": "2026-12-21T04:37:17+0000",
@@ -1598,14 +1606,6 @@
     "likes": null,
     "comments": null,
     "caption": "POV: You finally finish surviving Vice City missions and just want to relax. Wou"
-   },
-   {
-    "url": "https://www.facebook.com/reel/1050060071508761/",
-    "at": "2026-12-15T07:37:40+0000",
-    "views": 1,
-    "likes": null,
-    "comments": null,
-    "caption": "POV: that one friend driving the getaway car in GTA 6 💀\nSwearing he's a pro driv"
    }
   ],
   "horror/instagram": [
@@ -1805,5 +1805,5 @@
    }
   ]
  },
- "updated": "2026-12-21T12:47:35+05:30"
+ "updated": "2026-12-21T13:14:15+05:30"
 }
