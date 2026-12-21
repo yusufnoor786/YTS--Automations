@@ -14505,7 +14505,7 @@
      "shares": 0,
      "saved": 0,
      "views": 0,
-     "views_checked": "2026-12-21T13:37:29+05:30",
+     "views_checked": "2026-12-21T13:56:59+05:30",
      "dead": true,
      "dead_at": "2026-12-20T22:17:39+05:30"
     },
@@ -14521,7 +14521,7 @@
      "url": "https://www.facebook.com/reel/3926970934107261/",
      "story_id": "1035138332387087",
      "views": 1,
-     "views_checked": "2026-12-21T13:37:32+05:30"
+     "views_checked": "2026-12-21T13:57:01+05:30"
     }
    },
    "variant": {
@@ -14598,7 +14598,7 @@
      "shares": 0,
      "saved": 0,
      "views": 83,
-     "views_checked": "2026-12-21T13:37:24+05:30",
+     "views_checked": "2026-12-21T13:56:51+05:30",
      "dead": false
     },
     "facebook": {
@@ -14613,7 +14613,7 @@
      "url": "https://www.facebook.com/reel/2383817009124070/",
      "story_id": "1702795468156391",
      "views": 0,
-     "views_checked": "2026-12-21T13:37:25+05:30"
+     "views_checked": "2026-12-21T13:56:55+05:30"
     }
    },
    "variant": {
@@ -14694,7 +14694,7 @@
      "shares": 0,
      "saved": 0,
      "views": 134,
-     "views_checked": "2026-12-21T13:37:26+05:30",
+     "views_checked": "2026-12-21T13:56:56+05:30",
      "dead": false
     },
     "facebook": {
@@ -14709,7 +14709,7 @@
      "url": "https://www.facebook.com/reel/1852862379192338/",
      "story_id": "1040108181794821",
      "views": 213,
-     "views_checked": "2026-12-21T13:37:28+05:30"
+     "views_checked": "2026-12-21T13:56:58+05:30"
     }
    },
    "variant": {
@@ -14790,7 +14790,7 @@
      "shares": 0,
      "saved": 0,
      "views": 157,
-     "views_checked": "2026-12-21T13:37:24+05:30"
+     "views_checked": "2026-12-21T13:56:52+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -14804,7 +14804,7 @@
      "url": "https://www.facebook.com/reel/1504364834958409/",
      "story_id": "2336900850189157",
      "views": 0,
-     "views_checked": "2026-12-21T13:37:25+05:30"
+     "views_checked": "2026-12-21T13:56:55+05:30"
     }
    },
    "variant": {
@@ -14880,7 +14880,7 @@
      "shares": 0,
      "saved": 0,
      "views": 135,
-     "views_checked": "2026-12-21T13:37:26+05:30"
+     "views_checked": "2026-12-21T13:56:56+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -14894,7 +14894,7 @@
      "url": "https://www.facebook.com/reel/1893917278473090/",
      "story_id": "1671163204501814",
      "views": 144,
-     "views_checked": "2026-12-21T13:37:28+05:30"
+     "views_checked": "2026-12-21T13:56:58+05:30"
     }
    },
    "variant": {
@@ -14970,7 +14970,7 @@
      "shares": 0,
      "saved": 0,
      "views": 143,
-     "views_checked": "2026-12-21T13:37:30+05:30",
+     "views_checked": "2026-12-21T13:57:00+05:30",
      "dead": false
     },
     "facebook": {
@@ -14985,7 +14985,7 @@
      "url": "https://www.facebook.com/reel/1638426984239820/",
      "story_id": "4479399965652814",
      "views": 0,
-     "views_checked": "2026-12-21T13:37:32+05:30"
+     "views_checked": "2026-12-21T13:57:01+05:30"
     }
    },
    "variant": {
@@ -15063,7 +15063,7 @@
      "shares": 0,
      "saved": 0,
      "views": 0,
-     "views_checked": "2026-12-21T13:37:31+05:30"
+     "views_checked": "2026-12-21T13:57:00+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -15077,7 +15077,7 @@
      "url": "https://www.facebook.com/reel/2106895796676662/",
      "story_id": "2270712447130693",
      "views": 0,
-     "views_checked": "2026-12-21T13:37:33+05:30"
+     "views_checked": "2026-12-21T13:57:02+05:30"
     }
    },
    "variant": {
@@ -15178,7 +15178,7 @@
      "url": "https://www.facebook.com/reel/2319948188786676/",
      "story_id": "1192512436490015",
      "views": 197,
-     "views_checked": "2026-12-21T13:37:25+05:30"
+     "views_checked": "2026-12-21T13:56:55+05:30"
     },
     "instagram": {
      "status": "posted",
@@ -15196,7 +15196,7 @@
      "shares": 0,
      "saved": 0,
      "views": 112,
-     "views_checked": "2026-12-21T13:37:24+05:30"
+     "views_checked": "2026-12-21T13:56:53+05:30"
     }
    },
    "variant": {
@@ -15272,13 +15272,13 @@
      "id": "17922752565506905",
      "url": "https://www.instagram.com/reel/DhM8vvUgGaf/",
      "story_id": "18114816704284135",
-     "reach": 0,
-     "watch_s": 0.0,
-     "skip": 0.0,
+     "reach": 35,
+     "watch_s": 4.4,
+     "skip": 27.4,
      "shares": 0,
      "saved": 0,
-     "views": 33,
-     "views_checked": "2026-12-21T13:37:25+05:30"
+     "views": 109,
+     "views_checked": "2026-12-21T13:56:54+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -15291,8 +15291,8 @@
      "id": "1495139982797634",
      "url": "https://www.facebook.com/reel/1495139982797634/",
      "story_id": "1043172201478239",
-     "views": 0,
-     "views_checked": "2026-12-21T13:37:25+05:30"
+     "views": 1,
+     "views_checked": "2026-12-21T13:56:55+05:30"
     }
    },
    "variant": {
@@ -15370,7 +15370,7 @@
      "shares": 0,
      "saved": 0,
      "views": 16,
-     "views_checked": "2026-12-21T13:37:26+05:30"
+     "views_checked": "2026-12-21T13:56:57+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -15384,7 +15384,7 @@
      "url": "https://www.facebook.com/reel/2847377438997837/",
      "story_id": "2494461437750748",
      "views": 199,
-     "views_checked": "2026-12-21T13:37:28+05:30"
+     "views_checked": "2026-12-21T13:56:58+05:30"
     }
    },
    "variant": {
@@ -15462,7 +15462,7 @@
      "shares": 0,
      "saved": 0,
      "views": 0,
-     "views_checked": "2026-12-21T13:37:28+05:30"
+     "views_checked": "2026-12-21T13:56:57+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -15476,7 +15476,7 @@
      "url": "https://www.facebook.com/reel/1894957734868269/",
      "story_id": "1540305324585208",
      "views": 0,
-     "views_checked": "2026-12-21T13:37:28+05:30"
+     "views_checked": "2026-12-21T13:56:59+05:30"
     }
    },
    "variant": {
@@ -15557,7 +15557,7 @@
      "shares": 0,
      "saved": 0,
      "views": 0,
-     "views_checked": "2026-12-21T13:37:32+05:30"
+     "views_checked": "2026-12-21T13:57:01+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -15571,7 +15571,7 @@
      "url": "https://www.facebook.com/reel/2424195288119970/",
      "story_id": "2365541794289436",
      "views": 0,
-     "views_checked": "2026-12-21T13:37:33+05:30"
+     "views_checked": "2026-12-21T13:57:02+05:30"
     }
    },
    "variant": {
@@ -15680,10 +15680,22 @@
    "duplicate_of": null,
    "platforms": {
     "instagram": {
-     "status": "publishing",
+     "status": "posted",
      "attempts": 0,
-     "updated": "2026-12-21T13:35:02+05:30",
-     "container_id": "17963635107259364"
+     "updated": "2026-12-21T13:48:22+05:30",
+     "container_id": "17963635917259364",
+     "at": "2026-12-21T13:48:22+05:30",
+     "day": "2026-12-21",
+     "id": "18112255886314667",
+     "url": "https://www.instagram.com/reel/DhNB8wEhlvo/",
+     "story_id": "18076836095790786",
+     "reach": 0,
+     "watch_s": 0.0,
+     "skip": 0.0,
+     "shares": 0,
+     "saved": 0,
+     "views": 0,
+     "views_checked": "2026-12-21T13:56:57+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -15697,7 +15709,7 @@
      "url": "https://www.facebook.com/reel/1826399495315520/",
      "story_id": "2096117091086595",
      "views": 0,
-     "views_checked": "2026-12-21T13:37:29+05:30"
+     "views_checked": "2026-12-21T13:56:59+05:30"
     }
    },
    "variant": {
@@ -15766,58 +15778,52 @@
     "tags": 5
    },
    "prepared_at": "2026-12-21T13:07:09+05:30"
+  },
+  "19db54912027bcef38c8082c685d1ad0": {
+   "file_id": "1lwa9SPbs_A0MJXgGcJ6hki2pW2tLoTo5",
+   "name": "Assetsgalaxy (583).mp4",
+   "niche": "gta",
+   "first_seen": "2026-12-21T13:49:22+05:30",
+   "phash": [
+    9236894664803352,
+    7681673682177615105,
+    14403570179299250790
+   ],
+   "caption": {
+    "ig_caption": "Can't stop this freight train no matter what you drop on the tracks. 🔥\nWould you try this stunt?\n.\n.\n#gtavi #gta6 #vicecity #gamingreels #rockstargames #gta6gameplay #gamingshorts #jasonduval #gta6leaks #gaming",
+    "yt_title": "Dump Truck vs Train in GTA 6! #shorts",
+    "yt_description": "We tested if a massive dump truck could stop a train in GTA 6. Watch what happens when they collide!\n\n#gta6 #gtavi #dumptruckvstrain #gta6gameplay #rockstargames",
+    "yt_tags": [
+     "gta6",
+     "gtavi",
+     "dumptruckvstrain",
+     "gta6gameplay",
+     "rockstargames",
+     "vicecity",
+     "gta6physics",
+     "gtatrain",
+     "gta",
+     "gaming",
+     "gtaonline",
+     "gamingshorts",
+     "shorts"
+    ],
+    "screen_hook": "DUMP TRUCK VS TRAIN",
+    "summary": "A giant dump truck tries to block a moving train on the tracks and gets completely pushed aside.",
+    "best_start": 4.0,
+    "source": "gemini-video",
+    "v": 2
+   },
+   "duplicate_of": null,
+   "platforms": {},
+   "variant": {
+    "style": "trend",
+    "tags": 10
+   },
+   "prepared_at": "2026-12-21T13:55:55+05:30"
   }
  },
  "runs": [
-  {
-   "type": "post",
-   "errors": 0,
-   "rows": [
-    [
-     "aesthetic",
-     "instagram",
-     "LED2B9~1.MP4",
-     "✅ https://www.instagram.com/reel/DhH5_2fzqrE/"
-    ],
-    [
-     "aesthetic",
-     "instagram story",
-     "LED2B9~1.MP4",
-     "✅ shared to Story"
-    ],
-    [
-     "aesthetic",
-     "facebook",
-     "LED2B9~1.MP4",
-     "✅ https://www.facebook.com/reel/2383817009124070/"
-    ],
-    [
-     "aesthetic",
-     "facebook story",
-     "LED2B9~1.MP4",
-     "✅ shared to Story"
-    ],
-    [
-     "aesthetic",
-     "next",
-     "LEA8B4~1.MP4",
-     "🧠 AI watched it — hook: POURING ESPRESSO OVER PINK MILK"
-    ],
-    [
-     "gta",
-     "all",
-     "—",
-     "nothing due — next slot 8pm (today: 1pm, 8pm)"
-    ],
-    [
-     "horror",
-     "all",
-     "—",
-     "nothing due — next slot 10pm (today: 10am, 10pm)"
-    ]
-   ],
-   "at": "2026-12-19T14:05:51+05:30"
-  },
   {
    "type": "post",
    "errors": 0,
@@ -21110,6 +21116,49 @@
     ]
    ],
    "at": "2026-12-21T13:36:52+05:30"
+  },
+  {
+   "type": "post",
+   "errors": 0,
+   "rows": [
+    [
+     "aesthetic",
+     "all",
+     "—",
+     "nothing due — next slot 7pm (today: 1pm, 7pm)"
+    ],
+    [
+     "gta",
+     "instagram",
+     "Assetsgalaxy (580).mp4",
+     "✅ https://www.instagram.com/reel/DhNB8wEhlvo/"
+    ],
+    [
+     "gta",
+     "instagram story",
+     "Assetsgalaxy (580).mp4",
+     "✅ shared to Story"
+    ],
+    [
+     "gta",
+     "facebook",
+     "—",
+     "daily limit reached (2)"
+    ],
+    [
+     "gta",
+     "next",
+     "Assetsgalaxy (583).mp4",
+     "🧠 AI watched it — hook: DUMP TRUCK VS TRAIN"
+    ],
+    [
+     "horror",
+     "all",
+     "—",
+     "nothing due — next slot 10pm (today: 10am, 10pm)"
+    ]
+   ],
+   "at": "2026-12-21T13:56:06+05:30"
   }
  ],
  "stock": {
@@ -21119,7 +21168,7 @@
  },
  "inventory": {
   "aesthetic": {
-   "at": "2026-12-21T13:36:56+05:30",
+   "at": "2026-12-21T13:56:14+05:30",
    "in_drive": 2041,
    "inbox": 1982,
    "posted_folder": 54,
@@ -21154,7 +21203,7 @@
    "due_now": false
   },
   "gta": {
-   "at": "2026-12-21T13:36:57+05:30",
+   "at": "2026-12-21T13:56:17+05:30",
    "in_drive": 617,
    "inbox": 559,
    "posted_folder": 57,
@@ -21162,16 +21211,16 @@
    "failed": 0,
    "new": 551,
    "left": {
-    "instagram": 552,
+    "instagram": 551,
     "facebook": 551
    },
    "posted": {
-    "instagram": 56,
+    "instagram": 57,
     "facebook": 57,
     "youtube": 0
    },
    "posted_today": {
-    "instagram": 1,
+    "instagram": 2,
     "facebook": 2,
     "youtube": 0
    },
@@ -21185,11 +21234,11 @@
     10,
     13
    ],
-   "next_hour": 13,
-   "due_now": true
+   "next_hour": null,
+   "due_now": false
   },
   "horror": {
-   "at": "2026-12-21T13:36:59+05:30",
+   "at": "2026-12-21T13:56:22+05:30",
    "in_drive": 866,
    "inbox": 812,
    "posted_folder": 53,
