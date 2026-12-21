@@ -14796,7 +14796,7 @@
      "shares": 0,
      "saved": 0,
      "views": 157,
-     "views_checked": "2026-12-21T22:08:52+05:30",
+     "views_checked": "2026-12-21T22:19:38+05:30",
      "dead": false
     },
     "facebook": {
@@ -14811,7 +14811,7 @@
      "url": "https://www.facebook.com/reel/1504364834958409/",
      "story_id": "2336900850189157",
      "views": 0,
-     "views_checked": "2026-12-21T22:08:54+05:30"
+     "views_checked": "2026-12-21T22:19:40+05:30"
     }
    },
    "variant": {
@@ -14887,7 +14887,7 @@
      "shares": 0,
      "saved": 0,
      "views": 135,
-     "views_checked": "2026-12-21T22:08:55+05:30",
+     "views_checked": "2026-12-21T22:19:41+05:30",
      "dead": false
     },
     "facebook": {
@@ -14902,7 +14902,7 @@
      "url": "https://www.facebook.com/reel/1893917278473090/",
      "story_id": "1671163204501814",
      "views": 144,
-     "views_checked": "2026-12-21T22:08:57+05:30"
+     "views_checked": "2026-12-21T22:19:42+05:30"
     }
    },
    "variant": {
@@ -14978,7 +14978,7 @@
      "shares": 0,
      "saved": 0,
      "views": 143,
-     "views_checked": "2026-12-21T22:08:59+05:30",
+     "views_checked": "2026-12-21T22:19:43+05:30",
      "dead": false
     },
     "facebook": {
@@ -14993,7 +14993,7 @@
      "url": "https://www.facebook.com/reel/1638426984239820/",
      "story_id": "4479399965652814",
      "views": 0,
-     "views_checked": "2026-12-21T22:09:00+05:30"
+     "views_checked": "2026-12-21T22:19:45+05:30"
     }
    },
    "variant": {
@@ -15071,7 +15071,9 @@
      "shares": 0,
      "saved": 0,
      "views": 0,
-     "views_checked": "2026-12-21T22:08:59+05:30"
+     "views_checked": "2026-12-21T22:19:44+05:30",
+     "dead": true,
+     "dead_at": "2026-12-21T22:19:44+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -15085,7 +15087,7 @@
      "url": "https://www.facebook.com/reel/2106895796676662/",
      "story_id": "2270712447130693",
      "views": 0,
-     "views_checked": "2026-12-21T22:09:00+05:30"
+     "views_checked": "2026-12-21T22:19:45+05:30"
     }
    },
    "variant": {
@@ -15186,7 +15188,7 @@
      "url": "https://www.facebook.com/reel/2319948188786676/",
      "story_id": "1192512436490015",
      "views": 197,
-     "views_checked": "2026-12-21T22:08:54+05:30"
+     "views_checked": "2026-12-21T22:19:40+05:30"
     },
     "instagram": {
      "status": "posted",
@@ -15204,7 +15206,7 @@
      "shares": 0,
      "saved": 0,
      "views": 112,
-     "views_checked": "2026-12-21T22:08:52+05:30",
+     "views_checked": "2026-12-21T22:19:38+05:30",
      "dead": false
     }
    },
@@ -15287,7 +15289,7 @@
      "shares": 0,
      "saved": 0,
      "views": 179,
-     "views_checked": "2026-12-21T22:08:53+05:30"
+     "views_checked": "2026-12-21T22:19:39+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -15301,7 +15303,7 @@
      "url": "https://www.facebook.com/reel/1495139982797634/",
      "story_id": "1043172201478239",
      "views": 3,
-     "views_checked": "2026-12-21T22:08:54+05:30"
+     "views_checked": "2026-12-21T22:19:40+05:30"
     }
    },
    "variant": {
@@ -15379,7 +15381,7 @@
      "shares": 0,
      "saved": 0,
      "views": 17,
-     "views_checked": "2026-12-21T22:08:55+05:30",
+     "views_checked": "2026-12-21T22:19:41+05:30",
      "dead": false
     },
     "facebook": {
@@ -15394,7 +15396,7 @@
      "url": "https://www.facebook.com/reel/2847377438997837/",
      "story_id": "2494461437750748",
      "views": 199,
-     "views_checked": "2026-12-21T22:08:57+05:30"
+     "views_checked": "2026-12-21T22:19:43+05:30"
     }
    },
    "variant": {
@@ -15472,7 +15474,7 @@
      "shares": 0,
      "saved": 0,
      "views": 0,
-     "views_checked": "2026-12-21T22:08:56+05:30"
+     "views_checked": "2026-12-21T22:19:42+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -15486,7 +15488,7 @@
      "url": "https://www.facebook.com/reel/1894957734868269/",
      "story_id": "1540305324585208",
      "views": 0,
-     "views_checked": "2026-12-21T22:08:57+05:30"
+     "views_checked": "2026-12-21T22:19:43+05:30"
     }
    },
    "variant": {
@@ -15567,7 +15569,7 @@
      "shares": 0,
      "saved": 0,
      "views": 0,
-     "views_checked": "2026-12-21T22:08:59+05:30"
+     "views_checked": "2026-12-21T22:19:44+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -15581,7 +15583,7 @@
      "url": "https://www.facebook.com/reel/2424195288119970/",
      "story_id": "2365541794289436",
      "views": 0,
-     "views_checked": "2026-12-21T22:09:01+05:30"
+     "views_checked": "2026-12-21T22:19:45+05:30"
     }
    },
    "variant": {
@@ -15646,10 +15648,22 @@
    "duplicate_of": null,
    "platforms": {
     "instagram": {
-     "status": "publishing",
+     "status": "posted",
      "attempts": 0,
-     "updated": "2026-12-21T22:05:15+05:30",
-     "container_id": "17873999271696997"
+     "updated": "2026-12-21T22:17:35+05:30",
+     "container_id": "17873999271696997",
+     "at": "2026-12-21T22:17:35+05:30",
+     "day": "2026-12-21",
+     "id": "18125655613964074",
+     "url": "https://www.instagram.com/reel/DhN64RjqaXS/",
+     "recovered": true,
+     "reach": 0,
+     "watch_s": 0.0,
+     "skip": 0.0,
+     "shares": 0,
+     "saved": 0,
+     "views": 0,
+     "views_checked": "2026-12-21T22:19:44+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -15663,7 +15677,7 @@
      "url": "https://www.facebook.com/reel/2082613785788375/",
      "story_id": "1641319977678138",
      "views": 0,
-     "views_checked": "2026-12-21T22:09:01+05:30"
+     "views_checked": "2026-12-21T22:19:45+05:30"
     }
    },
    "variant": {
@@ -15741,7 +15755,7 @@
      "shares": 0,
      "saved": 0,
      "views": 125,
-     "views_checked": "2026-12-21T22:08:56+05:30"
+     "views_checked": "2026-12-21T22:19:42+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -15755,7 +15769,7 @@
      "url": "https://www.facebook.com/reel/1826399495315520/",
      "story_id": "2096117091086595",
      "views": 0,
-     "views_checked": "2026-12-21T22:08:57+05:30"
+     "views_checked": "2026-12-21T22:19:43+05:30"
     }
    },
    "variant": {
@@ -15831,11 +15845,11 @@
      "story_id": "18344068885274477",
      "reach": 87,
      "watch_s": 3.4,
-     "skip": 73.2,
+     "skip": 72.3,
      "shares": 0,
      "saved": 0,
-     "views": 95,
-     "views_checked": "2026-12-21T22:08:53+05:30"
+     "views": 96,
+     "views_checked": "2026-12-21T22:19:39+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -15849,7 +15863,7 @@
      "url": "https://www.facebook.com/reel/1219702093952177/",
      "story_id": "1715900726738877",
      "views": 8,
-     "views_checked": "2026-12-21T22:08:55+05:30"
+     "views_checked": "2026-12-21T22:19:40+05:30"
     }
    },
    "variant": {
@@ -15958,58 +15972,54 @@
     "tags": 6
    },
    "prepared_at": "2026-12-21T19:08:12+05:30"
+  },
+  "fdbd9e46820b543528eba7e30f9295d4": {
+   "file_id": "16a79FirJSF0c5gzcD7EV7kgha_G2R3Cj",
+   "name": "168.mp4",
+   "niche": "horror",
+   "first_seen": "2026-12-21T22:17:38+05:30",
+   "phash": [
+    13332650870644642323,
+    2238024368411777309,
+    1085142313035245170
+   ],
+   "caption": {
+    "ig_caption": "Never ignore the warning signs. 🩸👻\n.\n.\n#hindihorror #horrorstories #scarystories #darr #paranormal #horrorshorts",
+    "yt_title": "Forbidden Water Park Horror: She Never Returned #shorts",
+    "yt_description": "Reema and her friends entered a banned water park, but the slide led straight into a nightmare.\n\n#hindihorrorstories #scarywaterpark #darrdiaries #horrorshorts #bhootkikahani",
+    "yt_tags": [
+     "hindihorrorstories",
+     "scarywaterpark",
+     "darrdiaries",
+     "horrorshorts",
+     "bhootkikahani",
+     "paranormalactivity",
+     "ghoststorieshindi",
+     "creepywaterslide",
+     "horror",
+     "scary",
+     "creepy",
+     "horrorstories",
+     "paranormal",
+     "darr",
+     "bhoot"
+    ],
+    "screen_hook": "WATER PARK TURNS TO BLOOD",
+    "summary": "Reema enters a forbidden water park with her friends and gets trapped in a deadly trap where the water turns to blood.",
+    "best_start": 21.0,
+    "source": "gemini-video",
+    "v": 2
+   },
+   "duplicate_of": null,
+   "platforms": {},
+   "variant": {
+    "style": "short",
+    "tags": 6
+   },
+   "prepared_at": "2026-12-21T22:18:48+05:30"
   }
  },
  "runs": [
-  {
-   "type": "post",
-   "errors": 0,
-   "rows": [
-    [
-     "aesthetic",
-     "all",
-     "—",
-     "daily limit reached (2)"
-    ],
-    [
-     "gta",
-     "all",
-     "—",
-     "daily limit reached (2)"
-    ],
-    [
-     "horror",
-     "instagram",
-     "143.mp4",
-     "✅ https://www.instagram.com/reel/DhIxFa3tCXY/"
-    ],
-    [
-     "horror",
-     "instagram story",
-     "143.mp4",
-     "✅ shared to Story"
-    ],
-    [
-     "horror",
-     "facebook",
-     "143.mp4",
-     "✅ https://www.facebook.com/reel/3926970934107261/"
-    ],
-    [
-     "horror",
-     "facebook story",
-     "143.mp4",
-     "✅ shared to Story"
-    ],
-    [
-     "horror",
-     "next",
-     "165.mp4",
-     "🧠 AI watched it — hook: DON'T ASK HER FOR DIRECTIONS"
-    ]
-   ],
-   "at": "2026-12-19T22:08:08+05:30"
-  },
   {
    "type": "post",
    "errors": 0,
@@ -21308,6 +21318,37 @@
     ]
    ],
    "at": "2026-12-21T22:08:18+05:30"
+  },
+  {
+   "type": "post",
+   "errors": 0,
+   "rows": [
+    [
+     "aesthetic",
+     "all",
+     "—",
+     "daily limit reached (2)"
+    ],
+    [
+     "gta",
+     "all",
+     "—",
+     "daily limit reached (2)"
+    ],
+    [
+     "horror",
+     "facebook",
+     "—",
+     "daily limit reached (2)"
+    ],
+    [
+     "horror",
+     "next",
+     "168.mp4",
+     "🧠 AI watched it — hook: WATER PARK TURNS TO BLOOD"
+    ]
+   ],
+   "at": "2026-12-21T22:18:52+05:30"
   }
  ],
  "stock": {
@@ -21317,7 +21358,7 @@
  },
  "inventory": {
   "aesthetic": {
-   "at": "2026-12-21T22:08:22+05:30",
+   "at": "2026-12-21T22:19:00+05:30",
    "in_drive": 2041,
    "inbox": 1981,
    "posted_folder": 55,
@@ -21352,7 +21393,7 @@
    "due_now": false
   },
   "gta": {
-   "at": "2026-12-21T22:08:24+05:30",
+   "at": "2026-12-21T22:19:04+05:30",
    "in_drive": 617,
    "inbox": 559,
    "posted_folder": 57,
@@ -21387,7 +21428,7 @@
    "due_now": false
   },
   "horror": {
-   "at": "2026-12-21T22:08:26+05:30",
+   "at": "2026-12-21T22:19:08+05:30",
    "in_drive": 866,
    "inbox": 811,
    "posted_folder": 54,
@@ -21395,16 +21436,16 @@
    "failed": 1,
    "new": 810,
    "left": {
-    "instagram": 811,
+    "instagram": 810,
     "facebook": 810
    },
    "posted": {
-    "instagram": 53,
+    "instagram": 54,
     "facebook": 54,
     "youtube": 0
    },
    "posted_today": {
-    "instagram": 1,
+    "instagram": 2,
     "facebook": 2,
     "youtube": 0
    },
@@ -21418,8 +21459,8 @@
     10,
     22
    ],
-   "next_hour": 22,
-   "due_now": true
+   "next_hour": null,
+   "due_now": false
   }
  }
 }
