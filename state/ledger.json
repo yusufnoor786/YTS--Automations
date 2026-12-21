@@ -14505,9 +14505,10 @@
      "shares": 0,
      "saved": 0,
      "views": 0,
-     "views_checked": "2026-12-21T21:48:16+05:30",
+     "views_checked": "2026-12-21T22:08:58+05:30",
      "dead": true,
-     "dead_at": "2026-12-20T22:17:39+05:30"
+     "dead_at": "2026-12-20T22:17:39+05:30",
+     "views_48h": 0
     },
     "facebook": {
      "status": "posted",
@@ -14521,7 +14522,8 @@
      "url": "https://www.facebook.com/reel/3926970934107261/",
      "story_id": "1035138332387087",
      "views": 1,
-     "views_checked": "2026-12-21T21:48:18+05:30"
+     "views_checked": "2026-12-21T22:09:00+05:30",
+     "views_48h": 1
     }
    },
    "variant": {
@@ -14794,7 +14796,7 @@
      "shares": 0,
      "saved": 0,
      "views": 157,
-     "views_checked": "2026-12-21T21:48:11+05:30",
+     "views_checked": "2026-12-21T22:08:52+05:30",
      "dead": false
     },
     "facebook": {
@@ -14809,7 +14811,7 @@
      "url": "https://www.facebook.com/reel/1504364834958409/",
      "story_id": "2336900850189157",
      "views": 0,
-     "views_checked": "2026-12-21T21:48:12+05:30"
+     "views_checked": "2026-12-21T22:08:54+05:30"
     }
    },
    "variant": {
@@ -14885,7 +14887,7 @@
      "shares": 0,
      "saved": 0,
      "views": 135,
-     "views_checked": "2026-12-21T21:48:13+05:30",
+     "views_checked": "2026-12-21T22:08:55+05:30",
      "dead": false
     },
     "facebook": {
@@ -14900,7 +14902,7 @@
      "url": "https://www.facebook.com/reel/1893917278473090/",
      "story_id": "1671163204501814",
      "views": 144,
-     "views_checked": "2026-12-21T21:48:15+05:30"
+     "views_checked": "2026-12-21T22:08:57+05:30"
     }
    },
    "variant": {
@@ -14976,7 +14978,7 @@
      "shares": 0,
      "saved": 0,
      "views": 143,
-     "views_checked": "2026-12-21T21:48:17+05:30",
+     "views_checked": "2026-12-21T22:08:59+05:30",
      "dead": false
     },
     "facebook": {
@@ -14991,7 +14993,7 @@
      "url": "https://www.facebook.com/reel/1638426984239820/",
      "story_id": "4479399965652814",
      "views": 0,
-     "views_checked": "2026-12-21T21:48:18+05:30"
+     "views_checked": "2026-12-21T22:09:00+05:30"
     }
    },
    "variant": {
@@ -15069,7 +15071,7 @@
      "shares": 0,
      "saved": 0,
      "views": 0,
-     "views_checked": "2026-12-21T21:48:17+05:30"
+     "views_checked": "2026-12-21T22:08:59+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -15083,7 +15085,7 @@
      "url": "https://www.facebook.com/reel/2106895796676662/",
      "story_id": "2270712447130693",
      "views": 0,
-     "views_checked": "2026-12-21T21:48:18+05:30"
+     "views_checked": "2026-12-21T22:09:00+05:30"
     }
    },
    "variant": {
@@ -15184,7 +15186,7 @@
      "url": "https://www.facebook.com/reel/2319948188786676/",
      "story_id": "1192512436490015",
      "views": 197,
-     "views_checked": "2026-12-21T21:48:13+05:30"
+     "views_checked": "2026-12-21T22:08:54+05:30"
     },
     "instagram": {
      "status": "posted",
@@ -15202,7 +15204,7 @@
      "shares": 0,
      "saved": 0,
      "views": 112,
-     "views_checked": "2026-12-21T21:48:11+05:30",
+     "views_checked": "2026-12-21T22:08:52+05:30",
      "dead": false
     }
    },
@@ -15281,11 +15283,11 @@
      "story_id": "18114816704284135",
      "reach": 140,
      "watch_s": 3.2,
-     "skip": 75.7,
+     "skip": 75.2,
      "shares": 0,
      "saved": 0,
-     "views": 178,
-     "views_checked": "2026-12-21T21:48:12+05:30"
+     "views": 179,
+     "views_checked": "2026-12-21T22:08:53+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -15299,7 +15301,7 @@
      "url": "https://www.facebook.com/reel/1495139982797634/",
      "story_id": "1043172201478239",
      "views": 3,
-     "views_checked": "2026-12-21T21:48:13+05:30"
+     "views_checked": "2026-12-21T22:08:54+05:30"
     }
    },
    "variant": {
@@ -15377,7 +15379,8 @@
      "shares": 0,
      "saved": 0,
      "views": 17,
-     "views_checked": "2026-12-21T21:48:14+05:30"
+     "views_checked": "2026-12-21T22:08:55+05:30",
+     "dead": false
     },
     "facebook": {
      "status": "posted",
@@ -15391,7 +15394,7 @@
      "url": "https://www.facebook.com/reel/2847377438997837/",
      "story_id": "2494461437750748",
      "views": 199,
-     "views_checked": "2026-12-21T21:48:15+05:30"
+     "views_checked": "2026-12-21T22:08:57+05:30"
     }
    },
    "variant": {
@@ -15469,7 +15472,7 @@
      "shares": 0,
      "saved": 0,
      "views": 0,
-     "views_checked": "2026-12-21T21:48:14+05:30"
+     "views_checked": "2026-12-21T22:08:56+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -15483,7 +15486,7 @@
      "url": "https://www.facebook.com/reel/1894957734868269/",
      "story_id": "1540305324585208",
      "views": 0,
-     "views_checked": "2026-12-21T21:48:16+05:30"
+     "views_checked": "2026-12-21T22:08:57+05:30"
     }
    },
    "variant": {
@@ -15564,7 +15567,7 @@
      "shares": 0,
      "saved": 0,
      "views": 0,
-     "views_checked": "2026-12-21T21:48:17+05:30"
+     "views_checked": "2026-12-21T22:08:59+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -15578,7 +15581,7 @@
      "url": "https://www.facebook.com/reel/2424195288119970/",
      "story_id": "2365541794289436",
      "views": 0,
-     "views_checked": "2026-12-21T21:48:18+05:30"
+     "views_checked": "2026-12-21T22:09:01+05:30"
     }
    },
    "variant": {
@@ -15641,10 +15644,46 @@
     "v": 2
    },
    "duplicate_of": null,
-   "platforms": {},
+   "platforms": {
+    "instagram": {
+     "status": "publishing",
+     "attempts": 0,
+     "updated": "2026-12-21T22:05:15+05:30",
+     "container_id": "17873999271696997"
+    },
+    "facebook": {
+     "status": "posted",
+     "attempts": 0,
+     "updated": "2026-12-21T22:07:45+05:30",
+     "video_id": "2082613785788375",
+     "finished": true,
+     "at": "2026-12-21T22:07:45+05:30",
+     "day": "2026-12-21",
+     "id": "2082613785788375",
+     "url": "https://www.facebook.com/reel/2082613785788375/",
+     "story_id": "1641319977678138",
+     "views": 0,
+     "views_checked": "2026-12-21T22:09:01+05:30"
+    }
+   },
    "variant": {
     "style": "curiosity",
-    "tags": 5
+    "tags": 5,
+    "hour": 22,
+    "trend": {
+     "tags": [
+      "horrorshorts"
+     ],
+     "style": false,
+     "hour": false,
+     "tag_count": true,
+     "research": "2026-12-19"
+    },
+    "edit": {
+     "max_s": 45.0,
+     "hook": "GOLGAPPAS MADE OF HER EYES",
+     "trimmed": false
+    }
    },
    "prepared_at": "2026-12-21T10:12:17+05:30"
   },
@@ -15702,7 +15741,7 @@
      "shares": 0,
      "saved": 0,
      "views": 125,
-     "views_checked": "2026-12-21T21:48:15+05:30"
+     "views_checked": "2026-12-21T22:08:56+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -15716,7 +15755,7 @@
      "url": "https://www.facebook.com/reel/1826399495315520/",
      "story_id": "2096117091086595",
      "views": 0,
-     "views_checked": "2026-12-21T21:48:16+05:30"
+     "views_checked": "2026-12-21T22:08:57+05:30"
     }
    },
    "variant": {
@@ -15790,13 +15829,13 @@
      "id": "18134528536842824",
      "url": "https://www.instagram.com/reel/DhNl720tAft/",
      "story_id": "18344068885274477",
-     "reach": 83,
-     "watch_s": 3.5,
-     "skip": 71.3,
+     "reach": 87,
+     "watch_s": 3.4,
+     "skip": 73.2,
      "shares": 0,
      "saved": 0,
-     "views": 93,
-     "views_checked": "2026-12-21T21:48:12+05:30"
+     "views": 95,
+     "views_checked": "2026-12-21T22:08:53+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -15809,8 +15848,8 @@
      "id": "1219702093952177",
      "url": "https://www.facebook.com/reel/1219702093952177/",
      "story_id": "1715900726738877",
-     "views": 6,
-     "views_checked": "2026-12-21T21:48:13+05:30"
+     "views": 8,
+     "views_checked": "2026-12-21T22:08:55+05:30"
     }
    },
    "variant": {
@@ -15922,31 +15961,6 @@
   }
  },
  "runs": [
-  {
-   "type": "post",
-   "errors": 0,
-   "rows": [
-    [
-     "aesthetic",
-     "all",
-     "—",
-     "daily limit reached (2)"
-    ],
-    [
-     "gta",
-     "all",
-     "—",
-     "daily limit reached (2)"
-    ],
-    [
-     "horror",
-     "all",
-     "—",
-     "nothing due — next slot 10pm (today: 10am, 10pm)"
-    ]
-   ],
-   "at": "2026-12-19T21:47:28+05:30"
-  },
   {
    "type": "post",
    "errors": 0,
@@ -21257,16 +21271,53 @@
     ]
    ],
    "at": "2026-12-21T21:47:29+05:30"
+  },
+  {
+   "type": "post",
+   "errors": 1,
+   "rows": [
+    [
+     "aesthetic",
+     "all",
+     "—",
+     "daily limit reached (2)"
+    ],
+    [
+     "gta",
+     "all",
+     "—",
+     "daily limit reached (2)"
+    ],
+    [
+     "horror",
+     "instagram",
+     "—",
+     "❌ IGError: video upload to Meta failed: 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+    ],
+    [
+     "horror",
+     "facebook",
+     "151.mp4",
+     "✅ https://www.facebook.com/reel/2082613785788375/"
+    ],
+    [
+     "horror",
+     "facebook story",
+     "151.mp4",
+     "✅ shared to Story"
+    ]
+   ],
+   "at": "2026-12-21T22:08:18+05:30"
   }
  ],
  "stock": {
   "aesthetic": 1981,
   "gta": 551,
-  "horror": 811
+  "horror": 810
  },
  "inventory": {
   "aesthetic": {
-   "at": "2026-12-21T21:47:41+05:30",
+   "at": "2026-12-21T22:08:22+05:30",
    "in_drive": 2041,
    "inbox": 1981,
    "posted_folder": 55,
@@ -21301,7 +21352,7 @@
    "due_now": false
   },
   "gta": {
-   "at": "2026-12-21T21:47:44+05:30",
+   "at": "2026-12-21T22:08:24+05:30",
    "in_drive": 617,
    "inbox": 559,
    "posted_folder": 57,
@@ -21336,25 +21387,25 @@
    "due_now": false
   },
   "horror": {
-   "at": "2026-12-21T21:47:48+05:30",
+   "at": "2026-12-21T22:08:26+05:30",
    "in_drive": 866,
-   "inbox": 812,
-   "posted_folder": 53,
+   "inbox": 811,
+   "posted_folder": 54,
    "duplicates": 1,
    "failed": 1,
-   "new": 811,
+   "new": 810,
    "left": {
     "instagram": 811,
-    "facebook": 811
+    "facebook": 810
    },
    "posted": {
     "instagram": 53,
-    "facebook": 53,
+    "facebook": 54,
     "youtube": 0
    },
    "posted_today": {
     "instagram": 1,
-    "facebook": 1,
+    "facebook": 2,
     "youtube": 0
    },
    "per_day": 2,
@@ -21368,7 +21419,7 @@
     22
    ],
    "next_hour": 22,
-   "due_now": false
+   "due_now": true
   }
  }
 }
