@@ -1102,7 +1102,7 @@
   "2026-12-21": {
    "aesthetic/instagram": {
     "followers": 2,
-    "posts": 62,
+    "posts": 63,
     "username": "bliss_nglow"
    },
    "aesthetic/facebook": {
@@ -1144,9 +1144,9 @@
  "latest": {
   "aesthetic/instagram": {
    "followers": 2,
-   "posts": 62,
+   "posts": 63,
    "username": "bliss_nglow",
-   "at": "2026-12-21T18:47:22+05:30",
+   "at": "2026-12-21T19:08:52+05:30",
    "ok": true
   },
   "aesthetic/youtube": {
@@ -1155,14 +1155,14 @@
    "videos": 0,
    "handle": "@blissnglowshorts",
    "title": "Bliss N Glow",
-   "at": "2026-12-21T18:47:25+05:30",
+   "at": "2026-12-21T19:08:57+05:30",
    "ok": true
   },
   "gta/instagram": {
    "followers": 7,
    "posts": 58,
    "username": "wanted_level_yts",
-   "at": "2026-12-21T18:47:28+05:30",
+   "at": "2026-12-21T19:09:04+05:30",
    "ok": true
   },
   "gta/youtube": {
@@ -1171,7 +1171,7 @@
    "videos": 0,
    "handle": "@wantedlevel-yts",
    "title": "Wanted Level",
-   "at": "2026-12-21T18:47:32+05:30",
+   "at": "2026-12-21T19:09:10+05:30",
    "ok": true
   },
   "horror/youtube": {
@@ -1180,40 +1180,48 @@
    "videos": 0,
    "handle": "@darrdiaries-yts",
    "title": "Darr Diaries",
-   "at": "2026-12-21T18:47:40+05:30",
+   "at": "2026-12-21T19:09:23+05:30",
    "ok": true
   },
   "aesthetic/facebook": {
    "followers": 0,
    "name": "Bliss N Glow",
    "url": "https://www.facebook.com/1363246033549819",
-   "at": "2026-12-21T18:47:25+05:30",
+   "at": "2026-12-21T19:08:57+05:30",
    "ok": true
   },
   "gta/facebook": {
    "followers": 0,
    "name": "Wanted Level",
    "url": "https://www.facebook.com/1381962041676039",
-   "at": "2026-12-21T18:47:32+05:30",
+   "at": "2026-12-21T19:09:10+05:30",
    "ok": true
   },
   "horror/instagram": {
    "followers": 3,
    "posts": 53,
    "username": "darrdiaries_yts",
-   "at": "2026-12-21T18:47:36+05:30",
+   "at": "2026-12-21T19:09:16+05:30",
    "ok": true
   },
   "horror/facebook": {
    "followers": 160,
    "name": "Darr Diaries",
    "url": "https://www.facebook.com/728218937273915",
-   "at": "2026-12-21T18:47:39+05:30",
+   "at": "2026-12-21T19:09:22+05:30",
    "ok": true
   }
  },
  "recent": {
   "aesthetic/instagram": [
+   {
+    "url": "https://www.instagram.com/reel/DhNl720tAft/",
+    "at": "2026-12-21T13:32:42+0000",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "caption": "Losing myself between pages and warm golden light. ✨📖\nWhat is the current book o"
+   },
    {
     "url": "https://www.instagram.com/reel/DhM8vvUgGaf/",
     "at": "2026-12-21T07:32:47+0000",
@@ -1301,14 +1309,6 @@
     "comments": 0,
     "views": 0,
     "caption": "Slow mornings hit differently when you take your time. 🤍✨\nWhat is your favorite "
-   },
-   {
-    "url": "https://www.instagram.com/reel/Dg-knh6s1v7/",
-    "at": "2026-12-15T17:32:26+0000",
-    "likes": 1,
-    "comments": 0,
-    "views": 38,
-    "caption": "I put on my headphones and the world just softens ✨\nWhat song is on repeat for y"
    }
   ],
   "aesthetic/youtube": [],
@@ -1414,6 +1414,14 @@
   "horror/youtube": [],
   "aesthetic/facebook": [
    {
+    "url": "https://www.facebook.com/reel/1219702093952177/",
+    "at": "2026-12-21T13:33:29+0000",
+    "views": 0,
+    "likes": null,
+    "comments": null,
+    "caption": "Losing myself between pages and warm golden light. ✨📖\nWhat is the current book o"
+   },
+   {
     "url": "https://www.facebook.com/reel/1495139982797634/",
     "at": "2026-12-21T07:33:32+0000",
     "views": 3,
@@ -1500,14 +1508,6 @@
     "likes": null,
     "comments": null,
     "caption": "Slow mornings hit differently when you take your time. 🤍✨\nWhat is your favorite "
-   },
-   {
-    "url": "https://www.facebook.com/reel/4599285013672187/",
-    "at": "2026-12-15T17:33:07+0000",
-    "views": 0,
-    "likes": null,
-    "comments": null,
-    "caption": "I put on my headphones and the world just softens ✨\nWhat song is on repeat for y"
    }
   ],
   "gta/facebook": [
@@ -1805,5 +1805,5 @@
    }
   ]
  },
- "updated": "2026-12-21T18:47:40+05:30"
+ "updated": "2026-12-21T19:09:23+05:30"
 }
