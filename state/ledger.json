@@ -15077,9 +15077,10 @@
      "shares": 0,
      "saved": 0,
      "views": 0,
-     "views_checked": "2026-12-22T21:48:13+05:30",
+     "views_checked": "2026-12-22T22:16:10+05:30",
      "dead": true,
-     "dead_at": "2026-12-21T22:19:44+05:30"
+     "dead_at": "2026-12-21T22:19:44+05:30",
+     "views_48h": 0
     },
     "facebook": {
      "status": "posted",
@@ -15093,7 +15094,8 @@
      "url": "https://www.facebook.com/reel/2106895796676662/",
      "story_id": "2270712447130693",
      "views": 0,
-     "views_checked": "2026-12-22T21:48:14+05:30"
+     "views_checked": "2026-12-22T22:16:12+05:30",
+     "views_48h": 0
     }
    },
    "variant": {
@@ -15297,7 +15299,7 @@
      "shares": 0,
      "saved": 0,
      "views": 179,
-     "views_checked": "2026-12-22T21:48:07+05:30",
+     "views_checked": "2026-12-22T22:16:03+05:30",
      "dead": false
     },
     "facebook": {
@@ -15312,7 +15314,7 @@
      "url": "https://www.facebook.com/reel/1495139982797634/",
      "story_id": "1043172201478239",
      "views": 3,
-     "views_checked": "2026-12-22T21:48:10+05:30"
+     "views_checked": "2026-12-22T22:16:05+05:30"
     }
    },
    "variant": {
@@ -15390,8 +15392,9 @@
      "shares": 0,
      "saved": 0,
      "views": 17,
-     "views_checked": "2026-12-22T21:48:11+05:30",
-     "dead": false
+     "views_checked": "2026-12-22T22:16:06+05:30",
+     "dead": false,
+     "views_48h": 17
     },
     "facebook": {
      "status": "posted",
@@ -15405,7 +15408,8 @@
      "url": "https://www.facebook.com/reel/2847377438997837/",
      "story_id": "2494461437750748",
      "views": 199,
-     "views_checked": "2026-12-22T21:48:12+05:30"
+     "views_checked": "2026-12-22T22:16:08+05:30",
+     "views_48h": 199
     }
    },
    "variant": {
@@ -15483,7 +15487,7 @@
      "shares": 0,
      "saved": 0,
      "views": 0,
-     "views_checked": "2026-12-22T21:48:11+05:30",
+     "views_checked": "2026-12-22T22:16:06+05:30",
      "dead": true,
      "dead_at": "2026-12-22T10:48:31+05:30"
     },
@@ -15499,7 +15503,7 @@
      "url": "https://www.facebook.com/reel/1894957734868269/",
      "story_id": "1540305324585208",
      "views": 0,
-     "views_checked": "2026-12-22T21:48:12+05:30"
+     "views_checked": "2026-12-22T22:16:09+05:30"
     }
    },
    "variant": {
@@ -15580,7 +15584,7 @@
      "shares": 0,
      "saved": 0,
      "views": 0,
-     "views_checked": "2026-12-22T21:48:13+05:30",
+     "views_checked": "2026-12-22T22:16:10+05:30",
      "dead": true,
      "dead_at": "2026-12-22T10:10:29+05:30"
     },
@@ -15596,7 +15600,7 @@
      "url": "https://www.facebook.com/reel/2424195288119970/",
      "story_id": "2365541794289436",
      "views": 0,
-     "views_checked": "2026-12-22T21:48:14+05:30"
+     "views_checked": "2026-12-22T22:16:12+05:30"
     }
    },
    "variant": {
@@ -15676,7 +15680,7 @@
      "shares": 0,
      "saved": 0,
      "views": 0,
-     "views_checked": "2026-12-22T21:48:14+05:30"
+     "views_checked": "2026-12-22T22:16:11+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -15690,7 +15694,7 @@
      "url": "https://www.facebook.com/reel/2082613785788375/",
      "story_id": "1641319977678138",
      "views": 0,
-     "views_checked": "2026-12-22T21:48:14+05:30"
+     "views_checked": "2026-12-22T22:16:12+05:30"
     }
    },
    "variant": {
@@ -15768,7 +15772,7 @@
      "shares": 0,
      "saved": 0,
      "views": 125,
-     "views_checked": "2026-12-22T21:48:12+05:30",
+     "views_checked": "2026-12-22T22:16:07+05:30",
      "dead": false
     },
     "facebook": {
@@ -15783,7 +15787,7 @@
      "url": "https://www.facebook.com/reel/1826399495315520/",
      "story_id": "2096117091086595",
      "views": 0,
-     "views_checked": "2026-12-22T21:48:12+05:30"
+     "views_checked": "2026-12-22T22:16:09+05:30"
     }
    },
    "variant": {
@@ -15863,7 +15867,7 @@
      "shares": 0,
      "saved": 0,
      "views": 109,
-     "views_checked": "2026-12-22T21:48:08+05:30",
+     "views_checked": "2026-12-22T22:16:03+05:30",
      "dead": false
     },
     "facebook": {
@@ -15878,7 +15882,7 @@
      "url": "https://www.facebook.com/reel/1219702093952177/",
      "story_id": "1715900726738877",
      "views": 20,
-     "views_checked": "2026-12-22T21:48:10+05:30"
+     "views_checked": "2026-12-22T22:16:05+05:30"
     }
    },
    "variant": {
@@ -15953,7 +15957,7 @@
      "shares": 0,
      "saved": 0,
      "views": 0,
-     "views_checked": "2026-12-22T21:48:12+05:30"
+     "views_checked": "2026-12-22T22:16:07+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -15967,7 +15971,7 @@
      "url": "https://www.facebook.com/reel/3875117122661384/",
      "story_id": "1041548475007090",
      "views": 0,
-     "views_checked": "2026-12-22T21:48:13+05:30"
+     "views_checked": "2026-12-22T22:16:09+05:30"
     }
    },
    "variant": {
@@ -16049,7 +16053,7 @@
      "shares": 0,
      "saved": 0,
      "views": 166,
-     "views_checked": "2026-12-22T21:48:08+05:30"
+     "views_checked": "2026-12-22T22:16:04+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -16063,7 +16067,7 @@
      "url": "https://www.facebook.com/reel/1009433211855653/",
      "story_id": "1929002668270242",
      "views": 10,
-     "views_checked": "2026-12-22T21:48:10+05:30"
+     "views_checked": "2026-12-22T22:16:05+05:30"
     }
    },
    "variant": {
@@ -16140,7 +16144,7 @@
      "shares": 0,
      "saved": 0,
      "views": 0,
-     "views_checked": "2026-12-22T21:48:14+05:30"
+     "views_checked": "2026-12-22T22:16:11+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -16154,7 +16158,7 @@
      "url": "https://www.facebook.com/reel/3798944890259119/",
      "story_id": "2294317941506009",
      "views": 0,
-     "views_checked": "2026-12-22T21:48:15+05:30"
+     "views_checked": "2026-12-22T22:16:13+05:30"
     }
    },
    "variant": {
@@ -16229,13 +16233,13 @@
      "id": "17947706655402048",
      "url": "https://www.instagram.com/reel/DhQKt-XTHTc/",
      "story_id": "18007891974030964",
-     "reach": 71,
-     "watch_s": 2.3,
-     "skip": 83.1,
+     "reach": 77,
+     "watch_s": 2.2,
+     "skip": 87.5,
      "shares": 0,
      "saved": 0,
-     "views": 88,
-     "views_checked": "2026-12-22T21:48:09+05:30"
+     "views": 91,
+     "views_checked": "2026-12-22T22:16:04+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -16248,8 +16252,8 @@
      "id": "2611041782716962",
      "url": "https://www.facebook.com/reel/2611041782716962/",
      "story_id": "3294741160717369",
-     "views": 2,
-     "views_checked": "2026-12-22T21:48:10+05:30"
+     "views": 3,
+     "views_checked": "2026-12-22T22:16:05+05:30"
     }
    },
    "variant": {
@@ -16313,10 +16317,60 @@
     "v": 2
    },
    "duplicate_of": null,
-   "platforms": {},
+   "platforms": {
+    "instagram": {
+     "status": "posted",
+     "attempts": 0,
+     "updated": "2026-12-22T22:10:19+05:30",
+     "container_id": "17874262527696997",
+     "at": "2026-12-22T22:10:19+05:30",
+     "day": "2026-12-22",
+     "id": "18129470251928714",
+     "url": "https://www.instagram.com/reel/DhQgME3hQDT/",
+     "story_id": "18152548531600511",
+     "reach": 0,
+     "watch_s": 0.0,
+     "skip": 0.0,
+     "shares": 0,
+     "saved": 0,
+     "views": 0,
+     "views_checked": "2026-12-22T22:16:12+05:30"
+    },
+    "facebook": {
+     "status": "posted",
+     "attempts": 0,
+     "updated": "2026-12-22T22:13:05+05:30",
+     "video_id": "2566668450486597",
+     "finished": true,
+     "at": "2026-12-22T22:13:05+05:30",
+     "day": "2026-12-22",
+     "id": "2566668450486597",
+     "url": "https://www.facebook.com/reel/2566668450486597/",
+     "story_id": "1176240528142384",
+     "views": 0,
+     "views_checked": "2026-12-22T22:16:13+05:30"
+    }
+   },
    "variant": {
     "style": "question",
-    "tags": 6
+    "tags": 6,
+    "hour": 22,
+    "trend": {
+     "tags": [
+      "bhutiyakahani",
+      "hindihorror",
+      "horrorshorts"
+     ],
+     "style": false,
+     "hour": false,
+     "tag_count": false,
+     "research": "2026-12-19"
+    },
+    "edit": {
+     "max_s": 45.0,
+     "hook": "UPSIDE DOWN WITCH ON TREE",
+     "trimmed": false
+    }
    },
    "prepared_at": "2026-12-22T10:09:39+05:30"
   },
@@ -16403,40 +16457,153 @@
     "v": 2
    },
    "duplicate_of": null,
+   "platforms": {
+    "instagram": {
+     "status": "posted",
+     "attempts": 0,
+     "updated": "2026-12-22T22:03:17+05:30",
+     "container_id": "17963802780259364",
+     "at": "2026-12-22T22:03:17+05:30",
+     "day": "2026-12-22",
+     "id": "18150943477579929",
+     "url": "https://www.instagram.com/reel/DhQfYYoOOCo/",
+     "story_id": "18026062982731802",
+     "reach": 0,
+     "watch_s": 0.0,
+     "skip": 0.0,
+     "shares": 0,
+     "saved": 0,
+     "views": 0,
+     "views_checked": "2026-12-22T22:16:08+05:30"
+    },
+    "facebook": {
+     "status": "posted",
+     "attempts": 0,
+     "updated": "2026-12-22T22:07:27+05:30",
+     "video_id": "1476155647965687",
+     "finished": true,
+     "at": "2026-12-22T22:07:27+05:30",
+     "day": "2026-12-22",
+     "id": "1476155647965687",
+     "url": "https://www.facebook.com/reel/1476155647965687/",
+     "story_id": "1535365055125934",
+     "views": 0,
+     "views_checked": "2026-12-22T22:16:09+05:30"
+    }
+   },
+   "variant": {
+    "style": "question",
+    "tags": 3,
+    "hour": 22,
+    "trend": {
+     "tags": [
+      "gtavi",
+      "gta6gameplay"
+     ],
+     "style": false,
+     "hour": false,
+     "tag_count": false,
+     "research": "2026-12-19"
+    },
+    "edit": {
+     "max_s": 60.0,
+     "hook": "CLUB SCENE IN GTA 6",
+     "trimmed": false
+    }
+   },
+   "prepared_at": "2026-12-22T20:07:23+05:30"
+  },
+  "28438f36397d5728f0981a866f812eda": {
+   "file_id": "1WhQsRvXyWEdqUpjAwrp6pbtOo9unV9U9",
+   "name": "Assetsgalaxy (597).mp4",
+   "niche": "gta",
+   "first_seen": "2026-12-22T22:07:35+05:30",
+   "phash": [
+    524459947110558858,
+    146631856516814908,
+    13998996532799502405
+   ],
+   "caption": {
+    "ig_caption": "Bro spilled way too much lore. 💀\n\nWould you survive the circle of trust?\n.\n.\n#gta6 #vicecity #rockstargames",
+    "yt_title": "GTA 6 Merryweather Secret Lore Revealed? #shorts",
+    "yt_description": "Did GTA 6 just leak Merryweather's secret past? Let's talk about this crazy in-game dialogue.\n\n#gta6 #gtavi #merryweather #vicecity #rockstargames",
+    "yt_tags": [
+     "gta6",
+     "gtavi",
+     "merryweather",
+     "vicecity",
+     "rockstargames",
+     "gta6gameplay",
+     "gamingshorts",
+     "gta6leaks",
+     "luciaandjason",
+     "gtav",
+     "gta",
+     "gaming",
+     "gtaonline",
+     "shorts"
+    ],
+    "screen_hook": "MERRYWEATHER MENTIONED IN GTA 6",
+    "summary": "A player driving a truck in GTA 6 has a funny conversation about their past in Merryweather.",
+    "best_start": 0.0,
+    "source": "gemini-video",
+    "v": 2
+   },
+   "duplicate_of": null,
+   "platforms": {},
+   "variant": {
+    "style": "short",
+    "tags": 3
+   },
+   "prepared_at": "2026-12-22T22:09:04+05:30"
+  },
+  "27b2a3b27503dd85ea4a1a990058fca8": {
+   "file_id": "1VNLQDCs22pG1EQwtZ-XBpkEThFbdJg7a",
+   "name": "170.mp4",
+   "niche": "horror",
+   "first_seen": "2026-12-22T22:13:15+05:30",
+   "phash": [
+    6291827046892016817,
+    4557145973458181389,
+    3246838209216880527
+   ],
+   "caption": {
+    "ig_caption": "Night shift in an abandoned hospital OT... and a dead surgeon has just chosen his next patient. Would you survive her shift?\n.\n.\n#horrorstories #scarystories #hindihorror #paranormal #darr #bhoot",
+    "yt_title": "Night Shift Ghost Surgeon in Abandoned Hospital OT #shorts",
+    "yt_description": "A medical intern on night duty witnesses a ghostly operation in an empty operating theatre.\n\n#horrorstories #scarystories #hindihorror #paranormal #ghostsurgeon",
+    "yt_tags": [
+     "horrorstories",
+     "scarystories",
+     "hindihorror",
+     "paranormal",
+     "ghostsurgeon",
+     "hospitalhorror",
+     "darrdiaries",
+     "bhutiyakahani",
+     "horrorshorts",
+     "nightshiftscary",
+     "horror",
+     "scary",
+     "creepy",
+     "darr",
+     "bhoot"
+    ],
+    "screen_hook": "GHOST SURGEON IN EMPTY OT",
+    "summary": "A medical intern on night duty witnesses a ghost surgeon perform an invisible operation before her ID card and bloody glove are all that remain of her.",
+    "best_start": 9.0,
+    "source": "gemini-video",
+    "v": 2
+   },
+   "duplicate_of": null,
    "platforms": {},
    "variant": {
     "style": "question",
-    "tags": 3
+    "tags": 6
    },
-   "prepared_at": "2026-12-22T20:07:23+05:30"
+   "prepared_at": "2026-12-22T22:15:28+05:30"
   }
  },
  "runs": [
-  {
-   "type": "post",
-   "errors": 0,
-   "rows": [
-    [
-     "aesthetic",
-     "all",
-     "—",
-     "daily limit reached (2)"
-    ],
-    [
-     "gta",
-     "all",
-     "—",
-     "nothing due — next slot 10pm (today: 8pm, 10pm)"
-    ],
-    [
-     "horror",
-     "all",
-     "—",
-     "nothing due — next slot 10pm (today: 10am, 10pm)"
-    ]
-   ],
-   "at": "2026-12-20T21:32:31+05:30"
-  },
   {
    "type": "post",
    "errors": 0,
@@ -21723,16 +21890,89 @@
     ]
    ],
    "at": "2026-12-22T21:47:34+05:30"
+  },
+  {
+   "type": "post",
+   "errors": 0,
+   "rows": [
+    [
+     "aesthetic",
+     "all",
+     "—",
+     "daily limit reached (2)"
+    ],
+    [
+     "gta",
+     "instagram",
+     "Assetsgalaxy (594).mp4",
+     "✅ https://www.instagram.com/reel/DhQfYYoOOCo/"
+    ],
+    [
+     "gta",
+     "instagram story",
+     "Assetsgalaxy (594).mp4",
+     "✅ shared to Story"
+    ],
+    [
+     "gta",
+     "facebook",
+     "Assetsgalaxy (594).mp4",
+     "✅ https://www.facebook.com/reel/1476155647965687/"
+    ],
+    [
+     "gta",
+     "facebook story",
+     "Assetsgalaxy (594).mp4",
+     "✅ shared to Story"
+    ],
+    [
+     "gta",
+     "next",
+     "Assetsgalaxy (597).mp4",
+     "🧠 AI watched it — hook: MERRYWEATHER MENTIONED IN GTA 6"
+    ],
+    [
+     "horror",
+     "instagram",
+     "169.mp4",
+     "✅ https://www.instagram.com/reel/DhQgME3hQDT/"
+    ],
+    [
+     "horror",
+     "instagram story",
+     "169.mp4",
+     "✅ shared to Story"
+    ],
+    [
+     "horror",
+     "facebook",
+     "169.mp4",
+     "✅ https://www.facebook.com/reel/2566668450486597/"
+    ],
+    [
+     "horror",
+     "facebook story",
+     "169.mp4",
+     "✅ shared to Story"
+    ],
+    [
+     "horror",
+     "next",
+     "170.mp4",
+     "🧠 AI watched it — hook: GHOST SURGEON IN EMPTY OT"
+    ]
+   ],
+   "at": "2026-12-22T22:15:29+05:30"
   }
  ],
  "stock": {
   "aesthetic": 1979,
-  "gta": 550,
-  "horror": 809
+  "gta": 549,
+  "horror": 808
  },
  "inventory": {
   "aesthetic": {
-   "at": "2026-12-22T21:47:42+05:30",
+   "at": "2026-12-22T22:15:34+05:30",
    "in_drive": 2041,
    "inbox": 1979,
    "posted_folder": 57,
@@ -21767,25 +22007,25 @@
    "due_now": false
   },
   "gta": {
-   "at": "2026-12-22T21:47:46+05:30",
+   "at": "2026-12-22T22:15:35+05:30",
    "in_drive": 617,
-   "inbox": 558,
-   "posted_folder": 58,
+   "inbox": 557,
+   "posted_folder": 59,
    "duplicates": 9,
    "failed": 0,
-   "new": 550,
+   "new": 549,
    "left": {
-    "instagram": 550,
-    "facebook": 550
+    "instagram": 549,
+    "facebook": 549
    },
    "posted": {
-    "instagram": 58,
-    "facebook": 58,
+    "instagram": 59,
+    "facebook": 59,
     "youtube": 0
    },
    "posted_today": {
-    "instagram": 1,
-    "facebook": 1,
+    "instagram": 2,
+    "facebook": 2,
     "youtube": 0
    },
    "per_day": 2,
@@ -21793,34 +22033,34 @@
     "instagram",
     "facebook"
    ],
-   "days_left": 275,
+   "days_left": 274,
    "plan_today": [
     20,
     22
    ],
-   "next_hour": 22,
+   "next_hour": null,
    "due_now": false
   },
   "horror": {
-   "at": "2026-12-22T21:47:50+05:30",
+   "at": "2026-12-22T22:15:37+05:30",
    "in_drive": 866,
-   "inbox": 810,
-   "posted_folder": 55,
+   "inbox": 809,
+   "posted_folder": 56,
    "duplicates": 1,
    "failed": 1,
-   "new": 809,
+   "new": 808,
    "left": {
-    "instagram": 809,
-    "facebook": 809
+    "instagram": 808,
+    "facebook": 808
    },
    "posted": {
-    "instagram": 55,
-    "facebook": 55,
+    "instagram": 56,
+    "facebook": 56,
     "youtube": 0
    },
    "posted_today": {
-    "instagram": 1,
-    "facebook": 1,
+    "instagram": 2,
+    "facebook": 2,
     "youtube": 0
    },
    "per_day": 2,
@@ -21833,7 +22073,7 @@
     10,
     22
    ],
-   "next_hour": 22,
+   "next_hour": null,
    "due_now": false
   }
  }
