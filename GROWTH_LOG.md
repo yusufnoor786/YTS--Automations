@@ -295,3 +295,66 @@ Details: [TRENDS.md](TRENDS.md)
 ### 2026-12-19 — niche research
 aesthetic: Ultra-short calming visuals under 16 seconds paired with relatable micro-joys and aura-focused aesthetics are driving peak engagement. Conte; gta: Ultra-short 12 to 15 second gameplay loops synced to high-energy trending audio and character-choice debates between Jason and Lucia are dri; horror: Domestic superstitions, forbidden nocturnal rules, and eerie supernatural folklore are generating massive viral traction in Indian horror co Applied automatically: aesthetic: hashtag pool updated → #thatgirl #softlife #glowup #aestheticreels #selfcare #wellness; aesthetic: new 'trend' caption style → Quiet Dopamine: Pair a cozy, relatable slice-of-life observation with a gentle reminder to prioritize your inner pea; gta: hashtag pool updated → #gtavi #gta6 #vicecity #gamingreels #rockstargames #gta6gameplay; gta: new 'trend' caption style → Adrenaline Bait: Open with an aggressive neon-speed visual hook, layer on gamer slang, and end with an urgent 'would ; horror: hashtag pool updated → #bhoot #darr #hindihorror #horrorstories #scarystories #paranormal; horror: new 'trend' caption style → Ominous Warning: Open with an eerie forbidden rule, narrate the rapid horror of breaking it, and end on a cliff-hange
 Details: [TRENDS.md](TRENDS.md)
+
+## Week ending 2026-12-22 (automatic)
+
+| account | followers now | change (7d) |
+|---|---|---|
+| aesthetic/facebook | 0 | +0 |
+| aesthetic/instagram | 2 | +0 |
+| aesthetic/youtube | 1 | +0 |
+| gta/facebook | 0 | +0 |
+| gta/instagram | 7 | +0 |
+| gta/youtube | 0 | +0 |
+| horror/facebook | 160 | +1 |
+| horror/instagram | 3 | +1 |
+| horror/youtube | 2 | +0 |
+
+| account | posts (7d) | avg views | best post views |
+|---|---|---|---|
+| aesthetic/facebook | 16 | 30 | 201 |
+| aesthetic/instagram | 16 | 108 | 179 |
+| gta/facebook | 16 | 47 | 213 |
+| gta/instagram | 16 | 45 | 160 |
+| horror/facebook | 16 | 10 | 158 |
+| horror/instagram | 16 | 84 | 824 |
+
+**What's working (Growth Lab):**
+- aesthetic: hour: 7pm, tags: 10 hashtags, style: question
+- gta: tags: 3 hashtags, style: trend, hour: 8pm
+- horror: tags: 5 hashtags, style: question, hour: 10am
+
+**Changes the bot made this week:**
+- 2026-12-15: gta: best hour is now **8pm** (score +2.42, 6 posts) — was 1pm
+- 2026-12-15: horror: best hour is now **10pm** (score +1.32, 8 posts) — was 10am
+- 2026-12-16: aesthetic: best tags is now **5 hashtags** (score +0.73, 10 posts) — was 3 hashtags
+- 2026-12-16: [auto from research] aesthetic: started testing posting at 2pm (top niche posts go out then)
+- 2026-12-16: [auto from research] aesthetic: hashtag pool updated → #aestheticreels #thatgirl #softlife #slowliving #cozyhome #girlythings
+- 2026-12-16: [auto from research] aesthetic: new 'trend' caption style → Soft Romanticism: Write a single poetic line celebrating tiny everyday comforts, paired with soft emojis and an ambien
+- 2026-12-16: [auto from research] gta: hashtag pool updated → #gta6 #gtavi #vicecity #jasonandlucia #gamingreels #gta6gameplay
+- 2026-12-16: [auto from research] gta: new 'trend' caption style → Outlaw Dilemma: Open with a hype Vice City hook using raw gamer slang, pit characters or choices against each other,
+- 2026-12-16: [auto from research] horror: hashtag pool updated → #bhoot #darr #chudail #paranormal #khaufnaakhaadsa #horrorstories
+- 2026-12-16: [auto from research] horror: new 'trend' caption style → Eerie Cliffhanger: Open with a breathless warning in Hinglish, narrate an ominous folklore encounter, and cut to black 
+- 2026-12-16: [auto from research] horror: hashtag pool updated → #bhoot #bhootwalacartoon #horrorstories #darr #scarystories #hindihorror
+- 2026-12-16: [auto from research] horror: new 'trend' caption style → Fear-Bait: End every caption with an eerie question challenging the viewer's bravery to see if they would survi
+- 2026-12-17: horror: best hour is now **10am** (score +1.18, 14 posts) — was 10pm
+- 2026-12-17: aesthetic: best hour is now **1pm** (score +1.05, 10 posts) — was 11pm
+- 2026-12-18: horror: best hour is now **10pm** (score +1.39, 12 posts) — was 10am
+- 2026-12-18: gta: best style is now **trend** (score +0.95, 8 posts) — was relatable
+- 2026-12-18: horror: best hour is now **10am** (score +1.20, 16 posts) — was 10pm
+- 2026-12-18: aesthetic: best style is now **question** (score +0.69, 26 posts) — was story
+- 2026-12-19: horror: best hour is now **10pm** (score +1.19, 14 posts) — was 10am
+- 2026-12-19: [auto from research] aesthetic: hashtag pool updated → #thatgirl #softlife #glowup #aestheticreels #selfcare #wellness
+- 2026-12-19: [auto from research] aesthetic: new 'trend' caption style → Quiet Dopamine: Pair a cozy, relatable slice-of-life observation with a gentle reminder to prioritize your inner pea
+- 2026-12-19: [auto from research] gta: hashtag pool updated → #gtavi #gta6 #vicecity #gamingreels #rockstargames #gta6gameplay
+- 2026-12-19: [auto from research] gta: new 'trend' caption style → Adrenaline Bait: Open with an aggressive neon-speed visual hook, layer on gamer slang, and end with an urgent 'would 
+- 2026-12-19: [auto from research] horror: hashtag pool updated → #bhoot #darr #hindihorror #horrorstories #scarystories #paranormal
+- 2026-12-19: [auto from research] horror: new 'trend' caption style → Ominous Warning: Open with an eerie forbidden rule, narrate the rapid horror of breaking it, and end on a cliff-hange
+- 2026-12-19: aesthetic: best hour is now **7pm** (score +1.34, 6 posts) — was 1pm
+- 2026-12-19: horror: best tags is now **6 hashtags** (score +0.98, 6 posts) — was 5 hashtags
+- 2026-12-20: gta: best hour is now **10pm** (score +2.52, 8 posts) — was 8pm
+- 2026-12-21: aesthetic: best tags is now **6 hashtags** (score +0.50, 26 posts) — was 5 hashtags
+- 2026-12-21: gta: best hour is now **8pm** (score +2.07, 18 posts) — was 10pm
+- 2026-12-22: aesthetic: best tags is now **10 hashtags** (score +0.66, 16 posts) — was 6 hashtags
+- 2026-12-22: horror: best hour is now **10am** (score +1.23, 24 posts) — was 10pm
+- 2026-12-22: horror: best tags is now **5 hashtags** (score +1.04, 34 posts) — was 6 hashtags
