@@ -1180,6 +1180,47 @@
     "views": 0,
     "posts": 0
    }
+  },
+  "2026-12-23": {
+   "aesthetic/instagram": {
+    "followers": 2,
+    "posts": 65,
+    "username": "bliss_nglow"
+   },
+   "aesthetic/facebook": {
+    "followers": 0
+   },
+   "aesthetic/youtube": {
+    "followers": 1,
+    "views": 10,
+    "posts": 0
+   },
+   "gta/instagram": {
+    "followers": 7,
+    "posts": 60,
+    "username": "wanted_level_yts"
+   },
+   "gta/facebook": {
+    "followers": 0
+   },
+   "gta/youtube": {
+    "followers": 0,
+    "views": 0,
+    "posts": 0
+   },
+   "horror/instagram": {
+    "followers": 3,
+    "posts": 56,
+    "username": "darrdiaries_yts"
+   },
+   "horror/facebook": {
+    "followers": 160
+   },
+   "horror/youtube": {
+    "followers": 2,
+    "views": 0,
+    "posts": 0
+   }
   }
  },
  "latest": {
@@ -1187,7 +1228,7 @@
    "followers": 2,
    "posts": 65,
    "username": "bliss_nglow",
-   "at": "2026-12-22T23:47:27+05:30",
+   "at": "2026-12-23T00:02:25+05:30",
    "ok": true
   },
   "aesthetic/youtube": {
@@ -1196,14 +1237,14 @@
    "videos": 0,
    "handle": "@blissnglowshorts",
    "title": "Bliss N Glow",
-   "at": "2026-12-22T23:47:31+05:30",
+   "at": "2026-12-23T00:02:29+05:30",
    "ok": true
   },
   "gta/instagram": {
    "followers": 7,
    "posts": 60,
    "username": "wanted_level_yts",
-   "at": "2026-12-22T23:47:34+05:30",
+   "at": "2026-12-23T00:02:33+05:30",
    "ok": true
   },
   "gta/youtube": {
@@ -1212,7 +1253,7 @@
    "videos": 0,
    "handle": "@wantedlevel-yts",
    "title": "Wanted Level",
-   "at": "2026-12-22T23:47:38+05:30",
+   "at": "2026-12-23T00:02:36+05:30",
    "ok": true
   },
   "horror/youtube": {
@@ -1221,35 +1262,35 @@
    "videos": 0,
    "handle": "@darrdiaries-yts",
    "title": "Darr Diaries",
-   "at": "2026-12-22T23:47:45+05:30",
+   "at": "2026-12-23T00:02:43+05:30",
    "ok": true
   },
   "aesthetic/facebook": {
    "followers": 0,
    "name": "Bliss N Glow",
    "url": "https://www.facebook.com/1363246033549819",
-   "at": "2026-12-22T23:47:30+05:30",
+   "at": "2026-12-23T00:02:29+05:30",
    "ok": true
   },
   "gta/facebook": {
    "followers": 0,
    "name": "Wanted Level",
    "url": "https://www.facebook.com/1381962041676039",
-   "at": "2026-12-22T23:47:37+05:30",
+   "at": "2026-12-23T00:02:36+05:30",
    "ok": true
   },
   "horror/instagram": {
    "followers": 3,
    "posts": 56,
    "username": "darrdiaries_yts",
-   "at": "2026-12-22T23:47:41+05:30",
+   "at": "2026-12-23T00:02:39+05:30",
    "ok": true
   },
   "horror/facebook": {
    "followers": 160,
    "name": "Darr Diaries",
    "url": "https://www.facebook.com/728218937273915",
-   "at": "2026-12-22T23:47:45+05:30",
+   "at": "2026-12-23T00:02:42+05:30",
    "ok": true
   }
  },
@@ -1735,7 +1776,7 @@
     "at": "2026-12-17T16:33:36+0000",
     "likes": 12,
     "comments": 0,
-    "views": 825,
+    "views": 826,
     "caption": "Raat 12 baje chhat par khule baal rakhna itna bhaari pad gaya... 🕯️\nSubah sirf g"
    },
    {
@@ -1846,5 +1887,5 @@
    }
   ]
  },
- "updated": "2026-12-22T23:47:45+05:30"
+ "updated": "2026-12-23T00:02:43+05:30"
 }
