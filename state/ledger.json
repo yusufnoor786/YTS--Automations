@@ -14796,7 +14796,7 @@
      "shares": 0,
      "saved": 0,
      "views": 157,
-     "views_checked": "2026-12-22T09:47:36+05:30",
+     "views_checked": "2026-12-22T10:10:21+05:30",
      "dead": false
     },
     "facebook": {
@@ -14811,7 +14811,7 @@
      "url": "https://www.facebook.com/reel/1504364834958409/",
      "story_id": "2336900850189157",
      "views": 0,
-     "views_checked": "2026-12-22T09:47:37+05:30"
+     "views_checked": "2026-12-22T10:10:23+05:30"
     }
    },
    "variant": {
@@ -14887,7 +14887,7 @@
      "shares": 0,
      "saved": 0,
      "views": 135,
-     "views_checked": "2026-12-22T09:47:38+05:30",
+     "views_checked": "2026-12-22T10:10:25+05:30",
      "dead": false
     },
     "facebook": {
@@ -14902,7 +14902,7 @@
      "url": "https://www.facebook.com/reel/1893917278473090/",
      "story_id": "1671163204501814",
      "views": 144,
-     "views_checked": "2026-12-22T09:47:39+05:30"
+     "views_checked": "2026-12-22T10:10:27+05:30"
     }
    },
    "variant": {
@@ -14978,8 +14978,9 @@
      "shares": 0,
      "saved": 0,
      "views": 143,
-     "views_checked": "2026-12-22T09:47:41+05:30",
-     "dead": false
+     "views_checked": "2026-12-22T10:10:28+05:30",
+     "dead": false,
+     "views_48h": 143
     },
     "facebook": {
      "status": "posted",
@@ -14993,7 +14994,8 @@
      "url": "https://www.facebook.com/reel/1638426984239820/",
      "story_id": "4479399965652814",
      "views": 0,
-     "views_checked": "2026-12-22T09:47:43+05:30"
+     "views_checked": "2026-12-22T10:10:30+05:30",
+     "views_48h": 0
     }
    },
    "variant": {
@@ -15071,7 +15073,7 @@
      "shares": 0,
      "saved": 0,
      "views": 0,
-     "views_checked": "2026-12-22T09:47:42+05:30",
+     "views_checked": "2026-12-22T10:10:29+05:30",
      "dead": true,
      "dead_at": "2026-12-21T22:19:44+05:30"
     },
@@ -15087,7 +15089,7 @@
      "url": "https://www.facebook.com/reel/2106895796676662/",
      "story_id": "2270712447130693",
      "views": 0,
-     "views_checked": "2026-12-22T09:47:43+05:30"
+     "views_checked": "2026-12-22T10:10:31+05:30"
     }
    },
    "variant": {
@@ -15188,7 +15190,7 @@
      "url": "https://www.facebook.com/reel/2319948188786676/",
      "story_id": "1192512436490015",
      "views": 201,
-     "views_checked": "2026-12-22T09:47:37+05:30"
+     "views_checked": "2026-12-22T10:10:23+05:30"
     },
     "instagram": {
      "status": "posted",
@@ -15206,7 +15208,7 @@
      "shares": 0,
      "saved": 0,
      "views": 112,
-     "views_checked": "2026-12-22T09:47:36+05:30",
+     "views_checked": "2026-12-22T10:10:21+05:30",
      "dead": false
     }
    },
@@ -15289,7 +15291,7 @@
      "shares": 0,
      "saved": 0,
      "views": 179,
-     "views_checked": "2026-12-22T09:47:37+05:30"
+     "views_checked": "2026-12-22T10:10:21+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -15303,7 +15305,7 @@
      "url": "https://www.facebook.com/reel/1495139982797634/",
      "story_id": "1043172201478239",
      "views": 3,
-     "views_checked": "2026-12-22T09:47:37+05:30"
+     "views_checked": "2026-12-22T10:10:23+05:30"
     }
    },
    "variant": {
@@ -15381,7 +15383,7 @@
      "shares": 0,
      "saved": 0,
      "views": 17,
-     "views_checked": "2026-12-22T09:47:38+05:30",
+     "views_checked": "2026-12-22T10:10:26+05:30",
      "dead": false
     },
     "facebook": {
@@ -15396,7 +15398,7 @@
      "url": "https://www.facebook.com/reel/2847377438997837/",
      "story_id": "2494461437750748",
      "views": 199,
-     "views_checked": "2026-12-22T09:47:39+05:30"
+     "views_checked": "2026-12-22T10:10:27+05:30"
     }
    },
    "variant": {
@@ -15474,7 +15476,7 @@
      "shares": 0,
      "saved": 0,
      "views": 0,
-     "views_checked": "2026-12-22T09:47:38+05:30"
+     "views_checked": "2026-12-22T10:10:26+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -15488,7 +15490,7 @@
      "url": "https://www.facebook.com/reel/1894957734868269/",
      "story_id": "1540305324585208",
      "views": 0,
-     "views_checked": "2026-12-22T09:47:39+05:30"
+     "views_checked": "2026-12-22T10:10:27+05:30"
     }
    },
    "variant": {
@@ -15569,7 +15571,9 @@
      "shares": 0,
      "saved": 0,
      "views": 0,
-     "views_checked": "2026-12-22T09:47:42+05:30"
+     "views_checked": "2026-12-22T10:10:29+05:30",
+     "dead": true,
+     "dead_at": "2026-12-22T10:10:29+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -15583,7 +15587,7 @@
      "url": "https://www.facebook.com/reel/2424195288119970/",
      "story_id": "2365541794289436",
      "views": 0,
-     "views_checked": "2026-12-22T09:47:44+05:30"
+     "views_checked": "2026-12-22T10:10:31+05:30"
     }
    },
    "variant": {
@@ -15663,7 +15667,7 @@
      "shares": 0,
      "saved": 0,
      "views": 0,
-     "views_checked": "2026-12-22T09:47:43+05:30"
+     "views_checked": "2026-12-22T10:10:29+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -15677,7 +15681,7 @@
      "url": "https://www.facebook.com/reel/2082613785788375/",
      "story_id": "1641319977678138",
      "views": 0,
-     "views_checked": "2026-12-22T09:47:44+05:30"
+     "views_checked": "2026-12-22T10:10:31+05:30"
     }
    },
    "variant": {
@@ -15755,7 +15759,7 @@
      "shares": 0,
      "saved": 0,
      "views": 125,
-     "views_checked": "2026-12-22T09:47:39+05:30"
+     "views_checked": "2026-12-22T10:10:26+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -15769,7 +15773,7 @@
      "url": "https://www.facebook.com/reel/1826399495315520/",
      "story_id": "2096117091086595",
      "views": 0,
-     "views_checked": "2026-12-22T09:47:40+05:30"
+     "views_checked": "2026-12-22T10:10:28+05:30"
     }
    },
    "variant": {
@@ -15849,7 +15853,7 @@
      "shares": 0,
      "saved": 0,
      "views": 109,
-     "views_checked": "2026-12-22T09:47:37+05:30"
+     "views_checked": "2026-12-22T10:10:22+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -15863,7 +15867,7 @@
      "url": "https://www.facebook.com/reel/1219702093952177/",
      "story_id": "1715900726738877",
      "views": 20,
-     "views_checked": "2026-12-22T09:47:38+05:30"
+     "views_checked": "2026-12-22T10:10:24+05:30"
     }
    },
    "variant": {
@@ -15966,10 +15970,56 @@
     "v": 2
    },
    "duplicate_of": null,
-   "platforms": {},
+   "platforms": {
+    "instagram": {
+     "status": "posted",
+     "attempts": 0,
+     "updated": "2026-12-22T10:03:25+05:30",
+     "container_id": "17926715478529906",
+     "at": "2026-12-22T10:03:25+05:30",
+     "day": "2026-12-22",
+     "id": "18140165956707170",
+     "url": "https://www.instagram.com/reel/DhPM-MoukrZ/",
+     "story_id": "18133105180985466",
+     "reach": 0,
+     "watch_s": 0.0,
+     "skip": 0.0,
+     "shares": 0,
+     "saved": 0,
+     "views": 0,
+     "views_checked": "2026-12-22T10:10:22+05:30"
+    },
+    "facebook": {
+     "status": "posted",
+     "attempts": 0,
+     "updated": "2026-12-22T10:04:26+05:30",
+     "video_id": "1009433211855653",
+     "finished": true,
+     "at": "2026-12-22T10:04:26+05:30",
+     "day": "2026-12-22",
+     "id": "1009433211855653",
+     "url": "https://www.facebook.com/reel/1009433211855653/",
+     "story_id": "1929002668270242",
+     "views": 0,
+     "views_checked": "2026-12-22T10:10:24+05:30"
+    }
+   },
    "variant": {
     "style": "story",
-    "tags": 6
+    "tags": 6,
+    "hour": 10,
+    "trend": {
+     "tags": [],
+     "style": false,
+     "hour": false,
+     "tag_count": false,
+     "research": "2026-12-19"
+    },
+    "edit": {
+     "max_s": 12.0,
+     "hook": "ALL BLACK OUTFIT ENERGY",
+     "trimmed": false
+    }
    },
    "prepared_at": "2026-12-21T19:08:12+05:30"
   },
@@ -16011,40 +16061,155 @@
     "v": 2
    },
    "duplicate_of": null,
-   "platforms": {},
+   "platforms": {
+    "instagram": {
+     "status": "posted",
+     "attempts": 0,
+     "updated": "2026-12-22T10:06:48+05:30",
+     "container_id": "17874116094696997",
+     "at": "2026-12-22T10:06:48+05:30",
+     "day": "2026-12-22",
+     "id": "18144324214725208",
+     "url": "https://www.instagram.com/reel/DhPNY62hHDP/",
+     "story_id": "18015103970829105",
+     "reach": 0,
+     "watch_s": 0.0,
+     "skip": 0.0,
+     "shares": 0,
+     "saved": 0,
+     "views": 0,
+     "views_checked": "2026-12-22T10:10:30+05:30"
+    },
+    "facebook": {
+     "status": "posted",
+     "attempts": 0,
+     "updated": "2026-12-22T10:08:33+05:30",
+     "video_id": "3798944890259119",
+     "finished": true,
+     "at": "2026-12-22T10:08:33+05:30",
+     "day": "2026-12-22",
+     "id": "3798944890259119",
+     "url": "https://www.facebook.com/reel/3798944890259119/",
+     "story_id": "2294317941506009",
+     "views": 0,
+     "views_checked": "2026-12-22T10:10:32+05:30"
+    }
+   },
    "variant": {
     "style": "short",
-    "tags": 6
+    "tags": 6,
+    "hour": 10,
+    "trend": {
+     "tags": [
+      "hindihorror",
+      "scarystories",
+      "horrorshorts"
+     ],
+     "style": false,
+     "hour": false,
+     "tag_count": false,
+     "research": "2026-12-19"
+    },
+    "edit": {
+     "max_s": 45.0,
+     "hook": "WATER PARK TURNS TO BLOOD",
+     "trimmed": false
+    }
    },
    "prepared_at": "2026-12-21T22:18:48+05:30"
+  },
+  "672f128c9c26a3863979623229c8dc76": {
+   "file_id": "1X7SAX1vFd5yqbB1Y-mESSNCRhxUzmiIR",
+   "name": "_LITTL~3.MP4",
+   "niche": "aesthetic",
+   "first_seen": "2026-12-22T10:04:38+05:30",
+   "phash": [
+    18403106179117521,
+    110271599052383111,
+    221279098115341
+   ],
+   "caption": {
+    "ig_caption": "I always feel most myself when the whole city is asleep ✨\nAre you a night owl or an early bird? 🤍\n.\n.\n#aestheticreels #softlife #aesthetic #thatgirl #selfcare #wellness",
+    "yt_title": "Finding peace in quiet city nights ✨ #shorts",
+    "yt_description": "There is a special kind of magic in the city after dark. Romanticizing late night drives and quiet skyline views.\n\n#citynightsaesthetic #nightdrive #darkaesthetic #softlife #thatgirlaesthetic",
+    "yt_tags": [
+     "citynightsaesthetic",
+     "nightdrive",
+     "darkaesthetic",
+     "softlife",
+     "thatgirlaesthetic",
+     "cityskylineatnight",
+     "aestheticreels",
+     "nightvibes",
+     "peacefulnightaesthetic",
+     "aesthetic",
+     "thatgirl",
+     "glowup",
+     "aestheticvibes",
+     "reels",
+     "explorepage"
+    ],
+    "screen_hook": "LATE NIGHT CITY DRIVE DREAMS",
+    "summary": "A moody, cinematic montage captures shimmering city skylines, full moons, and night drives beneath glowing buildings.",
+    "best_start": 0.0,
+    "source": "gemini-video",
+    "v": 2
+   },
+   "duplicate_of": null,
+   "platforms": {},
+   "variant": {
+    "style": "story",
+    "tags": 6
+   },
+   "prepared_at": "2026-12-22T10:05:29+05:30"
+  },
+  "4ce790b7ddee86b64ccab4476aca5d90": {
+   "file_id": "1Led_fnnekD0UWpaQd8jOXJZAE0SLGHsV",
+   "name": "169.mp4",
+   "niche": "horror",
+   "first_seen": "2026-12-22T10:08:45+05:30",
+   "phash": [
+    2828044220367654799,
+    510915776949204759,
+    729061108699843866
+   ],
+   "caption": {
+    "ig_caption": "Purane neem ke ped par ulti latki thi woh chudel 👻\nReema ne use dekha, aur agli subah sirf uski chappal mili...\nAgar raat ko aisi aawaaz aaye, toh kya aap mudkar dekhoge? 🕯️\n.\n.\n#bhutiyakahani #hindihorror #horrorstories #darr #bhoot #horrorshorts",
+    "yt_title": "Ped Par Ulti Latki Thi Woh Chudel! 😱 #shorts",
+    "yt_description": "Sunsaan raste ke purane neem par ulti latki ek aisi chudel, jise dekhne wala kabhi wapas nahi lauta. Kya aap aisi raat mein akele chal paoge?\n\n#horrorstoriesinhindi #bhutiyakahani #chudelkikahani #darr #hindihorrorstories",
+    "yt_tags": [
+     "horrorstoriesinhindi",
+     "bhutiyakahani",
+     "chudelkikahani",
+     "darr",
+     "hindihorrorstories",
+     "scarystories",
+     "bhootvideo",
+     "paranormalactivity",
+     "horrorshorts",
+     "creepytale",
+     "horror",
+     "scary",
+     "creepy",
+     "horrorstories",
+     "paranormal"
+    ],
+    "screen_hook": "UPSIDE DOWN WITCH ON TREE",
+    "summary": "Reema and her friends encounter a demonic woman hanging upside down from an old tree at night, leading to Reema's eerie disappearance.",
+    "best_start": 12.0,
+    "source": "gemini-video",
+    "v": 2
+   },
+   "duplicate_of": null,
+   "platforms": {},
+   "variant": {
+    "style": "question",
+    "tags": 6
+   },
+   "prepared_at": "2026-12-22T10:09:39+05:30"
   }
  },
  "runs": [
-  {
-   "type": "post",
-   "errors": 0,
-   "rows": [
-    [
-     "aesthetic",
-     "all",
-     "—",
-     "nothing due — next slot 2pm (today: 2pm, 7pm)"
-    ],
-    [
-     "gta",
-     "all",
-     "—",
-     "nothing due — next slot 8pm (today: 8pm, 10pm)"
-    ],
-    [
-     "horror",
-     "all",
-     "—",
-     "nothing due — next slot 10am (today: 10am, 10pm)"
-    ]
-   ],
-   "at": "2026-12-20T09:32:44+05:30"
-  },
   {
    "type": "post",
    "errors": 0,
@@ -21349,34 +21514,107 @@
     ]
    ],
    "at": "2026-12-22T09:47:12+05:30"
+  },
+  {
+   "type": "post",
+   "errors": 0,
+   "rows": [
+    [
+     "aesthetic",
+     "instagram",
+     "_LITTL~2.MP4",
+     "✅ https://www.instagram.com/reel/DhPM-MoukrZ/"
+    ],
+    [
+     "aesthetic",
+     "instagram story",
+     "_LITTL~2.MP4",
+     "✅ shared to Story"
+    ],
+    [
+     "aesthetic",
+     "facebook",
+     "_LITTL~2.MP4",
+     "✅ https://www.facebook.com/reel/1009433211855653/"
+    ],
+    [
+     "aesthetic",
+     "facebook story",
+     "_LITTL~2.MP4",
+     "✅ shared to Story"
+    ],
+    [
+     "aesthetic",
+     "next",
+     "_LITTL~3.MP4",
+     "🧠 AI watched it — hook: LATE NIGHT CITY DRIVE DREAMS"
+    ],
+    [
+     "gta",
+     "all",
+     "—",
+     "nothing due — next slot 8pm (today: 8pm, 10pm)"
+    ],
+    [
+     "horror",
+     "instagram",
+     "168.mp4",
+     "✅ https://www.instagram.com/reel/DhPNY62hHDP/"
+    ],
+    [
+     "horror",
+     "instagram story",
+     "168.mp4",
+     "✅ shared to Story"
+    ],
+    [
+     "horror",
+     "facebook",
+     "168.mp4",
+     "✅ https://www.facebook.com/reel/3798944890259119/"
+    ],
+    [
+     "horror",
+     "facebook story",
+     "168.mp4",
+     "✅ shared to Story"
+    ],
+    [
+     "horror",
+     "next",
+     "169.mp4",
+     "🧠 AI watched it — hook: UPSIDE DOWN WITCH ON TREE"
+    ]
+   ],
+   "at": "2026-12-22T10:09:41+05:30"
   }
  ],
  "stock": {
-  "aesthetic": 1981,
+  "aesthetic": 1980,
   "gta": 551,
-  "horror": 810
+  "horror": 809
  },
  "inventory": {
   "aesthetic": {
-   "at": "2026-12-22T09:47:16+05:30",
+   "at": "2026-12-22T10:09:46+05:30",
    "in_drive": 2041,
-   "inbox": 1981,
-   "posted_folder": 55,
+   "inbox": 1980,
+   "posted_folder": 56,
    "duplicates": 0,
    "failed": 5,
-   "new": 1981,
+   "new": 1980,
    "left": {
-    "instagram": 1981,
-    "facebook": 1981
+    "instagram": 1980,
+    "facebook": 1980
    },
    "posted": {
-    "instagram": 55,
-    "facebook": 55,
+    "instagram": 56,
+    "facebook": 56,
     "youtube": 0
    },
    "posted_today": {
-    "instagram": 0,
-    "facebook": 0,
+    "instagram": 1,
+    "facebook": 1,
     "youtube": 0
    },
    "per_day": 2,
@@ -21389,11 +21627,11 @@
     10,
     19
    ],
-   "next_hour": 10,
+   "next_hour": 19,
    "due_now": false
   },
   "gta": {
-   "at": "2026-12-22T09:47:17+05:30",
+   "at": "2026-12-22T10:09:48+05:30",
    "in_drive": 617,
    "inbox": 559,
    "posted_folder": 57,
@@ -21428,25 +21666,25 @@
    "due_now": false
   },
   "horror": {
-   "at": "2026-12-22T09:47:19+05:30",
+   "at": "2026-12-22T10:09:50+05:30",
    "in_drive": 866,
-   "inbox": 811,
-   "posted_folder": 54,
+   "inbox": 810,
+   "posted_folder": 55,
    "duplicates": 1,
    "failed": 1,
-   "new": 810,
+   "new": 809,
    "left": {
-    "instagram": 810,
-    "facebook": 810
+    "instagram": 809,
+    "facebook": 809
    },
    "posted": {
-    "instagram": 54,
-    "facebook": 54,
+    "instagram": 55,
+    "facebook": 55,
     "youtube": 0
    },
    "posted_today": {
-    "instagram": 0,
-    "facebook": 0,
+    "instagram": 1,
+    "facebook": 1,
     "youtube": 0
    },
    "per_day": 2,
@@ -21454,12 +21692,12 @@
     "instagram",
     "facebook"
    ],
-   "days_left": 405,
+   "days_left": 404,
    "plan_today": [
     10,
     22
    ],
-   "next_hour": 10,
+   "next_hour": 22,
    "due_now": false
   }
  }
