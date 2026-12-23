@@ -384,9 +384,9 @@
      "mean": 0.137
     },
     "22": {
-     "n": 22,
-     "sum": 27.334,
-     "mean": 1.242
+     "n": 24,
+     "sum": 26.64,
+     "mean": 1.11
     },
     "18": {
      "n": 4,
@@ -431,9 +431,9 @@
      "mean": 0.772
     },
     "curiosity": {
-     "n": 6,
-     "sum": 1.504,
-     "mean": 0.251
+     "n": 8,
+     "sum": 0.811,
+     "mean": 0.101
     },
     "question": {
      "n": 44,
@@ -468,9 +468,9 @@
      "mean": 0.87
     },
     "5": {
-     "n": 34,
-     "sum": 38.882,
-     "mean": 1.144
+     "n": 36,
+     "sum": 38.189,
+     "mean": 1.061
     }
    }
   }
@@ -489,7 +489,7 @@
   "horror": {
    "tags": "5",
    "style": "question",
-   "hour": "22"
+   "hour": "10"
   }
  },
  "changes": [
@@ -1116,6 +1116,10 @@
   {
    "at": "2026-12-23T16:31:41+05:30",
    "text": "[auto from research] horror: new 'trend' caption style → Suspense Trap: End every caption with a chilling, direct question challenging the viewer's courage to survive the n"
+  },
+  {
+   "at": "2026-12-23T22:32:11+05:30",
+   "text": "horror: best hour is now **10am** (score +1.20, 26 posts) — was 10pm"
   }
  ],
  "daily": {
