@@ -5,162 +5,162 @@ What is getting views for other creators in each niche (last 7 days, India). The
 
 ## Bliss n Glow — aesthetic girl reels
 
-**In short:** Soft transitional aesthetics paired with cozy self-care and lifestyle moments are dominating the algorithms right now. Capitalizing on relatable micro-luxuries and aesthetic room setups will drive high engagement for your audience.
+**In short:** Short, ultra-relatable lifestyle moments combined with aesthetic transitions and cozy bedroom details are dominating views in India. Leveraging high-retention hooks about online shopping and quiet self-care routines drives massive engagement.
 
 | top Shorts this week | channel | views/day | length |
 |---|---|---|---|
-| [Skin Tone Chart 1–10 💕💗 Find Yours! #Shorts #shortvideo #ski](https://youtube.com/shorts/QNLSohwAykM) | Zee Glow Haven  | 1,447,018 | 8s |
-| [The Art Of Transition🎬 // Montagem tenta ultra slowed - Tent](https://youtube.com/shorts/2p_EhSq_RHg) | AMAN9X | 1,157,598 | 30s |
-| [Turning a Trash Table into a Asthetic table🤯 /#shorts #diy #](https://youtube.com/shorts/6zdt0rcBKJg) | Bloom with Payal | 977,457 | 138s |
-| [Sir tameez to hai per time nahi🤧#Funny #Shorts](https://youtube.com/shorts/riOtU5IyQSY) | Acexthetics | 869,587 | 25s |
-| [Best gift for her✨💜Link in BIO 🔗#shorts #aesthetic #fyp #pro](https://youtube.com/shorts/1ai_ANAeA_c) | Cute Bear 🇮🇳 | 852,077 | 13s |
-| [Jangan Tertipu Foto Liburan Estetik di Media Sosial 😱 #short](https://youtube.com/shorts/X3_1ctVNM2A) | Arfaro | 825,186 | 25s |
+| [Skin Tone Chart 1–10 💕💗 Find Yours! #Shorts #shortvideo #ski](https://youtube.com/shorts/QNLSohwAykM) | Zee Glow Haven  | 1,403,309 | 8s |
+| [My New Favorite Pants 💙✨](https://youtube.com/shorts/RTUww_pG5GE) |  zoeycaked6 | 1,022,663 | 6s |
+| [The Art Of Transition🎬 // Montagem tenta ultra slowed - Tent](https://youtube.com/shorts/2p_EhSq_RHg) | AMAN9X | 939,795 | 30s |
+| [Turning a Trash Table into a Asthetic table🤯 /#shorts #diy #](https://youtube.com/shorts/6zdt0rcBKJg) | Bloom with Payal | 909,016 | 138s |
+| [Dream of every bestie's 🙌🏻 #shortsfeed #trending #aesthetic ](https://youtube.com/shorts/IQR0g8WgmRU) | KENSHINX_77 | 876,348 | 6s |
+| [Sir tameez to hai per time nahi🤧#Funny #Shorts](https://youtube.com/shorts/riOtU5IyQSY) | Acexthetics | 832,461 | 25s |
 
-**Hot YouTube hashtags:** #shorts #aesthetic #trending #fyp #viral #youtubeshorts #viralvideo #viralshorts #projector #trendingshorts
-**Typical length of top Shorts:** 19s
+**Hot YouTube hashtags:** #shorts #aesthetic #trending #fyp #viral #viralvideo #shortvideo #youtubeshorts #shortsfeed #glowup
+**Typical length of top Shorts:** 15s
 
 | Instagram hashtag | avg engagement (top posts) | reels share |
 |---|---|---|
-| #thatgirl | 15,647 | 0% |
-| #aestheticreels | 6,692 | 0% |
-| #glowup | 5,616 | 0% |
-| #softlife | 3,078 | 0% |
-| #selfcare | 2,149 | 0% |
-| #aesthetic | 1,700 | 0% |
+| #thatgirl | 15,678 | 0% |
+| #glowup | 10,722 | 0% |
+| #aestheticreels | 6,892 | 0% |
+| #softlife | 4,423 | 0% |
+| #selfcare | 3,403 | 0% |
+| #aesthetic | 2,090 | 0% |
 
-**Instagram — when top posts go out (IST):** 10pm, 12am, 2pm, 5pm
+**Instagram — when top posts go out (IST):** 10pm, 11pm, 9pm, 2pm
 **Instagram — hashtags used by top posts:** about 5
-**Instagram — hashtags that appear with winners:** #fyp #explorepage #viral #lifestyle #ootd #explore #selflove #beauty #gewinnspiel #gym
+**Instagram — hashtags that appear with winners:** #explorepage #fyp #ootd #viral #explore #lifestyle #outfit #selflove #beauty #aesthetic
 
 **Instagram — opening lines of the most-liked posts:**
 - Life is good (I ordered something online) 🥨🥞🤎🍂🎞️
+- You never truly know what the future holds, and this side-by-side transformation is the ul
 - Letting the sunlight find me on a quiet afternoon. ☀️
+- Your feet deserve a little extra love, too! 💗
 - And that’s on telling a woman she can’t do it. Because she can and she will. #singlemum #g
-- La envidia no viene de desconocidos.
-- Drop a comment for presets!✨🌅
 
-**Applied automatically this week:** extra hashtag count tested: 5; hashtag pool: #thatgirl #aestheticreels #glowup #softlife #selfcare #aesthetic #cozyvibes #explorepage
+**Applied automatically this week:** extra posting hours tested: 11pm; extra hashtag count tested: 5; hashtag pool: #thatgirl #glowup #softlife #aestheticreels #selfcare #cozyvibes #aesthetic #selflove
 
 **Content ideas for this week:**
-- A smooth cinematic transition opening a glowing sunset window while brewing a morning iced coffee
-- A cozy room makeover featuring a warm star projector and aesthetic lighting setup
-- A gentle self-care night routine highlighting skincare bottles and journaling under soft lighting
-- A relatable text-on-screen reel about romanticizing your solo afternoon walks with soft lofi beats
-- A curated aesthetic gift guide showcasing dreamy room decor items with a link in bio callout
+- A cozy montage of unboxing a tiny online order with soft morning light filtering through sheer curtains ✨🤍
+- A cinematic transition showing a messy desk turning into a dreamy, glowing study setup with a sunset projector 🌅🌸
+- A relatable text-on-screen reel about romanticizing your late-night reading and journaling routine 📖🕯️
+- A soft-focus aesthetic clip of pouring iced matcha in a pretty glass while the afternoon sun hits just right 🍵✨
+- A gentle reminder reel for besties to slow down and romanticize their solo weekend mornings 🤍☕
 
 **Hook / title patterns that win:**
-- The Art Of Soft Transitions 🎬 || Cozy Vibe Glow-Up ✨
-- Morning Americano secured 🎀☕️ Link in BIO 🔗
-- Turning a plain corner into a dreamy aesthetic sanctuary 🤯✨
+- Life is good (I ordered something cozy online) 🥨🤎✨
+- Dream of every bestie's quiet evening setup 🙌🏻🌸
+- Turning a chaotic corner into a peaceful soft-life sanctuary 🤍🌿
 
-**Hashtags the bot will test:** #thatgirl #aestheticreels #glowup #softlife #selfcare #aesthetic #cozyvibes #shorts
+**Hashtags the bot will test:** #thatgirl #glowup #softlife #aestheticreels #selfcare #cozyvibes #aesthetic #selflove
 
-**New caption style being tested:** *Dreamy Minimal* — Keep captions brief, poetic, and comforting with gentle lowercase text and soft emojis.
+**New caption style being tested:** *SoftPoetic* — Write 1-2 lines of dreamy, comforting text paired with gentle emojis that make the viewer instantly want to romanticize their life.
 
 ## Wanted Level — GTA 6
 
-**In short:** Ultra-short 9-to-13 second clips syncing chaotic Vice City gameplay with viral music trends are currently driving millions of views in India. Shock value moments, slick driving physics, and instant-looping edits dominate the algorithm over traditional commentary.
+**In short:** Short-form gaming content leveraging the viral Boom Clap trend paired with Vice City visuals is dominating daily views in India. Ultra-fast pacing under 15 seconds with relatable gameplay moments and high-energy hooks drives maximum algorithmic push.
 
 | top Shorts this week | channel | views/day | length |
 |---|---|---|---|
-| [😱Gangnam style👅 Trend 🤪 / VICE CITY / GTA 6 GAMEPLAY#shorts#](https://youtube.com/shorts/SJrh4-QXo4s) | 𝗠αℊ𝚒c 𝐷𝒖𝑑𝘦𝟷𝟷⊘ | 6,335,016 | 7s |
-| [短短十几秒，反复看了好几遍 #gta  #gta6  #shorts](https://youtube.com/shorts/2vWI9EcNRW8) | Sichuan couple | 4,741,543 | 16s |
-| [Boom Clap Trend / VICE CITY / GTA 6 GAMEPLAY #shorts #viral](https://youtube.com/shorts/mnzURH5JrTI) | Chetvika Shorts | 4,495,188 | 11s |
-| [Every Time This Kid Crashes My Car in GTA 6, He Gets a Hot W](https://youtube.com/shorts/UzDzW9UrukE) | Scalpo | 4,216,930 | 131s |
-| [It was boring until this shot #gta  #gta6  #shorts](https://youtube.com/shorts/IT6-c8I0Lig) | GTA6-猎魔都市 | 3,841,827 | 11s |
-| [Boom Clap Trend  😱 / VICE CITY /GTA 6 GAMEPLAY#shorts #viral](https://youtube.com/shorts/ApfHMVwmeg8) | RC FAMILY MAGIC | 3,432,221 | 10s |
+| [Has this ever happened to you #gta#gta6#shorts](https://youtube.com/shorts/5JGGHSCQPcc) | Sichuan boy | 13,924,535 | 40s |
+| [Boom Clap Trend / VICE CITY / GTA 6 GAMEPLAY #shorts #viral](https://youtube.com/shorts/mnzURH5JrTI) | Chetvika Shorts | 3,947,185 | 11s |
+| [Every Time This Kid Crashes My Car in GTA 6, He Gets a Hot W](https://youtube.com/shorts/UzDzW9UrukE) | Scalpo | 3,536,709 | 131s |
+| [It was boring until this shot #gta  #gta6  #shorts](https://youtube.com/shorts/IT6-c8I0Lig) | GTA6-猎魔都市 | 3,165,882 | 11s |
+| [GTA 6 Developers Didn't Expect Players to Be This Creative](https://youtube.com/shorts/NyiIVTjqJEE) | TiHOME | 2,806,661 | 16s |
+| [Boom Clap Trend / VICE CITY / GTA 6 GAMEPLAY #shorts #viral](https://youtube.com/shorts/dQQQSRKuJxQ) | Chetvika Shorts | 2,604,396 | 12s |
 
-**Hot YouTube hashtags:** #gta6 #shorts #gta #gtavi #gta6gameplay #trending #viral #gamingshorts #boomclap #vicecity
-**Typical length of top Shorts:** 13s
+**Hot YouTube hashtags:** #gta6 #shorts #gtavi #gta #gta6gameplay #gamingshorts #trending #viral #vicecity #gaming
+**Typical length of top Shorts:** 14s
 
 | Instagram hashtag | avg engagement (top posts) | reels share |
 |---|---|---|
-| #gtaonline | 57,756 | 0% |
-| #gamingreels | 38,256 | 0% |
-| #rockstargames | 28,610 | 0% |
-| #gta6 | 17,074 | 0% |
-| #gtavi | 7,852 | 0% |
-| #vicecity | 3,084 | 0% |
+| #gtaonline | 57,786 | 0% |
+| #gamingreels | 43,088 | 0% |
+| #rockstargames | 23,471 | 0% |
+| #gtavi | 12,524 | 0% |
+| #gta6 | 10,329 | 0% |
+| #vicecity | 3,045 | 0% |
 
-**Instagram — when top posts go out (IST):** 8pm, 5am, 9pm, 11pm
+**Instagram — when top posts go out (IST):** 11pm, 8pm, 10pm, 9pm
 **Instagram — hashtags used by top posts:** about 5
-**Instagram — hashtags that appear with winners:** #gta6 #gtavi #rockstargames #gaming #gta #gta5 #grandtheftauto6 #grandtheftauto #fyp #lucia
+**Instagram — hashtags that appear with winners:** #gta6 #gtavi #rockstargames #gta #gaming #grandtheftautovi #lucia #gta5 #fyp #virtualphotography
 
 **Instagram — opening lines of the most-liked posts:**
 - Una gran cantidad de jugadores habría comenzado a experimentar con un supuesto exploit que
 - Goodbye GTA 5. Thank you for 13 years of unforgettable memories‼️🥺
 - My Free Fire Gaming Setup.🎮☠️🔥.
-- For the first time in years, we’re not excited for snow anymore. An era is over.
 - Dutch needed more money for Tahiti but was riding around in a limited-edition horse. 😭
+- 7/0 Yaad Hai Na ? 🤣
 
-**Applied automatically this week:** extra hashtag count tested: 5; hashtag pool: #gta6 #gtavi #vicecity #gta6gameplay #gamingreels #rockstargames #gamingshorts #gtaonline
+**Applied automatically this week:** extra posting hours tested: 11pm; extra hashtag count tested: 5; hashtag pool: #gta6 #gtavi #vicecity #gta6gameplay #gamingshorts #rockstargames #gaming #boomclap
 
 **Content ideas for this week:**
-- Boom Clap Vice City Drift: High-speed hypercar drift through Ocean Drive perfectly synced to the beat—would you survive this corner without crashing? 🏎️💨
-- 6-Star Police Carnage in GTA 6: Insane military tank chase montage through the neon streets—could you escape this wanted level? 🚔🔥
-- Lucia & Jason Store Robbery Gone Wrong: Fast cuts of chaotic shootout mechanics and crazy NPC ragdoll physics—would you back up your duo here? 🎮💀
-- It Was Boring Until This Sniper Shot: 10-second helicopter trickshot drop over Vice City—is your aim clean enough to hit this? 🎯🚁
-- Next-Gen NPC Freakout: Showing an unhinged beach NPC reaction that looks way too real—would you throw hands or run? 🥊🏝️
+- Drop into Vice City using the Boom Clap trend right as a 5-star police chase explodes into total chaos. 🔥🎮
+- Showcase a hidden GTA 6 physics detail nobody noticed, asking chat if they are ready for this level of realism. 🤯
+- Compare an OG GTA San Andreas street moment directly to the new GTA 6 graphics to trigger massive nostalgia in the comments. 🌴
+- Try an insane stunt on a Vice City rooftop that ends in an epic fail and ask your community if they could pull it off. 💀
+- Highlight Lucia doing the wildest possible thing in traffic while using a high-tempo gaming audio track to lock in retention. 🚔
 
 **Hook / title patterns that win:**
-- [Viral Audio] Trend 😱 | VICE CITY | GTA 6 GAMEPLAY 🔥
-- It was boring until this shot in Vice City... 💀🎮
-- Do you know this feeling in GTA 6? 🚔 (Would you do this?)
+- Boom Clap Trend 😱 | VICE CITY | GTA 6 GAMEPLAY #shorts #viral
+- Has this ever happened to you in GTA 6? #gta #gta6 #shorts
+- GTA 6 Developers Didn't Expect Players to Be This Creative 🔥
 
-**Hashtags the bot will test:** #gta6 #gtavi #vicecity #gta6gameplay #gamingreels #rockstargames #gamingshorts #gtaonline
+**Hashtags the bot will test:** #gta6 #gtavi #vicecity #gta6gameplay #gamingshorts #rockstargames #gaming #boomclap
 
-**New caption style being tested:** *Hype Sync* — Open with an aggressive slang-heavy hook, match gameplay cuts precisely to trending beat drops under 12 seconds, and force engagement with a direct 'would you do this?' question.
+**New caption style being tested:** *Hype-Bait* — Open with an aggressive hook or trending audio beat immediately, followed by gamer slang and a direct question to farm comment engagement.
 
 ## Darr Diaries — horror
 
-**In short:** Suspense-heavy village curse lores and creeping midnight taboos ('is gaon mein koi...', 'har raat wo pair...') are driving massive viewership in Hindi horror. Pacing that builds on a terrifying forbidden rule with an unresolved cliffhanger keeps audiences gripped and debating in the comments.
+**In short:** Localized, mystery-driven Hinglish horror narratives featuring forbidden village rules and eerie nocturnal happenings are dominating top-performing content in India. Shorter suspense clips combined with open-ended survival questions drive maximum engagement and watch time.
 
 | top Shorts this week | channel | views/day | length |
 |---|---|---|---|
-| [Ram Bhakt ki Kahani 🚩😍//Jai Shri Ram !! Ram Navam // Ramji s](https://youtube.com/shorts/7qA1qdQ0TTA) | Sunsa Ki masti | 1,457,683 | 11s |
-| [हर रात वो पैर थोड़ा और अंदर आते थे... 😨 part -1/ Diwali Horr](https://youtube.com/shorts/g7idh0naf-s) | Mind Spark | 618,314 | 72s |
-| [Ghost Prank On SejalPart-17💀  #shorts #ytshorts #Horror](https://youtube.com/shorts/HY2g1t21DmQ) | Trigun ki Series | 372,450 | 85s |
-| [सूरज निकलने तक बचना होगा! 🐺😱 / डरावना भेड़िया#HindiShorts #H](https://youtube.com/shorts/mmSUbAWwUXY) | Roblox rant pro | 347,749 | 178s |
-| [50 साल से इस गांव में कोई बच्चा पैदा नहीं हुआ।](https://youtube.com/shorts/y25yntzDGcc) | movie with story 1  | 316,001 | 129s |
-| [इस गाँव में कोई सिंदूर नहीं लगाता... 😨 / Hindi Horror Story ](https://youtube.com/shorts/OGKDevOAiJ0) | Tiny Wild Tales | 304,413 | 94s |
+| [Ram Bhakt ki Kahani 🚩😍//Jai Shri Ram !! Ram Navam // Ramji s](https://youtube.com/shorts/7qA1qdQ0TTA) | Sunsa Ki masti | 1,221,351 | 11s |
+| [Ram Bhakt ki Kahani 🚩💖//Jai Shri Ram !! Ram Navam // Ramji s](https://youtube.com/shorts/v4tf1E9xVcQ) | Sunsa Ki masti | 820,307 | 23s |
+| [हर रात वो पैर थोड़ा और अंदर आते थे... 😨 part -1/ Diwali Horr](https://youtube.com/shorts/g7idh0naf-s) | Mind Spark | 574,112 | 72s |
+| [Ghost Prank On SejalPart-17💀  #shorts #ytshorts #Horror](https://youtube.com/shorts/HY2g1t21DmQ) | Trigun ki Series | 349,289 | 85s |
+| [इस गाँव में कोई सिंदूर नहीं लगाता... 😨 / Hindi Horror Story ](https://youtube.com/shorts/OGKDevOAiJ0) | Tiny Wild Tales | 336,256 | 94s |
+| [सूरज निकलने तक बचना होगा! 🐺😱 / डरावना भेड़िया#HindiShorts #H](https://youtube.com/shorts/mmSUbAWwUXY) | Roblox rant pro | 261,144 | 178s |
 
-**Hot YouTube hashtags:** #shorts #bhoot #horrorstory #youtubeshorts #bhootwala #bhootwalacartoon #horror #scarystories #ytshorts #bhootbhoot
-**Typical length of top Shorts:** 40s
+**Hot YouTube hashtags:** #shorts #horrorstory #bhoot #bhootwalacartoon #youtubeshorts #scarystories #cartoon #bhootwala #horror #ytshorts
+**Typical length of top Shorts:** 44s
 
 | Instagram hashtag | avg engagement (top posts) | reels share |
 |---|---|---|
-| #bhoot | 39,776 | 27% |
-| #paranormal | 25,804 | 0% |
-| #scarystories | 12,630 | 0% |
-| #horrorstories | 8,608 | 0% |
-| #darr | 6,631 | 43% |
-| #hindihorror | 1,492 | 7% |
+| #bhoot | 44,483 | 30% |
+| #paranormal | 12,247 | 0% |
+| #scarystories | 10,251 | 0% |
+| #horrorstories | 8,631 | 0% |
+| #darr | 7,990 | 47% |
+| #hindihorror | 1,496 | 10% |
 
-**Instagram — when top posts go out (IST):** 8pm, 11pm, 10am, 9pm
+**Instagram — when top posts go out (IST):** 8pm, 10am, 11pm, 12am
 **Instagram — hashtags used by top posts:** about 5
-**Instagram — hashtags that appear with winners:** #horror #ghost #horrorstory #scary #haunted #halloween #shahrukhkhan #ghoststories #srk #creepy
+**Instagram — hashtags that appear with winners:** #horror #ghost #scary #halloween #shahrukhkhan #creepy #ghoststories #haunted #bollywood #vickykaushal
 
 **Instagram — opening lines of the most-liked posts:**
 - Paid promotion available 💸
-- Los fantasmas querían mi alma, yo la sala color verde olivo. 👻👻
-- 21 02 2020. #Bhoot #TheHauntedShip
+- Ghar se nikalte hi, kuch door chalte hi, raste mein hai #BigBoss ka ghar! Stay tuned... th
 - 4 camels
-- Scary fact: Larry often rejected the advances of others.
+- A diferencia de lo que muchos creen, la leyenda de La Llorona no es exclusiva de México. A
+- 🙂
 
-**Applied automatically this week:** extra posting hours tested: 11pm; extra hashtag count tested: 5; hashtag pool: #bhoot #darr #hindihorror #scarystories #horrorstory #bhutiya #paranormal #horrorshorts
+**Applied automatically this week:** extra hashtag count tested: 5; hashtag pool: #horror #bhoot #hindihorror #scarystories #darr #horrorstories #paranormal #ytshorts
 
 **Content ideas for this week:**
-- Is gaon mein shaam 7 baje ke baad koi aaina (mirror) nahi dekhta... aakhir aaine mein kya dikhta hai?
-- Har raat chat se ghungroo ki aawaz aati hai, par us flat mein pichle 10 saal se koi nahi rehta.
-- Rule #1: Agar raat ko 3:15 AM par door par 3 knocks hon, toh galti se bhi mat kholna.
-- Highway 44 ki wo safed saari wali aurat jo lift maangti hai, par seat par koi nahi baithta.
-- 50 saal se is haveli ka ek kamra band hai... aur kal raat wahan se rone ki aawaz aayi.
+- हर रात 3 बजे शीशे में दिखने वाली परछाई... क्या आप हिम्मत करेंगे देखने की? 😨 #DarrDiaries
+- इस कमरे की खिड़की कभी मत खोलना, वरना बाहर कोई आपका इंतज़ार कर रहा है! 🕯️😱
+- जिस गाँव में आज तक किसी ने सूरज ढलने के बाद दरवाजा नहीं खोला... वहाँ रात को क्या होता है? 💀
+- Ek aisi lift jo sirf unhi floors par rukti hai jo maps par exist hi nahi karte... Would you survive? 🚪
+- 50 साल से बंद उस तहखाने से रोज रात को क्यों आती है पायल की आवाज़? 🕯️👻
 
 **Hook / title patterns that win:**
-- इस गाँव में कोई [Normal Action] नहीं करता... 😨🕯️
-- [Occasion/Time] की रात… [Specific Warning] मत करना! 😱💀
-- हर रात वो [Creepy Detail] थोड़ा और पास आता था... ⏳🚪
+- हर रात [डरावनी घटना]... 😨 | [Village/Room] Horror Story
+- [संख्या] साल से इस [जगह] में [असामान्य घटना] नहीं हुई... 😱
+- [त्योहार/रात] की रात…[खतरनाक काम] मत करना! 🕯️#HorrorStory
 
-**Hashtags the bot will test:** #bhoot #darr #hindihorror #scarystories #horrorstory #bhutiya #paranormal #horrorshorts
+**Hashtags the bot will test:** #horror #bhoot #hindihorror #scarystories #darr #horrorstories #paranormal #ytshorts
 
-**New caption style being tested:** *Ominous Taboo* — Open with a terrifying Hinglish forbidden rule, describe the slow escalation of dread, and close on a chilling cliffhanger asking if the viewer would survive the night. 👻🕯️
+**New caption style being tested:** *Suspense Trap* — End every caption with a chilling, direct question challenging the viewer's courage to survive the night.
