@@ -1251,7 +1251,7 @@
    },
    "horror/instagram": {
     "followers": 3,
-    "posts": 59,
+    "posts": 60,
     "username": "darrdiaries_yts"
    },
    "horror/facebook": {
@@ -1269,7 +1269,7 @@
    "followers": 2,
    "posts": 68,
    "username": "bliss_nglow",
-   "at": "2026-12-24T16:47:47+05:30",
+   "at": "2026-12-24T17:06:00+05:30",
    "ok": true
   },
   "aesthetic/youtube": {
@@ -1278,14 +1278,14 @@
    "videos": 0,
    "handle": "@blissnglowshorts",
    "title": "Bliss N Glow",
-   "at": "2026-12-24T16:47:51+05:30",
+   "at": "2026-12-24T17:06:03+05:30",
    "ok": true
   },
   "gta/instagram": {
    "followers": 7,
    "posts": 62,
    "username": "wanted_level_yts",
-   "at": "2026-12-24T16:47:54+05:30",
+   "at": "2026-12-24T17:06:06+05:30",
    "ok": true
   },
   "gta/youtube": {
@@ -1294,7 +1294,7 @@
    "videos": 0,
    "handle": "@wantedlevel-yts",
    "title": "Wanted Level",
-   "at": "2026-12-24T16:47:58+05:30",
+   "at": "2026-12-24T17:06:08+05:30",
    "ok": true
   },
   "horror/youtube": {
@@ -1303,35 +1303,35 @@
    "videos": 0,
    "handle": "@darrdiaries-yts",
    "title": "Darr Diaries",
-   "at": "2026-12-24T16:48:05+05:30",
+   "at": "2026-12-24T17:06:13+05:30",
    "ok": true
   },
   "aesthetic/facebook": {
    "followers": 0,
    "name": "Bliss N Glow",
    "url": "https://www.facebook.com/1363246033549819",
-   "at": "2026-12-24T16:47:50+05:30",
+   "at": "2026-12-24T17:06:03+05:30",
    "ok": true
   },
   "gta/facebook": {
    "followers": 0,
    "name": "Wanted Level",
    "url": "https://www.facebook.com/1381962041676039",
-   "at": "2026-12-24T16:47:58+05:30",
+   "at": "2026-12-24T17:06:08+05:30",
    "ok": true
   },
   "horror/instagram": {
    "followers": 3,
-   "posts": 59,
+   "posts": 60,
    "username": "darrdiaries_yts",
-   "at": "2026-12-24T16:48:01+05:30",
+   "at": "2026-12-24T17:06:11+05:30",
    "ok": true
   },
   "horror/facebook": {
    "followers": 163,
    "name": "Darr Diaries",
    "url": "https://www.facebook.com/728218937273915",
-   "at": "2026-12-24T16:48:05+05:30",
+   "at": "2026-12-24T17:06:13+05:30",
    "ok": true
   }
  },
@@ -1342,7 +1342,7 @@
     "at": "2026-12-24T04:33:04+0000",
     "likes": 0,
     "comments": 0,
-    "views": 33,
+    "views": 34,
     "caption": "Small treats always make the heaviest days feel just a little lighter. ✨\n\nWhat i"
    },
    {
@@ -1733,6 +1733,14 @@
   ],
   "horror/instagram": [
    {
+    "url": "https://www.instagram.com/reel/DhVGo3Wq7Qz/",
+    "at": "2026-12-24T11:33:13+0000",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "caption": "Raat 12 baje agar darwaze par baal dikhein, toh kabhi aage mat badhna. 😱\nMeera g"
+   },
+   {
     "url": "https://www.instagram.com/reel/DhUXVdsxNGl/",
     "at": "2026-12-24T04:39:49+0000",
     "likes": 0,
@@ -1819,17 +1827,17 @@
     "comments": 0,
     "views": 0,
     "caption": "Teenagers walked through the graveyard at midnight and met something ancient.\n\nW"
-   },
-   {
-    "url": "https://www.instagram.com/reel/DhGMMWaOKsy/",
-    "at": "2026-12-18T16:33:04+0000",
-    "likes": 0,
-    "comments": 0,
-    "views": 37,
-    "caption": "Raat ko akela dekh screen se bahar nikal aayi chudailen. 😱\nAgar tumhare computer"
    }
   ],
   "horror/facebook": [
+   {
+    "url": "https://www.facebook.com/reel/41095500526732128/",
+    "at": "2026-12-24T11:34:08+0000",
+    "views": 0,
+    "likes": null,
+    "comments": null,
+    "caption": "Raat 12 baje agar darwaze par baal dikhein, toh kabhi aage mat badhna. 😱\nMeera g"
+   },
    {
     "url": "https://www.facebook.com/reel/1678361327399565/",
     "at": "2026-12-24T04:40:49+0000",
@@ -1917,16 +1925,8 @@
     "likes": null,
     "comments": null,
     "caption": "Teenagers walked through the graveyard at midnight and met something ancient.\n\nW"
-   },
-   {
-    "url": "https://www.facebook.com/reel/1720682076310626/",
-    "at": "2026-12-18T16:33:55+0000",
-    "views": 0,
-    "likes": null,
-    "comments": null,
-    "caption": "Raat ko akela dekh screen se bahar nikal aayi chudailen. 😱\nAgar tumhare computer"
    }
   ]
  },
- "updated": "2026-12-24T16:48:05+05:30"
+ "updated": "2026-12-24T17:06:13+05:30"
 }
