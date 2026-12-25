@@ -1292,7 +1292,7 @@
    },
    "horror/instagram": {
     "followers": 3,
-    "posts": 61,
+    "posts": 62,
     "username": "darrdiaries_yts"
    },
    "horror/facebook": {
@@ -1310,7 +1310,7 @@
    "followers": 2,
    "posts": 69,
    "username": "bliss_nglow",
-   "at": "2026-12-25T11:47:19+05:30",
+   "at": "2026-12-25T12:06:47+05:30",
    "ok": true
   },
   "aesthetic/youtube": {
@@ -1319,14 +1319,14 @@
    "videos": 0,
    "handle": "@blissnglowshorts",
    "title": "Bliss N Glow",
-   "at": "2026-12-25T11:47:22+05:30",
+   "at": "2026-12-25T12:06:49+05:30",
    "ok": true
   },
   "gta/instagram": {
    "followers": 7,
    "posts": 64,
    "username": "wanted_level_yts",
-   "at": "2026-12-25T11:47:24+05:30",
+   "at": "2026-12-25T12:06:52+05:30",
    "ok": true
   },
   "gta/youtube": {
@@ -1335,7 +1335,7 @@
    "videos": 0,
    "handle": "@wantedlevel-yts",
    "title": "Wanted Level",
-   "at": "2026-12-25T11:47:27+05:30",
+   "at": "2026-12-25T12:06:54+05:30",
    "ok": true
   },
   "horror/youtube": {
@@ -1344,35 +1344,35 @@
    "videos": 0,
    "handle": "@darrdiaries-yts",
    "title": "Darr Diaries",
-   "at": "2026-12-25T11:47:31+05:30",
+   "at": "2026-12-25T12:06:59+05:30",
    "ok": true
   },
   "aesthetic/facebook": {
    "followers": 0,
    "name": "Bliss N Glow",
    "url": "https://www.facebook.com/1363246033549819",
-   "at": "2026-12-25T11:47:21+05:30",
+   "at": "2026-12-25T12:06:49+05:30",
    "ok": true
   },
   "gta/facebook": {
    "followers": 0,
    "name": "Wanted Level",
    "url": "https://www.facebook.com/1381962041676039",
-   "at": "2026-12-25T11:47:26+05:30",
+   "at": "2026-12-25T12:06:54+05:30",
    "ok": true
   },
   "horror/instagram": {
    "followers": 3,
-   "posts": 61,
+   "posts": 62,
    "username": "darrdiaries_yts",
-   "at": "2026-12-25T11:47:29+05:30",
+   "at": "2026-12-25T12:06:57+05:30",
    "ok": true
   },
   "horror/facebook": {
    "followers": 164,
    "name": "Darr Diaries",
    "url": "https://www.facebook.com/728218937273915",
-   "at": "2026-12-25T11:47:31+05:30",
+   "at": "2026-12-25T12:06:59+05:30",
    "ok": true
   }
  },
@@ -1383,7 +1383,7 @@
     "at": "2026-12-24T13:32:37+0000",
     "likes": 8,
     "comments": 0,
-    "views": 101,
+    "views": 102,
     "caption": "Late nights and city lights. 🤍✨\n\nWhat is your dream car?\n.\n.\n#thatgirl #aestheti"
    },
    {
@@ -1774,11 +1774,19 @@
   ],
   "horror/instagram": [
    {
+    "url": "https://www.instagram.com/reel/DhXJGX5Je90/",
+    "at": "2026-12-25T06:33:26+0000",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "caption": "Kabhi aaine mein ajeeb parchhai dekhi hai? 🪞 Tanisha aaine ke andar kaid ho gayi"
+   },
+   {
     "url": "https://www.instagram.com/reel/DhW7WjTMF_b/",
     "at": "2026-12-25T04:33:01+0000",
     "likes": 2,
     "comments": 0,
-    "views": 189,
+    "views": 190,
     "caption": "POV: You thought the creepy park rumor was just a joke 💀🕯️ Would you dare sit on"
    },
    {
@@ -1860,17 +1868,17 @@
     "comments": 0,
     "views": 143,
     "caption": "Pahadon mein aisi aawaz sun kar kabhi rukna mat... 🕯️\nJo is ghaati mein gaya, ka"
-   },
-   {
-    "url": "https://www.instagram.com/reel/DhIxFa3tCXY/",
-    "at": "2026-12-19T16:34:05+0000",
-    "likes": 0,
-    "comments": 0,
-    "views": 0,
-    "caption": "Ek aam sa game... lekin screen se sach me bahar aa gayi maut. 📱💀\n\nAgar tum Sunny"
    }
   ],
   "horror/facebook": [
+   {
+    "url": "https://www.facebook.com/reel/3408489626008468/",
+    "at": "2026-12-25T06:34:22+0000",
+    "views": 0,
+    "likes": null,
+    "comments": null,
+    "caption": "Kabhi aaine mein ajeeb parchhai dekhi hai? 🪞 Tanisha aaine ke andar kaid ho gayi"
+   },
    {
     "url": "https://www.facebook.com/reel/1843023833696966/",
     "at": "2026-12-25T04:33:52+0000",
@@ -1958,16 +1966,8 @@
     "likes": null,
     "comments": null,
     "caption": "Pahadon mein aisi aawaz sun kar kabhi rukna mat... 🕯️\nJo is ghaati mein gaya, ka"
-   },
-   {
-    "url": "https://www.facebook.com/reel/3926970934107261/",
-    "at": "2026-12-19T16:34:58+0000",
-    "views": 1,
-    "likes": null,
-    "comments": null,
-    "caption": "Ek aam sa game... lekin screen se sach me bahar aa gayi maut. 📱💀\n\nAgar tum Sunny"
    }
   ]
  },
- "updated": "2026-12-25T11:47:31+05:30"
+ "updated": "2026-12-25T12:06:59+05:30"
 }
