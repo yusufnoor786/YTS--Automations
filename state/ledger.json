@@ -17036,7 +17036,7 @@
      "shares": 0,
      "saved": 0,
      "views": 138,
-     "views_checked": "2026-12-26T11:48:07+05:30",
+     "views_checked": "2026-12-26T12:12:19+05:30",
      "dead": false
     },
     "facebook": {
@@ -17051,7 +17051,7 @@
      "url": "https://www.facebook.com/reel/1169796625831427/",
      "story_id": "1205684358808536",
      "views": 0,
-     "views_checked": "2026-12-26T11:48:08+05:30"
+     "views_checked": "2026-12-26T12:12:20+05:30"
     }
    },
    "variant": {
@@ -17424,7 +17424,7 @@
      "shares": 0,
      "saved": 0,
      "views": 113,
-     "views_checked": "2026-12-26T11:48:04+05:30",
+     "views_checked": "2026-12-26T12:12:16+05:30",
      "dead": false
     },
     "facebook": {
@@ -17439,7 +17439,7 @@
      "url": "https://www.facebook.com/reel/2691549841362546/",
      "story_id": "3760522197450765",
      "views": 0,
-     "views_checked": "2026-12-26T11:48:06+05:30"
+     "views_checked": "2026-12-26T12:12:18+05:30"
     }
    },
    "variant": {
@@ -17521,7 +17521,7 @@
      "shares": 0,
      "saved": 0,
      "views": 0,
-     "views_checked": "2026-12-26T11:48:10+05:30",
+     "views_checked": "2026-12-26T12:12:21+05:30",
      "dead": true,
      "dead_at": "2026-12-25T17:18:49+05:30"
     },
@@ -17537,7 +17537,7 @@
      "url": "https://www.facebook.com/reel/41095500526732128/",
      "story_id": "1205962951857097",
      "views": 0,
-     "views_checked": "2026-12-26T11:48:11+05:30"
+     "views_checked": "2026-12-26T12:12:24+05:30"
     }
    },
    "variant": {
@@ -17614,7 +17614,7 @@
      "shares": 0,
      "saved": 0,
      "views": 276,
-     "views_checked": "2026-12-26T11:48:10+05:30",
+     "views_checked": "2026-12-26T12:12:21+05:30",
      "dead": false
     },
     "facebook": {
@@ -17629,7 +17629,7 @@
      "url": "https://www.facebook.com/reel/1843023833696966/",
      "story_id": "2184257938848435",
      "views": 0,
-     "views_checked": "2026-12-26T11:48:11+05:30"
+     "views_checked": "2026-12-26T12:12:24+05:30"
     }
    },
    "variant": {
@@ -17703,13 +17703,13 @@
      "id": "18125076158059248",
      "url": "https://www.instagram.com/reel/DhX5G0vowIh/",
      "story_id": "18112175597544454",
-     "reach": 85,
+     "reach": 86,
      "watch_s": 2.0,
-     "skip": 84.7,
+     "skip": 85.9,
      "shares": 0,
      "saved": 0,
      "views": 98,
-     "views_checked": "2026-12-26T11:48:05+05:30"
+     "views_checked": "2026-12-26T12:12:17+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -17723,7 +17723,7 @@
      "url": "https://www.facebook.com/reel/30515912964677254/",
      "story_id": "1648440747047544",
      "views": 12,
-     "views_checked": "2026-12-26T11:48:06+05:30"
+     "views_checked": "2026-12-26T12:12:18+05:30"
     }
    },
    "variant": {
@@ -17801,7 +17801,7 @@
      "shares": 0,
      "saved": 0,
      "views": 34,
-     "views_checked": "2026-12-26T11:48:07+05:30",
+     "views_checked": "2026-12-26T12:12:19+05:30",
      "dead": false
     },
     "facebook": {
@@ -17816,7 +17816,7 @@
      "url": "https://www.facebook.com/reel/1187546057005846/",
      "story_id": "1747670540269264",
      "views": 0,
-     "views_checked": "2026-12-26T11:48:09+05:30"
+     "views_checked": "2026-12-26T12:12:20+05:30"
     }
    },
    "variant": {
@@ -17888,7 +17888,7 @@
      "shares": 0,
      "saved": 0,
      "views": 133,
-     "views_checked": "2026-12-26T11:48:07+05:30"
+     "views_checked": "2026-12-26T12:12:20+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -17902,7 +17902,7 @@
      "url": "https://www.facebook.com/reel/1159029990274687/",
      "story_id": "30222606557365146",
      "views": 2,
-     "views_checked": "2026-12-26T11:48:09+05:30"
+     "views_checked": "2026-12-26T12:12:20+05:30"
     }
    },
    "variant": {
@@ -17979,7 +17979,8 @@
      "shares": 0,
      "saved": 0,
      "views": 21,
-     "views_checked": "2026-12-26T11:48:11+05:30"
+     "views_checked": "2026-12-26T12:12:23+05:30",
+     "dead": false
     },
     "facebook": {
      "status": "posted",
@@ -17993,7 +17994,7 @@
      "url": "https://www.facebook.com/reel/3408489626008468/",
      "story_id": "1200798836200233",
      "views": 0,
-     "views_checked": "2026-12-26T11:48:12+05:30"
+     "views_checked": "2026-12-26T12:12:24+05:30"
     }
    },
    "variant": {
@@ -18073,7 +18074,7 @@
      "shares": 0,
      "saved": 0,
      "views": 0,
-     "views_checked": "2026-12-26T11:48:11+05:30"
+     "views_checked": "2026-12-26T12:12:23+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -18087,7 +18088,7 @@
      "url": "https://www.facebook.com/reel/2630203450820972/",
      "story_id": "1837434027543653",
      "views": 0,
-     "views_checked": "2026-12-26T11:48:12+05:30"
+     "views_checked": "2026-12-26T12:12:24+05:30"
     }
    },
    "variant": {
@@ -18163,7 +18164,7 @@
      "shares": 0,
      "saved": 0,
      "views": 132,
-     "views_checked": "2026-12-26T11:48:08+05:30"
+     "views_checked": "2026-12-26T12:12:20+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -18177,7 +18178,7 @@
      "url": "https://www.facebook.com/reel/1784915615926076/",
      "story_id": "2593314584777284",
      "views": 0,
-     "views_checked": "2026-12-26T11:48:09+05:30"
+     "views_checked": "2026-12-26T12:12:21+05:30"
     }
    },
    "variant": {
@@ -18255,7 +18256,7 @@
      "shares": 0,
      "saved": 0,
      "views": 117,
-     "views_checked": "2026-12-26T11:48:05+05:30"
+     "views_checked": "2026-12-26T12:12:18+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -18269,7 +18270,7 @@
      "url": "https://www.facebook.com/reel/3955860071222205/",
      "story_id": "1552516403407513",
      "views": 32,
-     "views_checked": "2026-12-26T11:48:06+05:30"
+     "views_checked": "2026-12-26T12:12:19+05:30"
     }
    },
    "variant": {
@@ -18423,40 +18424,106 @@
     "v": 2
    },
    "duplicate_of": null,
+   "platforms": {
+    "instagram": {
+     "status": "posted",
+     "attempts": 0,
+     "updated": "2026-12-26T12:04:06+05:30",
+     "container_id": "17875315857696997",
+     "at": "2026-12-26T12:04:06+05:30",
+     "day": "2026-12-26",
+     "id": "18029515040712969",
+     "url": "https://www.instagram.com/reel/DhZt_b_B9DO/",
+     "story_id": "18230655508344241",
+     "reach": 0,
+     "watch_s": 0.0,
+     "skip": 0.0,
+     "shares": 0,
+     "saved": 0,
+     "views": 0,
+     "views_checked": "2026-12-26T12:12:23+05:30"
+    },
+    "facebook": {
+     "status": "posted",
+     "attempts": 0,
+     "updated": "2026-12-26T12:05:31+05:30",
+     "video_id": "1748630033648427",
+     "finished": true,
+     "at": "2026-12-26T12:05:31+05:30",
+     "day": "2026-12-26",
+     "id": "1748630033648427",
+     "url": "https://www.facebook.com/reel/1748630033648427/",
+     "story_id": "1162677400008920",
+     "views": 0,
+     "views_checked": "2026-12-26T12:12:24+05:30"
+    }
+   },
+   "variant": {
+    "style": "question",
+    "tags": 6,
+    "hour": 12,
+    "trend": {
+     "tags": [],
+     "style": false,
+     "hour": false,
+     "tag_count": false,
+     "research": "2026-12-23"
+    },
+    "edit": {
+     "max_s": 45.0,
+     "hook": "DEAD NURSE IN THE CORRIDOR",
+     "trimmed": false
+    }
+   },
+   "prepared_at": "2026-12-26T10:06:47+05:30"
+  },
+  "884b8cb9eab2ce88ec5a5c5ca80ef960": {
+   "file_id": "18kivFDq4qojbcJujfe69dc-vce6n6SvU",
+   "name": "228.mp4",
+   "niche": "horror",
+   "first_seen": "2026-12-26T12:05:41+05:30",
+   "phash": [
+    2246795056792615480,
+    11402589418574695130,
+    11731514285328551815
+   ],
+   "caption": {
+    "ig_caption": "Muskan thought it was just another station stop at midnight... 🚂👻\nOnce you step onto platform Wapasi, there is no going back.\nAgar aadhi raat ko aisi train rooki, toh kya tum utroge?\n.\n.\n#hauntedtrain #horrorstoryhindi #chudailkikahani #darriaries #indianhorror",
+    "yt_title": "Never Step Off The Train At Wapasi Station 😱 #shorts",
+    "yt_description": "Muskan was traveling alone at night when her train stopped at an unknown station with a waiting stranger. Would you have stepped off into the dark?\n\n#horrorstorieshindi #hauntedtrainstory #ghoststorieshindi #darrdiaries #chudailstory",
+    "yt_tags": [
+     "horrorstorieshindi",
+     "hauntedtrainstory",
+     "ghoststorieshindi",
+     "darrdiaries",
+     "chudailstory",
+     "scaryanimationhindi",
+     "wapasistationhorror",
+     "creepytrainstation",
+     "horror",
+     "scary",
+     "creepy",
+     "horrorstories",
+     "paranormal",
+     "darr",
+     "bhoot"
+    ],
+    "screen_hook": "NEVER GET OFF THIS TRAIN",
+    "summary": "A girl traveling alone on a late-night train steps off at an eerie deserted station after an old woman calls to her, only to discover the train has vanished and she is trapped to become the next demon",
+    "best_start": 10.0,
+    "source": "gemini-video",
+    "v": 2
+   },
+   "duplicate_of": null,
    "platforms": {},
    "variant": {
     "style": "question",
-    "tags": 6
+    "tags": 5
    },
-   "prepared_at": "2026-12-26T10:06:47+05:30"
+   "prepared_at": "2026-12-26T12:11:44+05:30"
   }
  },
  "runs": [
-  {
-   "type": "post",
-   "errors": 0,
-   "rows": [
-    [
-     "aesthetic",
-     "all",
-     "—",
-     "nothing due — next slot 7pm (today: 10am, 7pm)"
-    ],
-    [
-     "gta",
-     "all",
-     "—",
-     "nothing due — next slot 8pm (today: 8pm, 10pm)"
-    ],
-    [
-     "horror",
-     "all",
-     "—",
-     "nothing due — next slot 5pm (today: 10am, 5pm)"
-    ]
-   ],
-   "at": "2026-12-24T11:48:04+05:30"
-  },
   {
    "type": "post",
    "errors": 0,
@@ -23719,16 +23786,65 @@
     ]
    ],
    "at": "2026-12-26T11:47:21+05:30"
+  },
+  {
+   "type": "post",
+   "errors": 0,
+   "rows": [
+    [
+     "aesthetic",
+     "all",
+     "—",
+     "nothing due — next slot 3pm (today: 3pm, 11pm)"
+    ],
+    [
+     "gta",
+     "all",
+     "—",
+     "nothing due — next slot 8pm (today: 8pm, 11pm)"
+    ],
+    [
+     "horror",
+     "instagram",
+     "209.mp4",
+     "✅ https://www.instagram.com/reel/DhZt_b_B9DO/"
+    ],
+    [
+     "horror",
+     "instagram story",
+     "209.mp4",
+     "✅ shared to Story"
+    ],
+    [
+     "horror",
+     "facebook",
+     "209.mp4",
+     "✅ https://www.facebook.com/reel/1748630033648427/"
+    ],
+    [
+     "horror",
+     "facebook story",
+     "209.mp4",
+     "✅ shared to Story"
+    ],
+    [
+     "horror",
+     "next",
+     "228.mp4",
+     "🧠 AI watched it — hook: NEVER GET OFF THIS TRAIN"
+    ]
+   ],
+   "at": "2026-12-26T12:11:46+05:30"
   }
  ],
  "stock": {
   "aesthetic": 1973,
   "gta": 543,
-  "horror": 801
+  "horror": 800
  },
  "inventory": {
   "aesthetic": {
-   "at": "2026-12-26T11:47:28+05:30",
+   "at": "2026-12-26T12:11:49+05:30",
    "in_drive": 2041,
    "inbox": 1973,
    "posted_folder": 63,
@@ -23763,7 +23879,7 @@
    "due_now": false
   },
   "gta": {
-   "at": "2026-12-26T11:47:31+05:30",
+   "at": "2026-12-26T12:11:50+05:30",
    "in_drive": 617,
    "inbox": 551,
    "posted_folder": 65,
@@ -23798,25 +23914,25 @@
    "due_now": false
   },
   "horror": {
-   "at": "2026-12-26T11:47:35+05:30",
+   "at": "2026-12-26T12:11:52+05:30",
    "in_drive": 866,
-   "inbox": 802,
-   "posted_folder": 63,
+   "inbox": 801,
+   "posted_folder": 64,
    "duplicates": 1,
    "failed": 1,
-   "new": 801,
+   "new": 800,
    "left": {
-    "instagram": 801,
-    "facebook": 801
+    "instagram": 800,
+    "facebook": 800
    },
    "posted": {
-    "instagram": 63,
-    "facebook": 63,
+    "instagram": 64,
+    "facebook": 64,
     "youtube": 0
    },
    "posted_today": {
-    "instagram": 1,
-    "facebook": 1,
+    "instagram": 2,
+    "facebook": 2,
     "youtube": 0
    },
    "per_day": 2,
@@ -23829,7 +23945,7 @@
     10,
     12
    ],
-   "next_hour": 12,
+   "next_hour": null,
    "due_now": false
   }
  }
