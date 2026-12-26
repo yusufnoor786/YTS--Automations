@@ -1320,7 +1320,7 @@
    },
    "gta/instagram": {
     "followers": 7,
-    "posts": 66,
+    "posts": 67,
     "username": "wanted_level_yts"
    },
    "gta/facebook": {
@@ -1351,7 +1351,7 @@
    "followers": 2,
    "posts": 72,
    "username": "bliss_nglow",
-   "at": "2026-12-26T20:09:19+05:30",
+   "at": "2026-12-26T20:29:43+05:30",
    "ok": true
   },
   "aesthetic/youtube": {
@@ -1360,14 +1360,14 @@
    "videos": 0,
    "handle": "@blissnglowshorts",
    "title": "Bliss N Glow",
-   "at": "2026-12-26T20:09:22+05:30",
+   "at": "2026-12-26T20:29:46+05:30",
    "ok": true
   },
   "gta/instagram": {
    "followers": 7,
-   "posts": 66,
+   "posts": 67,
    "username": "wanted_level_yts",
-   "at": "2026-12-26T20:09:26+05:30",
+   "at": "2026-12-26T20:29:50+05:30",
    "ok": true
   },
   "gta/youtube": {
@@ -1376,7 +1376,7 @@
    "videos": 0,
    "handle": "@wantedlevel-yts",
    "title": "Wanted Level",
-   "at": "2026-12-26T20:09:29+05:30",
+   "at": "2026-12-26T20:29:54+05:30",
    "ok": true
   },
   "horror/youtube": {
@@ -1385,35 +1385,35 @@
    "videos": 0,
    "handle": "@darrdiaries-yts",
    "title": "Darr Diaries",
-   "at": "2026-12-26T20:09:35+05:30",
+   "at": "2026-12-26T20:30:02+05:30",
    "ok": true
   },
   "aesthetic/facebook": {
    "followers": 0,
    "name": "Bliss N Glow",
    "url": "https://www.facebook.com/1363246033549819",
-   "at": "2026-12-26T20:09:22+05:30",
+   "at": "2026-12-26T20:29:46+05:30",
    "ok": true
   },
   "gta/facebook": {
    "followers": 0,
    "name": "Wanted Level",
    "url": "https://www.facebook.com/1381962041676039",
-   "at": "2026-12-26T20:09:29+05:30",
+   "at": "2026-12-26T20:29:54+05:30",
    "ok": true
   },
   "horror/instagram": {
    "followers": 3,
    "posts": 64,
    "username": "darrdiaries_yts",
-   "at": "2026-12-26T20:09:32+05:30",
+   "at": "2026-12-26T20:29:58+05:30",
    "ok": true
   },
   "horror/facebook": {
    "followers": 164,
    "name": "Darr Diaries",
    "url": "https://www.facebook.com/728218937273915",
-   "at": "2026-12-26T20:09:34+05:30",
+   "at": "2026-12-26T20:30:02+05:30",
    "ok": true
   }
  },
@@ -1424,7 +1424,7 @@
     "at": "2026-12-26T09:32:32+0000",
     "likes": 0,
     "comments": 0,
-    "views": 52,
+    "views": 54,
     "caption": "Wearing black just feels effortlessly powerful and calm all at once. 🖤✨\nWhich ou"
    },
    {
@@ -1519,6 +1519,14 @@
   "aesthetic/youtube": [],
   "gta/instagram": [
    {
+    "url": "https://www.instagram.com/reel/DhamzIrJUME/",
+    "at": "2026-12-26T14:50:32+0000",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "caption": "POV: When your parents walk in during the most awkward cutscene ever. 💀🎮\n\nHow fa"
+   },
+   {
     "url": "https://www.instagram.com/reel/DhYExM4iKZg/",
     "at": "2026-12-25T15:17:13+0000",
     "likes": 0,
@@ -1605,14 +1613,6 @@
     "comments": 0,
     "views": 17,
     "caption": "Betrayal runs deep in Vice City! 🚔 Left stranded with Lucia, chat chose instant "
-   },
-   {
-    "url": "https://www.instagram.com/reel/DhLLvHbNJY0/",
-    "at": "2026-12-20T15:17:30+0000",
-    "likes": 0,
-    "comments": 0,
-    "views": 135,
-    "caption": "Blasting through the endgame at neon speed. 🔥 Pure gamer grindset activated to b"
    }
   ],
   "gta/youtube": [],
@@ -2010,5 +2010,5 @@
    }
   ]
  },
- "updated": "2026-12-26T20:09:35+05:30"
+ "updated": "2026-12-26T20:30:02+05:30"
 }
