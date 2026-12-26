@@ -1315,12 +1315,12 @@
    },
    "aesthetic/youtube": {
     "followers": 1,
-    "views": 3,
+    "views": 0,
     "posts": 0
    },
    "gta/instagram": {
     "followers": 7,
-    "posts": 67,
+    "posts": 68,
     "username": "wanted_level_yts"
    },
    "gta/facebook": {
@@ -1351,23 +1351,23 @@
    "followers": 2,
    "posts": 73,
    "username": "bliss_nglow",
-   "at": "2026-12-26T23:12:04+05:30",
+   "at": "2026-12-26T23:25:38+05:30",
    "ok": true
   },
   "aesthetic/youtube": {
    "subscribers": 1,
-   "views": 3,
+   "views": 0,
    "videos": 0,
    "handle": "@blissnglowshorts",
    "title": "Bliss N Glow",
-   "at": "2026-12-26T23:12:10+05:30",
+   "at": "2026-12-26T23:25:41+05:30",
    "ok": true
   },
   "gta/instagram": {
    "followers": 7,
-   "posts": 67,
+   "posts": 68,
    "username": "wanted_level_yts",
-   "at": "2026-12-26T23:12:16+05:30",
+   "at": "2026-12-26T23:25:44+05:30",
    "ok": true
   },
   "gta/youtube": {
@@ -1376,7 +1376,7 @@
    "videos": 0,
    "handle": "@wantedlevel-yts",
    "title": "Wanted Level",
-   "at": "2026-12-26T23:12:22+05:30",
+   "at": "2026-12-26T23:25:47+05:30",
    "ok": true
   },
   "horror/youtube": {
@@ -1385,35 +1385,35 @@
    "videos": 0,
    "handle": "@darrdiaries-yts",
    "title": "Darr Diaries",
-   "at": "2026-12-26T23:12:34+05:30",
+   "at": "2026-12-26T23:25:53+05:30",
    "ok": true
   },
   "aesthetic/facebook": {
    "followers": 0,
    "name": "Bliss N Glow",
    "url": "https://www.facebook.com/1363246033549819",
-   "at": "2026-12-26T23:12:10+05:30",
+   "at": "2026-12-26T23:25:41+05:30",
    "ok": true
   },
   "gta/facebook": {
    "followers": 0,
    "name": "Wanted Level",
    "url": "https://www.facebook.com/1381962041676039",
-   "at": "2026-12-26T23:12:22+05:30",
+   "at": "2026-12-26T23:25:47+05:30",
    "ok": true
   },
   "horror/instagram": {
    "followers": 3,
    "posts": 64,
    "username": "darrdiaries_yts",
-   "at": "2026-12-26T23:12:28+05:30",
+   "at": "2026-12-26T23:25:50+05:30",
    "ok": true
   },
   "horror/facebook": {
    "followers": 164,
    "name": "Darr Diaries",
    "url": "https://www.facebook.com/728218937273915",
-   "at": "2026-12-26T23:12:34+05:30",
+   "at": "2026-12-26T23:25:52+05:30",
    "ok": true
   }
  },
@@ -1519,6 +1519,14 @@
   "aesthetic/youtube": [],
   "gta/instagram": [
    {
+    "url": "https://www.instagram.com/reel/Dha6FzGz1fk/",
+    "at": "2026-12-26T17:47:47+0000",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "caption": "POV: you forget the cops are watching and ruin the whole run. Would you fight or"
+   },
+   {
     "url": "https://www.instagram.com/reel/DhamzIrJUME/",
     "at": "2026-12-26T14:50:32+0000",
     "likes": 0,
@@ -1605,14 +1613,6 @@
     "comments": 0,
     "views": 0,
     "caption": "GTA 6 crash physics are totally unhinged! 💥 Crushing traffic or derailing a spee"
-   },
-   {
-    "url": "https://www.instagram.com/reel/DhLV4SsgmLd/",
-    "at": "2026-12-20T16:33:54+0000",
-    "likes": 0,
-    "comments": 0,
-    "views": 17,
-    "caption": "Betrayal runs deep in Vice City! 🚔 Left stranded with Lucia, chat chose instant "
    }
   ],
   "gta/youtube": [],
@@ -2010,5 +2010,5 @@
    }
   ]
  },
- "updated": "2026-12-26T23:12:34+05:30"
+ "updated": "2026-12-26T23:25:53+05:30"
 }
