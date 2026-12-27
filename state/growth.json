@@ -404,9 +404,9 @@
      "mean": 1.033
     },
     "10": {
-     "n": 32,
-     "sum": 35.166,
-     "mean": 1.099
+     "n": 34,
+     "sum": 40.097,
+     "mean": 1.179
     },
     "15": {
      "n": 6,
@@ -441,9 +441,9 @@
      "mean": 1.047
     },
     "relatable": {
-     "n": 12,
-     "sum": 10.211,
-     "mean": 0.851
+     "n": 14,
+     "sum": 15.141,
+     "mean": 1.082
     },
     "trend": {
      "n": 12,
@@ -453,9 +453,9 @@
    },
    "tags": {
     "6": {
-     "n": 16,
-     "sum": 10.082,
-     "mean": 0.63
+     "n": 18,
+     "sum": 15.012,
+     "mean": 0.834
     },
     "3": {
      "n": 22,
@@ -488,8 +488,8 @@
   },
   "horror": {
    "tags": "5",
-   "style": "question",
-   "hour": "12"
+   "style": "relatable",
+   "hour": "10"
   }
  },
  "changes": [
@@ -1172,6 +1172,14 @@
   {
    "at": "2026-12-26T16:21:59+05:30",
    "text": "[auto from research] horror: new 'trend' caption style → Folklore Suspense: Open with an eerie Hinglish cultural superstition, maintain an ominous whisper tone, and close with "
+  },
+  {
+   "at": "2026-12-27T10:12:33+05:30",
+   "text": "horror: best hour is now **10am** (score +1.18, 34 posts) — was 12pm"
+  },
+  {
+   "at": "2026-12-27T10:12:33+05:30",
+   "text": "horror: best style is now **relatable** (score +1.08, 14 posts) — was question"
   }
  ],
  "daily": {
@@ -1647,7 +1655,7 @@
     "horror/instagram": 3,
     "horror/facebook": 164
    },
-   "posts": 0
+   "posts": 2
   }
  },
  "last_weekly": "2026-12-22T23:12:42+05:30"
