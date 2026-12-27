@@ -1361,7 +1361,7 @@
    },
    "gta/instagram": {
     "followers": 7,
-    "posts": 68,
+    "posts": 69,
     "username": "wanted_level_yts"
    },
    "gta/facebook": {
@@ -1392,7 +1392,7 @@
    "followers": 2,
    "posts": 74,
    "username": "bliss_nglow",
-   "at": "2026-12-27T13:13:57+05:30",
+   "at": "2026-12-27T13:21:57+05:30",
    "ok": true
   },
   "aesthetic/youtube": {
@@ -1401,14 +1401,14 @@
    "videos": 0,
    "handle": "@blissnglowshorts",
    "title": "Bliss N Glow",
-   "at": "2026-12-27T13:14:01+05:30",
+   "at": "2026-12-27T13:22:01+05:30",
    "ok": true
   },
   "gta/instagram": {
    "followers": 7,
-   "posts": 68,
+   "posts": 69,
    "username": "wanted_level_yts",
-   "at": "2026-12-27T13:14:06+05:30",
+   "at": "2026-12-27T13:22:04+05:30",
    "ok": true
   },
   "gta/youtube": {
@@ -1417,7 +1417,7 @@
    "videos": 0,
    "handle": "@wantedlevel-yts",
    "title": "Wanted Level",
-   "at": "2026-12-27T13:14:10+05:30",
+   "at": "2026-12-27T13:22:08+05:30",
    "ok": true
   },
   "horror/youtube": {
@@ -1426,35 +1426,35 @@
    "videos": 0,
    "handle": "@darrdiaries-yts",
    "title": "Darr Diaries",
-   "at": "2026-12-27T13:14:20+05:30",
+   "at": "2026-12-27T13:22:15+05:30",
    "ok": true
   },
   "aesthetic/facebook": {
    "followers": 0,
    "name": "Bliss N Glow",
    "url": "https://www.facebook.com/1363246033549819",
-   "at": "2026-12-27T13:14:01+05:30",
+   "at": "2026-12-27T13:22:00+05:30",
    "ok": true
   },
   "gta/facebook": {
    "followers": 0,
    "name": "Wanted Level",
    "url": "https://www.facebook.com/1381962041676039",
-   "at": "2026-12-27T13:14:10+05:30",
+   "at": "2026-12-27T13:22:07+05:30",
    "ok": true
   },
   "horror/instagram": {
    "followers": 3,
    "posts": 66,
    "username": "darrdiaries_yts",
-   "at": "2026-12-27T13:14:15+05:30",
+   "at": "2026-12-27T13:22:11+05:30",
    "ok": true
   },
   "horror/facebook": {
    "followers": 164,
    "name": "Darr Diaries",
    "url": "https://www.facebook.com/728218937273915",
-   "at": "2026-12-27T13:14:20+05:30",
+   "at": "2026-12-27T13:22:14+05:30",
    "ok": true
   }
  },
@@ -1560,6 +1560,14 @@
   "aesthetic/youtube": [],
   "gta/instagram": [
    {
+    "url": "https://www.instagram.com/reel/DhcbSNZO6lJ/",
+    "at": "2026-12-27T07:48:20+0000",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "caption": "When the NPC talks too much and you just snap. 🎮💥\nWould you chase them down or d"
+   },
+   {
     "url": "https://www.instagram.com/reel/Dha6FzGz1fk/",
     "at": "2026-12-26T17:47:47+0000",
     "likes": 0,
@@ -1646,14 +1654,6 @@
     "comments": 0,
     "views": 125,
     "caption": "Hit the ramp full throttle and stole first place mid-air! ⚡️🏍️\nPure sweat mode p"
-   },
-   {
-    "url": "https://www.instagram.com/reel/DhMrztnoA2U/",
-    "at": "2026-12-21T05:04:56+0000",
-    "likes": 0,
-    "comments": 0,
-    "views": 0,
-    "caption": "GTA 6 crash physics are totally unhinged! 💥 Crushing traffic or derailing a spee"
    }
   ],
   "gta/youtube": [],
@@ -2051,5 +2051,5 @@
    }
   ]
  },
- "updated": "2026-12-27T13:14:20+05:30"
+ "updated": "2026-12-27T13:22:15+05:30"
 }
