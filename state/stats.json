@@ -1348,7 +1348,7 @@
   "2026-12-27": {
    "aesthetic/instagram": {
     "followers": 2,
-    "posts": 73,
+    "posts": 74,
     "username": "bliss_nglow"
    },
    "aesthetic/facebook": {
@@ -1390,9 +1390,9 @@
  "latest": {
   "aesthetic/instagram": {
    "followers": 2,
-   "posts": 73,
+   "posts": 74,
    "username": "bliss_nglow",
-   "at": "2026-12-27T12:47:44+05:30",
+   "at": "2026-12-27T13:13:57+05:30",
    "ok": true
   },
   "aesthetic/youtube": {
@@ -1401,14 +1401,14 @@
    "videos": 0,
    "handle": "@blissnglowshorts",
    "title": "Bliss N Glow",
-   "at": "2026-12-27T12:47:46+05:30",
+   "at": "2026-12-27T13:14:01+05:30",
    "ok": true
   },
   "gta/instagram": {
    "followers": 7,
    "posts": 68,
    "username": "wanted_level_yts",
-   "at": "2026-12-27T12:47:49+05:30",
+   "at": "2026-12-27T13:14:06+05:30",
    "ok": true
   },
   "gta/youtube": {
@@ -1417,7 +1417,7 @@
    "videos": 0,
    "handle": "@wantedlevel-yts",
    "title": "Wanted Level",
-   "at": "2026-12-27T12:47:51+05:30",
+   "at": "2026-12-27T13:14:10+05:30",
    "ok": true
   },
   "horror/youtube": {
@@ -1426,40 +1426,48 @@
    "videos": 0,
    "handle": "@darrdiaries-yts",
    "title": "Darr Diaries",
-   "at": "2026-12-27T12:47:56+05:30",
+   "at": "2026-12-27T13:14:20+05:30",
    "ok": true
   },
   "aesthetic/facebook": {
    "followers": 0,
    "name": "Bliss N Glow",
    "url": "https://www.facebook.com/1363246033549819",
-   "at": "2026-12-27T12:47:46+05:30",
+   "at": "2026-12-27T13:14:01+05:30",
    "ok": true
   },
   "gta/facebook": {
    "followers": 0,
    "name": "Wanted Level",
    "url": "https://www.facebook.com/1381962041676039",
-   "at": "2026-12-27T12:47:51+05:30",
+   "at": "2026-12-27T13:14:10+05:30",
    "ok": true
   },
   "horror/instagram": {
    "followers": 3,
    "posts": 66,
    "username": "darrdiaries_yts",
-   "at": "2026-12-27T12:47:53+05:30",
+   "at": "2026-12-27T13:14:15+05:30",
    "ok": true
   },
   "horror/facebook": {
    "followers": 164,
    "name": "Darr Diaries",
    "url": "https://www.facebook.com/728218937273915",
-   "at": "2026-12-27T12:47:56+05:30",
+   "at": "2026-12-27T13:14:20+05:30",
    "ok": true
   }
  },
  "recent": {
   "aesthetic/instagram": [
+   {
+    "url": "https://www.instagram.com/reel/DhcZfQXxcG4/",
+    "at": "2026-12-27T07:32:30+0000",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "caption": "My kind of exit strategy ✨🤍\n\nWhat's your ultimate comfort spot?\n.\n.\n#aesthetic #"
+   },
    {
     "url": "https://www.instagram.com/reel/Dha5XyNzayc/",
     "at": "2026-12-26T17:32:40+0000",
@@ -1473,7 +1481,7 @@
     "at": "2026-12-26T09:32:32+0000",
     "likes": 1,
     "comments": 0,
-    "views": 92,
+    "views": 94,
     "caption": "Wearing black just feels effortlessly powerful and calm all at once. 🖤✨\nWhich ou"
    },
    {
@@ -1547,14 +1555,6 @@
     "comments": 0,
     "views": 109,
     "caption": "Losing myself between pages and warm golden light. ✨📖\nWhat is the current book o"
-   },
-   {
-    "url": "https://www.instagram.com/reel/DhM8vvUgGaf/",
-    "at": "2026-12-21T07:32:47+0000",
-    "likes": 0,
-    "comments": 0,
-    "views": 179,
-    "caption": "Turning ordinary moments into pure magic ✨🥂\nWould you try this for your next gir"
    }
   ],
   "aesthetic/youtube": [],
@@ -1660,6 +1660,14 @@
   "horror/youtube": [],
   "aesthetic/facebook": [
    {
+    "url": "https://www.facebook.com/reel/1501381394777285/",
+    "at": "2026-12-27T07:33:09+0000",
+    "views": 0,
+    "likes": null,
+    "comments": null,
+    "caption": "My kind of exit strategy ✨🤍\n\nWhat's your ultimate comfort spot?\n.\n.\n#aesthetic #"
+   },
+   {
     "url": "https://www.facebook.com/reel/1494564672034558/",
     "at": "2026-12-26T17:33:26+0000",
     "views": 209,
@@ -1670,7 +1678,7 @@
    {
     "url": "https://www.facebook.com/reel/1153556934158186/",
     "at": "2026-12-26T09:33:14+0000",
-    "views": 213,
+    "views": 214,
     "likes": null,
     "comments": null,
     "caption": "Wearing black just feels effortlessly powerful and calm all at once. 🖤✨\nWhich ou"
@@ -1746,17 +1754,17 @@
     "likes": null,
     "comments": null,
     "caption": "Losing myself between pages and warm golden light. ✨📖\nWhat is the current book o"
-   },
-   {
-    "url": "https://www.facebook.com/reel/1495139982797634/",
-    "at": "2026-12-21T07:33:32+0000",
-    "views": 3,
-    "likes": null,
-    "comments": null,
-    "caption": "Turning ordinary moments into pure magic ✨🥂\nWould you try this for your next gir"
    }
   ],
   "gta/facebook": [
+   {
+    "url": "https://www.facebook.com/reel/1738388171219143/",
+    "at": "2026-12-27T07:42:31+0000",
+    "views": 0,
+    "likes": null,
+    "comments": null,
+    "caption": "When the NPC talks too much and you just snap. 🎮💥\nWould you chase them down or d"
+   },
    {
     "url": "https://www.facebook.com/reel/1233713522404834/",
     "at": "2026-12-26T17:40:16+0000",
@@ -1844,14 +1852,6 @@
     "likes": null,
     "comments": null,
     "caption": "Hit the ramp full throttle and stole first place mid-air! ⚡️🏍️\nPure sweat mode p"
-   },
-   {
-    "url": "https://www.facebook.com/reel/1894957734868269/",
-    "at": "2026-12-21T04:37:17+0000",
-    "views": 0,
-    "likes": null,
-    "comments": null,
-    "caption": "GTA 6 crash physics are totally unhinged! 💥 Crushing traffic or derailing a spee"
    }
   ],
   "horror/instagram": [
@@ -1868,7 +1868,7 @@
     "at": "2026-12-27T04:38:14+0000",
     "likes": 2,
     "comments": 0,
-    "views": 200,
+    "views": 201,
     "caption": "Muskan thought it was just another station stop at midnight... 🚂👻\nOnce you step "
    },
    {
@@ -2051,5 +2051,5 @@
    }
   ]
  },
- "updated": "2026-12-27T12:47:56+05:30"
+ "updated": "2026-12-27T13:14:20+05:30"
 }
