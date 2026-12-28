@@ -1415,7 +1415,7 @@
    },
    "horror/instagram": {
     "followers": 3,
-    "posts": 67,
+    "posts": 68,
     "username": "darrdiaries_yts"
    },
    "horror/facebook": {
@@ -1433,7 +1433,7 @@
    "followers": 2,
    "posts": 75,
    "username": "bliss_nglow",
-   "at": "2026-12-28T11:47:48+05:30",
+   "at": "2026-12-28T12:13:31+05:30",
    "ok": true
   },
   "aesthetic/youtube": {
@@ -1442,14 +1442,14 @@
    "videos": 0,
    "handle": "@blissnglowshorts",
    "title": "Bliss N Glow",
-   "at": "2026-12-28T11:47:51+05:30",
+   "at": "2026-12-28T12:13:33+05:30",
    "ok": true
   },
   "gta/instagram": {
    "followers": 7,
    "posts": 70,
    "username": "wanted_level_yts",
-   "at": "2026-12-28T11:47:54+05:30",
+   "at": "2026-12-28T12:13:35+05:30",
    "ok": true
   },
   "gta/youtube": {
@@ -1458,7 +1458,7 @@
    "videos": 0,
    "handle": "@wantedlevel-yts",
    "title": "Wanted Level",
-   "at": "2026-12-28T11:47:58+05:30",
+   "at": "2026-12-28T12:13:38+05:30",
    "ok": true
   },
   "horror/youtube": {
@@ -1467,35 +1467,35 @@
    "videos": 0,
    "handle": "@darrdiaries-yts",
    "title": "Darr Diaries",
-   "at": "2026-12-28T11:48:04+05:30",
+   "at": "2026-12-28T12:13:43+05:30",
    "ok": true
   },
   "aesthetic/facebook": {
    "followers": 0,
    "name": "Bliss N Glow",
    "url": "https://www.facebook.com/1363246033549819",
-   "at": "2026-12-28T11:47:51+05:30",
+   "at": "2026-12-28T12:13:33+05:30",
    "ok": true
   },
   "gta/facebook": {
    "followers": 0,
    "name": "Wanted Level",
    "url": "https://www.facebook.com/1381962041676039",
-   "at": "2026-12-28T11:47:58+05:30",
+   "at": "2026-12-28T12:13:37+05:30",
    "ok": true
   },
   "horror/instagram": {
    "followers": 3,
-   "posts": 67,
+   "posts": 68,
    "username": "darrdiaries_yts",
-   "at": "2026-12-28T11:48:01+05:30",
+   "at": "2026-12-28T12:13:40+05:30",
    "ok": true
   },
   "horror/facebook": {
    "followers": 164,
    "name": "Darr Diaries",
    "url": "https://www.facebook.com/728218937273915",
-   "at": "2026-12-28T11:48:04+05:30",
+   "at": "2026-12-28T12:13:42+05:30",
    "ok": true
   }
  },
@@ -1506,7 +1506,7 @@
     "at": "2026-12-27T13:32:36+0000",
     "likes": 0,
     "comments": 0,
-    "views": 68,
+    "views": 79,
     "caption": "Surrounding myself with soft colors and quiet moments today ✨\nWhat made you smil"
    },
    {
@@ -1727,7 +1727,7 @@
    {
     "url": "https://www.facebook.com/reel/1153556934158186/",
     "at": "2026-12-26T09:33:14+0000",
-    "views": 228,
+    "views": 229,
     "likes": null,
     "comments": null,
     "caption": "Wearing black just feels effortlessly powerful and calm all at once. 🖤✨\nWhich ou"
@@ -1798,6 +1798,14 @@
    }
   ],
   "gta/facebook": [
+   {
+    "url": "https://www.facebook.com/reel/1125094007183548/",
+    "at": "2026-12-28T06:37:35+0000",
+    "views": 0,
+    "likes": null,
+    "comments": null,
+    "caption": "Absolute chaos on the rift when both teams decide to fight at once.\n\nWould you h"
+   },
    {
     "url": "https://www.facebook.com/reel/1739480984466570/",
     "at": "2026-12-27T11:37:13+0000",
@@ -1885,17 +1893,17 @@
     "likes": null,
     "comments": null,
     "caption": "Finally seeing Vice City nightlife in action. 🔥\nWould you visit this club on day"
-   },
-   {
-    "url": "https://www.facebook.com/reel/3875117122661384/",
-    "at": "2026-12-22T14:34:49+0000",
-    "views": 1,
-    "likes": null,
-    "comments": null,
-    "caption": "Can't stop this freight train no matter what you drop on the tracks. 🔥\nWould you"
    }
   ],
   "horror/instagram": [
+   {
+    "url": "https://www.instagram.com/reel/Dhe4RwUzfQt/",
+    "at": "2026-12-28T06:40:03+0000",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "caption": "POV: You thought the empty road at midnight was safe. Would you survive this cha"
+   },
    {
     "url": "https://www.instagram.com/reel/DhepwahuExY/",
     "at": "2026-12-28T04:33:10+0000",
@@ -1983,17 +1991,17 @@
     "comments": 0,
     "views": 102,
     "caption": "Night shift in an abandoned hospital OT... and a dead surgeon has just chosen hi"
-   },
-   {
-    "url": "https://www.instagram.com/reel/DhQgME3hQDT/",
-    "at": "2026-12-22T16:40:13+0000",
-    "likes": 0,
-    "comments": 0,
-    "views": 0,
-    "caption": "Purane neem ke ped par ulti latki thi woh chudel 👻\nReema ne use dekha, aur agli "
    }
   ],
   "horror/facebook": [
+   {
+    "url": "https://www.facebook.com/reel/1149767271394362/",
+    "at": "2026-12-28T06:41:00+0000",
+    "views": 0,
+    "likes": null,
+    "comments": null,
+    "caption": "POV: You thought the empty road at midnight was safe. Would you survive this cha"
+   },
    {
     "url": "https://www.facebook.com/reel/1501977191514615/",
     "at": "2026-12-28T04:34:08+0000",
@@ -2081,16 +2089,8 @@
     "likes": null,
     "comments": null,
     "caption": "Night shift in an abandoned hospital OT... and a dead surgeon has just chosen hi"
-   },
-   {
-    "url": "https://www.facebook.com/reel/2566668450486597/",
-    "at": "2026-12-22T16:42:26+0000",
-    "views": 0,
-    "likes": null,
-    "comments": null,
-    "caption": "Purane neem ke ped par ulti latki thi woh chudel 👻\nReema ne use dekha, aur agli "
    }
   ]
  },
- "updated": "2026-12-28T11:48:04+05:30"
+ "updated": "2026-12-28T12:13:43+05:30"
 }
