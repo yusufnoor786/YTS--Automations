@@ -1389,7 +1389,7 @@
   "2026-12-28": {
    "aesthetic/instagram": {
     "followers": 2,
-    "posts": 75,
+    "posts": 76,
     "username": "bliss_nglow"
    },
    "aesthetic/facebook": {
@@ -1431,9 +1431,9 @@
  "latest": {
   "aesthetic/instagram": {
    "followers": 2,
-   "posts": 75,
+   "posts": 76,
    "username": "bliss_nglow",
-   "at": "2026-12-28T12:47:45+05:30",
+   "at": "2026-12-28T13:05:13+05:30",
    "ok": true
   },
   "aesthetic/youtube": {
@@ -1442,14 +1442,14 @@
    "videos": 0,
    "handle": "@blissnglowshorts",
    "title": "Bliss N Glow",
-   "at": "2026-12-28T12:47:48+05:30",
+   "at": "2026-12-28T13:05:17+05:30",
    "ok": true
   },
   "gta/instagram": {
    "followers": 7,
    "posts": 71,
    "username": "wanted_level_yts",
-   "at": "2026-12-28T12:47:51+05:30",
+   "at": "2026-12-28T13:05:20+05:30",
    "ok": true
   },
   "gta/youtube": {
@@ -1458,7 +1458,7 @@
    "videos": 0,
    "handle": "@wantedlevel-yts",
    "title": "Wanted Level",
-   "at": "2026-12-28T12:47:54+05:30",
+   "at": "2026-12-28T13:05:24+05:30",
    "ok": true
   },
   "horror/youtube": {
@@ -1467,46 +1467,54 @@
    "videos": 0,
    "handle": "@darrdiaries-yts",
    "title": "Darr Diaries",
-   "at": "2026-12-28T12:48:00+05:30",
+   "at": "2026-12-28T13:05:31+05:30",
    "ok": true
   },
   "aesthetic/facebook": {
    "followers": 0,
    "name": "Bliss N Glow",
    "url": "https://www.facebook.com/1363246033549819",
-   "at": "2026-12-28T12:47:48+05:30",
+   "at": "2026-12-28T13:05:16+05:30",
    "ok": true
   },
   "gta/facebook": {
    "followers": 0,
    "name": "Wanted Level",
    "url": "https://www.facebook.com/1381962041676039",
-   "at": "2026-12-28T12:47:53+05:30",
+   "at": "2026-12-28T13:05:24+05:30",
    "ok": true
   },
   "horror/instagram": {
    "followers": 3,
    "posts": 68,
    "username": "darrdiaries_yts",
-   "at": "2026-12-28T12:47:57+05:30",
+   "at": "2026-12-28T13:05:27+05:30",
    "ok": true
   },
   "horror/facebook": {
    "followers": 164,
    "name": "Darr Diaries",
    "url": "https://www.facebook.com/728218937273915",
-   "at": "2026-12-28T12:48:00+05:30",
+   "at": "2026-12-28T13:05:30+05:30",
    "ok": true
   }
  },
  "recent": {
   "aesthetic/instagram": [
    {
+    "url": "https://www.instagram.com/reel/Dhe-SBhtB23/",
+    "at": "2026-12-28T07:32:33+0000",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "caption": "Little moments that feel like home. 🤍\n\nWho is your favorite person to match with"
+   },
+   {
     "url": "https://www.instagram.com/reel/DhdCsVwNfuk/",
     "at": "2026-12-27T13:32:36+0000",
     "likes": 0,
     "comments": 0,
-    "views": 82,
+    "views": 84,
     "caption": "Surrounding myself with soft colors and quiet moments today ✨\nWhat made you smil"
    },
    {
@@ -1514,7 +1522,7 @@
     "at": "2026-12-27T07:32:30+0000",
     "likes": 0,
     "comments": 0,
-    "views": 68,
+    "views": 70,
     "caption": "My kind of exit strategy ✨🤍\n\nWhat's your ultimate comfort spot?\n.\n.\n#aesthetic #"
    },
    {
@@ -1588,14 +1596,6 @@
     "comments": 0,
     "views": 114,
     "caption": "I always feel most myself when the whole city is asleep ✨\nAre you a night owl or"
-   },
-   {
-    "url": "https://www.instagram.com/reel/DhPM-MoukrZ/",
-    "at": "2026-12-22T04:33:18+0000",
-    "likes": 6,
-    "comments": 0,
-    "views": 166,
-    "caption": "I decided to romanticize every single step I take today ✨🤍\n.\n.\n#thatgirl #aesthe"
    }
   ],
   "aesthetic/youtube": [],
@@ -1605,7 +1605,7 @@
     "at": "2026-12-28T06:51:19+0000",
     "likes": 0,
     "comments": 0,
-    "views": 29,
+    "views": 101,
     "caption": "Absolute chaos on the rift when both teams decide to fight at once.\n\nWould you h"
    },
    {
@@ -1701,6 +1701,14 @@
   "horror/youtube": [],
   "aesthetic/facebook": [
    {
+    "url": "https://www.facebook.com/reel/2179946356223239/",
+    "at": "2026-12-28T07:33:13+0000",
+    "views": 0,
+    "likes": null,
+    "comments": null,
+    "caption": "Little moments that feel like home. 🤍\n\nWho is your favorite person to match with"
+   },
+   {
     "url": "https://www.facebook.com/reel/2097405250949209/",
     "at": "2026-12-27T13:33:27+0000",
     "views": 0,
@@ -1727,7 +1735,7 @@
    {
     "url": "https://www.facebook.com/reel/1153556934158186/",
     "at": "2026-12-26T09:33:14+0000",
-    "views": 230,
+    "views": 231,
     "likes": null,
     "comments": null,
     "caption": "Wearing black just feels effortlessly powerful and calm all at once. 🖤✨\nWhich ou"
@@ -1787,21 +1795,13 @@
     "likes": null,
     "comments": null,
     "caption": "I always feel most myself when the whole city is asleep ✨\nAre you a night owl or"
-   },
-   {
-    "url": "https://www.facebook.com/reel/1009433211855653/",
-    "at": "2026-12-22T04:34:03+0000",
-    "views": 10,
-    "likes": null,
-    "comments": null,
-    "caption": "I decided to romanticize every single step I take today ✨🤍\n.\n.\n#thatgirl #aesthe"
    }
   ],
   "gta/facebook": [
    {
     "url": "https://www.facebook.com/reel/1125094007183548/",
     "at": "2026-12-28T06:37:35+0000",
-    "views": 1,
+    "views": 3,
     "likes": null,
     "comments": null,
     "caption": "Absolute chaos on the rift when both teams decide to fight at once.\n\nWould you h"
@@ -1901,7 +1901,7 @@
     "at": "2026-12-28T06:40:03+0000",
     "likes": 0,
     "comments": 0,
-    "views": 2,
+    "views": 7,
     "caption": "POV: You thought the empty road at midnight was safe. Would you survive this cha"
    },
    {
@@ -2092,5 +2092,5 @@
    }
   ]
  },
- "updated": "2026-12-28T12:48:00+05:30"
+ "updated": "2026-12-28T13:05:31+05:30"
 }
