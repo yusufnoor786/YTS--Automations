@@ -404,9 +404,9 @@
      "mean": 1.033
     },
     "10": {
-     "n": 34,
-     "sum": 40.097,
-     "mean": 1.179
+     "n": 36,
+     "sum": 39.404,
+     "mean": 1.095
     },
     "15": {
      "n": 6,
@@ -436,9 +436,9 @@
      "mean": 0.101
     },
     "question": {
-     "n": 56,
-     "sum": 58.963,
-     "mean": 1.053
+     "n": 58,
+     "sum": 58.27,
+     "mean": 1.005
     },
     "relatable": {
      "n": 14,
@@ -468,9 +468,9 @@
      "mean": 0.87
     },
     "5": {
-     "n": 44,
-     "sum": 43.428,
-     "mean": 0.987
+     "n": 46,
+     "sum": 42.734,
+     "mean": 0.929
     }
    }
   }
@@ -489,7 +489,7 @@
   "horror": {
    "tags": "5",
    "style": "relatable",
-   "hour": "10"
+   "hour": "12"
   }
  },
  "changes": [
@@ -1180,6 +1180,10 @@
   {
    "at": "2026-12-27T10:12:33+05:30",
    "text": "horror: best style is now **relatable** (score +1.08, 14 posts) — was question"
+  },
+  {
+   "at": "2026-12-28T10:10:15+05:30",
+   "text": "horror: best hour is now **12pm** (score +1.14, 8 posts) — was 10am"
   }
  ],
  "daily": {
@@ -1669,7 +1673,7 @@
     "horror/instagram": 3,
     "horror/facebook": 164
    },
-   "posts": 0
+   "posts": 2
   }
  },
  "last_weekly": "2026-12-22T23:12:42+05:30"
