@@ -1,9 +1,9 @@
 {
- "built": "2026-12-29T22:08:24+05:30",
- "last_run": "2026-12-29T22:07:33+05:30",
+ "built": "2026-12-29T22:21:08+05:30",
+ "last_run": "2026-12-29T22:20:19+05:30",
  "inventory": {
   "aesthetic": {
-   "at": "2026-12-29T22:07:38+05:30",
+   "at": "2026-12-29T22:20:27+05:30",
    "in_drive": 2041,
    "inbox": 1965,
    "posted_folder": 71,
@@ -38,7 +38,7 @@
    "due_now": false
   },
   "gta": {
-   "at": "2026-12-29T22:07:39+05:30",
+   "at": "2026-12-29T22:20:31+05:30",
    "in_drive": 617,
    "inbox": 543,
    "posted_folder": 73,
@@ -46,16 +46,16 @@
    "failed": 0,
    "new": 535,
    "left": {
-    "instagram": 536,
+    "instagram": 535,
     "facebook": 535
    },
    "posted": {
-    "instagram": 72,
+    "instagram": 73,
     "facebook": 73,
     "youtube": 0
    },
    "posted_today": {
-    "instagram": 1,
+    "instagram": 2,
     "facebook": 2,
     "youtube": 0
    },
@@ -69,11 +69,11 @@
     8,
     20
    ],
-   "next_hour": 20,
-   "due_now": true
+   "next_hour": null,
+   "due_now": false
   },
   "horror": {
-   "at": "2026-12-29T22:07:41+05:30",
+   "at": "2026-12-29T22:20:35+05:30",
    "in_drive": 866,
    "inbox": 795,
    "posted_folder": 70,
