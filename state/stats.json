@@ -1430,7 +1430,7 @@
   "2026-12-29": {
    "aesthetic/instagram": {
     "followers": 2,
-    "posts": 78,
+    "posts": 79,
     "username": "bliss_nglow"
    },
    "aesthetic/facebook": {
@@ -1472,9 +1472,9 @@
  "latest": {
   "aesthetic/instagram": {
    "followers": 2,
-   "posts": 78,
+   "posts": 79,
    "username": "bliss_nglow",
-   "at": "2026-12-29T18:47:50+05:30",
+   "at": "2026-12-29T19:04:47+05:30",
    "ok": true
   },
   "aesthetic/youtube": {
@@ -1483,14 +1483,14 @@
    "videos": 0,
    "handle": "@blissnglowshorts",
    "title": "Bliss N Glow",
-   "at": "2026-12-29T18:47:53+05:30",
+   "at": "2026-12-29T19:04:52+05:30",
    "ok": true
   },
   "gta/instagram": {
    "followers": 7,
    "posts": 73,
    "username": "wanted_level_yts",
-   "at": "2026-12-29T18:47:57+05:30",
+   "at": "2026-12-29T19:04:57+05:30",
    "ok": true
   },
   "gta/youtube": {
@@ -1499,7 +1499,7 @@
    "videos": 0,
    "handle": "@wantedlevel-yts",
    "title": "Wanted Level",
-   "at": "2026-12-29T18:48:00+05:30",
+   "at": "2026-12-29T19:05:02+05:30",
    "ok": true
   },
   "horror/youtube": {
@@ -1508,40 +1508,48 @@
    "videos": 0,
    "handle": "@darrdiaries-yts",
    "title": "Darr Diaries",
-   "at": "2026-12-29T18:48:07+05:30",
+   "at": "2026-12-29T19:05:12+05:30",
    "ok": true
   },
   "aesthetic/facebook": {
    "followers": 0,
    "name": "Bliss N Glow",
    "url": "https://www.facebook.com/1363246033549819",
-   "at": "2026-12-29T18:47:53+05:30",
+   "at": "2026-12-29T19:04:52+05:30",
    "ok": true
   },
   "gta/facebook": {
    "followers": 0,
    "name": "Wanted Level",
    "url": "https://www.facebook.com/1381962041676039",
-   "at": "2026-12-29T18:48:00+05:30",
+   "at": "2026-12-29T19:05:02+05:30",
    "ok": true
   },
   "horror/instagram": {
    "followers": 3,
    "posts": 69,
    "username": "darrdiaries_yts",
-   "at": "2026-12-29T18:48:04+05:30",
+   "at": "2026-12-29T19:05:07+05:30",
    "ok": true
   },
   "horror/facebook": {
    "followers": 165,
    "name": "Darr Diaries",
    "url": "https://www.facebook.com/728218937273915",
-   "at": "2026-12-29T18:48:06+05:30",
+   "at": "2026-12-29T19:05:12+05:30",
    "ok": true
   }
  },
  "recent": {
   "aesthetic/instagram": [
+   {
+    "url": "https://www.instagram.com/reel/DhiMUkmPUJR/",
+    "at": "2026-12-29T13:32:56+0000",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "caption": "Surrounding yourself with people who make you feel alive is the ultimate soft li"
+   },
    {
     "url": "https://www.instagram.com/reel/DhhjGfkKts3/",
     "at": "2026-12-29T07:32:40+0000",
@@ -1629,14 +1637,6 @@
     "comments": 0,
     "views": 65,
     "caption": "Small treats always make the heaviest days feel just a little lighter. ✨\n\nWhat i"
-   },
-   {
-    "url": "https://www.instagram.com/reel/DhTEH_jtAbL/",
-    "at": "2026-12-23T16:32:41+0000",
-    "likes": 0,
-    "comments": 0,
-    "views": 24,
-    "caption": "Soft mornings and endless photo sessions. 🤍✨\n\nWhere is your favorite aesthetic s"
    }
   ],
   "aesthetic/youtube": [],
@@ -1742,9 +1742,17 @@
   "horror/youtube": [],
   "aesthetic/facebook": [
    {
+    "url": "https://www.facebook.com/reel/3784498848368739/",
+    "at": "2026-12-29T13:33:37+0000",
+    "views": 0,
+    "likes": null,
+    "comments": null,
+    "caption": "Surrounding yourself with people who make you feel alive is the ultimate soft li"
+   },
+   {
     "url": "https://www.facebook.com/reel/1201758055663588/",
     "at": "2026-12-29T07:33:24+0000",
-    "views": 48,
+    "views": 50,
     "likes": null,
     "comments": null,
     "caption": "Building your empire in silence is a whole different kind of peace. ✨🤍\n\nWhat are"
@@ -1828,14 +1836,6 @@
     "likes": null,
     "comments": null,
     "caption": "Small treats always make the heaviest days feel just a little lighter. ✨\n\nWhat i"
-   },
-   {
-    "url": "https://www.facebook.com/reel/29484023674558891/",
-    "at": "2026-12-23T16:33:23+0000",
-    "views": 0,
-    "likes": null,
-    "comments": null,
-    "caption": "Soft mornings and endless photo sessions. 🤍✨\n\nWhere is your favorite aesthetic s"
    }
   ],
   "gta/facebook": [
@@ -2133,5 +2133,5 @@
    }
   ]
  },
- "updated": "2026-12-29T18:48:07+05:30"
+ "updated": "2026-12-29T19:05:12+05:30"
 }
