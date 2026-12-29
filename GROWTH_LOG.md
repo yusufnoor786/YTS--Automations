@@ -438,3 +438,7 @@ Details: [TRENDS.md](TRENDS.md)
 - 2026-12-28: horror: best hour is now **12pm** (score +1.14, 8 posts) — was 10am
 - 2026-12-28: aesthetic: best tags is now **10 hashtags** (score +0.72, 28 posts) — was 5 hashtags
 - 2026-12-29: horror: best hour is now **10am** (score +1.16, 38 posts) — was 12pm
+
+### 2026-12-30 — niche research
+aesthetic: Quiet resets, nostalgic reflections, and gentle self-care guides are driving massive viewership across Indian short-form video feeds right n; gta: Ultra-short 6-10 second beat-drop trend edits showcasing neon Vice City visuals are dominating virality, alongside character-driven Jason an; horror: Hyper-engaging eerie twists rooted in familiar Indian cultural settings and urban myths are dominating both ultra-short visual loops and min Applied automatically: aesthetic: started testing posting at 11pm (top niche posts go out then); aesthetic: new 'trend' caption style → Soft Whisper: Keep captions brief, poetic, and deeply comforting, using gentle imagery that evokes peace and self-; gta: hashtag pool updated → #gta6 #gtavi #vicecity #gta6gameplay #gamingreels #boomclap; gta: new 'trend' caption style → Hype Beat-Drop: Open with an aggressive hype hook in all caps, flex slang like 'OP drip' or 'clutch escape', and dem; horror: hashtag pool updated → #bhoot #darr #hindihorrorstory #bhootiyakahani #scarystories #paranormal; horror: new 'trend' caption style → Suspense Cliffhanger: Open with an instant eerie question in Hinglish, escalate psychological dread, and end abruptly on a
+Details: [TRENDS.md](TRENDS.md)
