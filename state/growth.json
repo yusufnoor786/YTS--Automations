@@ -404,9 +404,9 @@
      "mean": 1.033
     },
     "10": {
-     "n": 38,
-     "sum": 44.039,
-     "mean": 1.159
+     "n": 40,
+     "sum": 43.346,
+     "mean": 1.084
     },
     "15": {
      "n": 6,
@@ -441,9 +441,9 @@
      "mean": 1.018
     },
     "relatable": {
-     "n": 14,
-     "sum": 15.141,
-     "mean": 1.082
+     "n": 16,
+     "sum": 14.448,
+     "mean": 0.903
     },
     "trend": {
      "n": 12,
@@ -458,9 +458,9 @@
      "mean": 0.785
     },
     "3": {
-     "n": 22,
-     "sum": 14.018,
-     "mean": 0.637
+     "n": 24,
+     "sum": 13.325,
+     "mean": 0.555
     },
     "10": {
      "n": 40,
@@ -488,7 +488,7 @@
   },
   "horror": {
    "tags": "5",
-   "style": "relatable",
+   "style": "question",
    "hour": "10"
   }
  },
@@ -1216,6 +1216,10 @@
   {
    "at": "2026-12-30T04:27:40+05:30",
    "text": "[auto from research] horror: new 'trend' caption style → Suspense Cliffhanger: Open with an instant eerie question in Hinglish, escalate psychological dread, and end abruptly on a"
+  },
+  {
+   "at": "2026-12-30T10:06:44+05:30",
+   "text": "horror: best style is now **question** (score +1.02, 64 posts) — was relatable"
   }
  ],
  "daily": {
@@ -1733,7 +1737,7 @@
     "horror/instagram": 3,
     "horror/facebook": 166
    },
-   "posts": 0
+   "posts": 2
   }
  },
  "last_weekly": "2026-12-29T23:18:13+05:30"
