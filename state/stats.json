@@ -1471,7 +1471,7 @@
   "2026-12-30": {
    "aesthetic/instagram": {
     "followers": 2,
-    "posts": 79,
+    "posts": 80,
     "username": "bliss_nglow"
    },
    "aesthetic/facebook": {
@@ -1513,9 +1513,9 @@
  "latest": {
   "aesthetic/instagram": {
    "followers": 2,
-   "posts": 79,
+   "posts": 80,
    "username": "bliss_nglow",
-   "at": "2026-12-30T14:47:39+05:30",
+   "at": "2026-12-30T15:14:36+05:30",
    "ok": true
   },
   "aesthetic/youtube": {
@@ -1524,14 +1524,14 @@
    "videos": 0,
    "handle": "@blissnglowshorts",
    "title": "Bliss N Glow",
-   "at": "2026-12-30T14:47:42+05:30",
+   "at": "2026-12-30T15:14:42+05:30",
    "ok": true
   },
   "gta/instagram": {
    "followers": 7,
    "posts": 74,
    "username": "wanted_level_yts",
-   "at": "2026-12-30T14:47:44+05:30",
+   "at": "2026-12-30T15:14:47+05:30",
    "ok": true
   },
   "gta/youtube": {
@@ -1540,7 +1540,7 @@
    "videos": 0,
    "handle": "@wantedlevel-yts",
    "title": "Wanted Level",
-   "at": "2026-12-30T14:47:47+05:30",
+   "at": "2026-12-30T15:14:53+05:30",
    "ok": true
   },
   "horror/youtube": {
@@ -1549,40 +1549,48 @@
    "videos": 0,
    "handle": "@darrdiaries-yts",
    "title": "Darr Diaries",
-   "at": "2026-12-30T14:47:52+05:30",
+   "at": "2026-12-30T15:15:03+05:30",
    "ok": true
   },
   "aesthetic/facebook": {
    "followers": 0,
    "name": "Bliss N Glow",
    "url": "https://www.facebook.com/1363246033549819",
-   "at": "2026-12-30T14:47:42+05:30",
+   "at": "2026-12-30T15:14:42+05:30",
    "ok": true
   },
   "gta/facebook": {
    "followers": 0,
    "name": "Wanted Level",
    "url": "https://www.facebook.com/1381962041676039",
-   "at": "2026-12-30T14:47:46+05:30",
+   "at": "2026-12-30T15:14:52+05:30",
    "ok": true
   },
   "horror/instagram": {
    "followers": 3,
    "posts": 71,
    "username": "darrdiaries_yts",
-   "at": "2026-12-30T14:47:49+05:30",
+   "at": "2026-12-30T15:14:57+05:30",
    "ok": true
   },
   "horror/facebook": {
    "followers": 166,
    "name": "Darr Diaries",
    "url": "https://www.facebook.com/728218937273915",
-   "at": "2026-12-30T14:47:52+05:30",
+   "at": "2026-12-30T15:15:03+05:30",
    "ok": true
   }
  },
  "recent": {
   "aesthetic/instagram": [
+   {
+    "url": "https://www.instagram.com/reel/DhkVo_2Kcu_/",
+    "at": "2026-12-30T09:32:55+0000",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "caption": "Slow mornings and little sweet treats heal everything. ✨🤍\nWhat’s your go-to cafe"
+   },
    {
     "url": "https://www.instagram.com/reel/DhiMUkmPUJR/",
     "at": "2026-12-29T13:32:56+0000",
@@ -1670,14 +1678,6 @@
     "comments": 0,
     "views": 113,
     "caption": "Late nights and city lights. 🤍✨\n\nWhat is your dream car?\n.\n.\n#thatgirl #aestheti"
-   },
-   {
-    "url": "https://www.instagram.com/reel/DhUWkRWxHDA/",
-    "at": "2026-12-24T04:33:04+0000",
-    "likes": 0,
-    "comments": 0,
-    "views": 65,
-    "caption": "Small treats always make the heaviest days feel just a little lighter. ✨\n\nWhat i"
    }
   ],
   "aesthetic/youtube": [],
@@ -1783,6 +1783,14 @@
   "horror/youtube": [],
   "aesthetic/facebook": [
    {
+    "url": "https://www.facebook.com/reel/1692193986255960/",
+    "at": "2026-12-30T09:33:42+0000",
+    "views": 0,
+    "likes": null,
+    "comments": null,
+    "caption": "Slow mornings and little sweet treats heal everything. ✨🤍\nWhat’s your go-to cafe"
+   },
+   {
     "url": "https://www.facebook.com/reel/3784498848368739/",
     "at": "2026-12-29T13:33:37+0000",
     "views": 154,
@@ -1869,14 +1877,6 @@
     "likes": null,
     "comments": null,
     "caption": "Late nights and city lights. 🤍✨\n\nWhat is your dream car?\n.\n.\n#thatgirl #aestheti"
-   },
-   {
-    "url": "https://www.facebook.com/reel/1100845913014024/",
-    "at": "2026-12-24T04:33:44+0000",
-    "views": 0,
-    "likes": null,
-    "comments": null,
-    "caption": "Small treats always make the heaviest days feel just a little lighter. ✨\n\nWhat i"
    }
   ],
   "gta/facebook": [
@@ -2174,5 +2174,5 @@
    }
   ]
  },
- "updated": "2026-12-30T14:47:52+05:30"
+ "updated": "2026-12-30T15:15:03+05:30"
 }
