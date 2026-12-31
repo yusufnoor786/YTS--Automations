@@ -1,9 +1,9 @@
 {
- "built": "2026-12-31T19:48:11+05:30",
- "last_run": "2026-12-31T19:47:19+05:30",
+ "built": "2026-12-31T20:15:34+05:30",
+ "last_run": "2026-12-31T20:14:54+05:30",
  "inventory": {
   "aesthetic": {
-   "at": "2026-12-31T19:47:24+05:30",
+   "at": "2026-12-31T20:15:02+05:30",
    "in_drive": 2041,
    "inbox": 1961,
    "posted_folder": 75,
@@ -38,24 +38,59 @@
    "due_now": false
   },
   "gta": {
-   "at": "2026-12-31T19:47:25+05:30",
+   "at": "2026-12-31T20:15:05+05:30",
    "in_drive": 617,
-   "inbox": 540,
-   "posted_folder": 76,
+   "inbox": 539,
+   "posted_folder": 77,
    "duplicates": 9,
    "failed": 0,
-   "new": 532,
+   "new": 531,
    "left": {
     "instagram": 532,
-    "facebook": 532
+    "facebook": 531
    },
    "posted": {
     "instagram": 76,
-    "facebook": 76,
+    "facebook": 77,
     "youtube": 0
    },
    "posted_today": {
     "instagram": 1,
+    "facebook": 2,
+    "youtube": 0
+   },
+   "per_day": 2,
+   "active": [
+    "instagram",
+    "facebook"
+   ],
+   "days_left": 265,
+   "plan_today": [
+    13,
+    20
+   ],
+   "next_hour": 20,
+   "due_now": true
+  },
+  "horror": {
+   "at": "2026-12-31T20:15:09+05:30",
+   "in_drive": 866,
+   "inbox": 792,
+   "posted_folder": 73,
+   "duplicates": 1,
+   "failed": 1,
+   "new": 791,
+   "left": {
+    "instagram": 792,
+    "facebook": 791
+   },
+   "posted": {
+    "instagram": 72,
+    "facebook": 73,
+    "youtube": 0
+   },
+   "posted_today": {
+    "instagram": 0,
     "facebook": 1,
     "youtube": 0
    },
@@ -64,48 +99,13 @@
     "instagram",
     "facebook"
    ],
-   "days_left": 266,
-   "plan_today": [
-    13,
-    20
-   ],
-   "next_hour": 20,
-   "due_now": false
-  },
-  "horror": {
-   "at": "2026-12-31T19:47:28+05:30",
-   "in_drive": 866,
-   "inbox": 793,
-   "posted_folder": 72,
-   "duplicates": 1,
-   "failed": 1,
-   "new": 792,
-   "left": {
-    "instagram": 792,
-    "facebook": 792
-   },
-   "posted": {
-    "instagram": 72,
-    "facebook": 72,
-    "youtube": 0
-   },
-   "posted_today": {
-    "instagram": 0,
-    "facebook": 0,
-    "youtube": 0
-   },
-   "per_day": 2,
-   "active": [
-    "instagram",
-    "facebook"
-   ],
-   "days_left": 396,
+   "days_left": 395,
    "plan_today": [
     20,
     21
    ],
    "next_hour": 20,
-   "due_now": false
+   "due_now": true
   }
  }
 }
