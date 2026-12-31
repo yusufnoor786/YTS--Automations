@@ -1512,7 +1512,7 @@
   "2026-12-31": {
    "aesthetic/instagram": {
     "followers": 2,
-    "posts": 81,
+    "posts": 82,
     "username": "bliss_nglow"
    },
    "aesthetic/facebook": {
@@ -1554,9 +1554,9 @@
  "latest": {
   "aesthetic/instagram": {
    "followers": 2,
-   "posts": 81,
+   "posts": 82,
    "username": "bliss_nglow",
-   "at": "2026-12-31T14:47:26+05:30",
+   "at": "2026-12-31T15:06:40+05:30",
    "ok": true
   },
   "aesthetic/youtube": {
@@ -1565,14 +1565,14 @@
    "videos": 0,
    "handle": "@blissnglowshorts",
    "title": "Bliss N Glow",
-   "at": "2026-12-31T14:47:29+05:30",
+   "at": "2026-12-31T15:06:45+05:30",
    "ok": true
   },
   "gta/instagram": {
    "followers": 7,
    "posts": 77,
    "username": "wanted_level_yts",
-   "at": "2026-12-31T14:47:32+05:30",
+   "at": "2026-12-31T15:06:50+05:30",
    "ok": true
   },
   "gta/youtube": {
@@ -1581,7 +1581,7 @@
    "videos": 0,
    "handle": "@wantedlevel-yts",
    "title": "Wanted Level",
-   "at": "2026-12-31T14:47:35+05:30",
+   "at": "2026-12-31T15:06:55+05:30",
    "ok": true
   },
   "horror/youtube": {
@@ -1590,46 +1590,54 @@
    "videos": 0,
    "handle": "@darrdiaries-yts",
    "title": "Darr Diaries",
-   "at": "2026-12-31T14:47:42+05:30",
+   "at": "2026-12-31T15:07:05+05:30",
    "ok": true
   },
   "aesthetic/facebook": {
    "followers": 0,
    "name": "Bliss N Glow",
    "url": "https://www.facebook.com/1363246033549819",
-   "at": "2026-12-31T14:47:29+05:30",
+   "at": "2026-12-31T15:06:45+05:30",
    "ok": true
   },
   "gta/facebook": {
    "followers": 0,
    "name": "Wanted Level",
    "url": "https://www.facebook.com/1381962041676039",
-   "at": "2026-12-31T14:47:35+05:30",
+   "at": "2026-12-31T15:06:55+05:30",
    "ok": true
   },
   "horror/instagram": {
    "followers": 4,
    "posts": 72,
    "username": "darrdiaries_yts",
-   "at": "2026-12-31T14:47:38+05:30",
+   "at": "2026-12-31T15:07:00+05:30",
    "ok": true
   },
   "horror/facebook": {
    "followers": 166,
    "name": "Darr Diaries",
    "url": "https://www.facebook.com/728218937273915",
-   "at": "2026-12-31T14:47:41+05:30",
+   "at": "2026-12-31T15:07:05+05:30",
    "ok": true
   }
  },
  "recent": {
   "aesthetic/instagram": [
    {
+    "url": "https://www.instagram.com/reel/Dhm6aJxgVRu/",
+    "at": "2026-12-31T09:32:36+0000",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "caption": "Curating my favorite shades of red for the week ahead 🤍 What is your current go-"
+   },
+   {
     "url": "https://www.instagram.com/reel/DhkxF6BuJa5/",
     "at": "2026-12-30T13:32:44+0000",
     "likes": 1,
     "comments": 0,
-    "views": 90,
+    "views": 91,
     "caption": "Main character energy activated ✨\n.\n.\n#aesthetic #darkaesthetic #aestheticreels "
    },
    {
@@ -1637,7 +1645,7 @@
     "at": "2026-12-30T09:32:55+0000",
     "likes": 0,
     "comments": 0,
-    "views": 31,
+    "views": 32,
     "caption": "Slow mornings and little sweet treats heal everything. ✨🤍\nWhat’s your go-to cafe"
    },
    {
@@ -1711,14 +1719,6 @@
     "comments": 0,
     "views": 117,
     "caption": "Investing in my little daily joys. ✨🤍\nWhat is your holy grail makeup product?\n.\n"
-   },
-   {
-    "url": "https://www.instagram.com/reel/DhX5G0vowIh/",
-    "at": "2026-12-25T13:32:43+0000",
-    "likes": 2,
-    "comments": 0,
-    "views": 108,
-    "caption": "Surrounding yourself with soft romantic moments just because. 🤍✨\n\nWhat is your f"
    }
   ],
   "aesthetic/youtube": [],
@@ -1824,6 +1824,14 @@
   "horror/youtube": [],
   "aesthetic/facebook": [
    {
+    "url": "https://www.facebook.com/reel/3005370986488634/",
+    "at": "2026-12-31T09:33:16+0000",
+    "views": 0,
+    "likes": null,
+    "comments": null,
+    "caption": "Curating my favorite shades of red for the week ahead 🤍 What is your current go-"
+   },
+   {
     "url": "https://www.facebook.com/reel/2447176052483586/",
     "at": "2026-12-30T13:33:28+0000",
     "views": 29,
@@ -1910,21 +1918,13 @@
     "likes": null,
     "comments": null,
     "caption": "Investing in my little daily joys. ✨🤍\nWhat is your holy grail makeup product?\n.\n"
-   },
-   {
-    "url": "https://www.facebook.com/reel/30515912964677254/",
-    "at": "2026-12-25T13:33:30+0000",
-    "views": 12,
-    "likes": null,
-    "comments": null,
-    "caption": "Surrounding yourself with soft romantic moments just because. 🤍✨\n\nWhat is your f"
    }
   ],
   "gta/facebook": [
    {
     "url": "https://www.facebook.com/reel/1495919859390412/",
     "at": "2026-12-31T07:37:26+0000",
-    "views": 17,
+    "views": 18,
     "likes": null,
     "comments": null,
     "caption": "Which car is your favorite to steal? Let's hear it in the comments below 👇🔥\n.\n.\n"
@@ -2215,5 +2215,5 @@
    }
   ]
  },
- "updated": "2026-12-31T14:47:42+05:30"
+ "updated": "2026-12-31T15:07:05+05:30"
 }
