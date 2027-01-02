@@ -1594,7 +1594,7 @@
   "2027-01-02": {
    "aesthetic/instagram": {
     "followers": 2,
-    "posts": 86,
+    "posts": 87,
     "username": "bliss_nglow"
    },
    "aesthetic/facebook": {
@@ -1636,9 +1636,9 @@
  "latest": {
   "aesthetic/instagram": {
    "followers": 2,
-   "posts": 86,
+   "posts": 87,
    "username": "bliss_nglow",
-   "at": "2027-01-02T20:47:44+05:30",
+   "at": "2027-01-02T21:15:42+05:30",
    "ok": true
   },
   "aesthetic/youtube": {
@@ -1647,14 +1647,14 @@
    "videos": 0,
    "handle": "@blissnglowshorts",
    "title": "Bliss N Glow",
-   "at": "2027-01-02T20:47:47+05:30",
+   "at": "2027-01-02T21:15:53+05:30",
    "ok": true
   },
   "gta/instagram": {
    "followers": 7,
    "posts": 82,
    "username": "wanted_level_yts",
-   "at": "2027-01-02T20:47:49+05:30",
+   "at": "2027-01-02T21:16:02+05:30",
    "ok": true
   },
   "gta/youtube": {
@@ -1663,7 +1663,7 @@
    "videos": 0,
    "handle": "@wantedlevel-yts",
    "title": "Wanted Level",
-   "at": "2027-01-02T20:47:52+05:30",
+   "at": "2027-01-02T21:16:13+05:30",
    "ok": true
   },
   "horror/youtube": {
@@ -1672,40 +1672,48 @@
    "videos": 0,
    "handle": "@darrdiaries-yts",
    "title": "Darr Diaries",
-   "at": "2027-01-02T20:47:58+05:30",
+   "at": "2027-01-02T21:16:33+05:30",
    "ok": true
   },
   "aesthetic/facebook": {
    "followers": 0,
    "name": "Bliss N Glow",
    "url": "https://www.facebook.com/1363246033549819",
-   "at": "2027-01-02T20:47:46+05:30",
+   "at": "2027-01-02T21:15:51+05:30",
    "ok": true
   },
   "gta/facebook": {
    "followers": 1,
    "name": "Wanted Level",
    "url": "https://www.facebook.com/1381962041676039",
-   "at": "2027-01-02T20:47:52+05:30",
+   "at": "2027-01-02T21:16:13+05:30",
    "ok": true
   },
   "horror/instagram": {
    "followers": 4,
    "posts": 78,
    "username": "darrdiaries_yts",
-   "at": "2027-01-02T20:47:55+05:30",
+   "at": "2027-01-02T21:16:23+05:30",
    "ok": true
   },
   "horror/facebook": {
    "followers": 166,
    "name": "Darr Diaries",
    "url": "https://www.facebook.com/728218937273915",
-   "at": "2027-01-02T20:47:58+05:30",
+   "at": "2027-01-02T21:16:32+05:30",
    "ok": true
   }
  },
  "recent": {
   "aesthetic/instagram": [
+   {
+    "url": "https://www.instagram.com/reel/Dhst0dTNNtu/",
+    "at": "2027-01-02T15:38:04+0000",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "caption": "POV: romanticizing your daily iced coffee routine. ☕✨\nWhat is your go-to coffee "
+   },
    {
     "url": "https://www.instagram.com/reel/Dhrv-3ooq0l/",
     "at": "2027-01-02T06:37:48+0000",
@@ -1793,14 +1801,6 @@
     "comments": 0,
     "views": 167,
     "caption": "Little moments that feel like home. 🤍\n\nWho is your favorite person to match with"
-   },
-   {
-    "url": "https://www.instagram.com/reel/DhdCsVwNfuk/",
-    "at": "2026-12-27T13:32:36+0000",
-    "likes": 0,
-    "comments": 0,
-    "views": 111,
-    "caption": "Surrounding myself with soft colors and quiet moments today ✨\nWhat made you smil"
    }
   ],
   "aesthetic/youtube": [],
@@ -1810,7 +1810,7 @@
     "at": "2027-01-02T14:35:26+0000",
     "likes": 0,
     "comments": 0,
-    "views": 75,
+    "views": 128,
     "caption": "POV: When the side mission takes you through the most luxury resort in Vice City"
    },
    {
@@ -1906,9 +1906,17 @@
   "horror/youtube": [],
   "aesthetic/facebook": [
    {
+    "url": "https://www.facebook.com/reel/1498246595064467/",
+    "at": "2027-01-02T15:38:50+0000",
+    "views": 0,
+    "likes": null,
+    "comments": null,
+    "caption": "POV: romanticizing your daily iced coffee routine. ☕✨\nWhat is your go-to coffee "
+   },
+   {
     "url": "https://www.facebook.com/reel/1185424120514804/",
     "at": "2027-01-02T06:38:39+0000",
-    "views": 35,
+    "views": 36,
     "likes": null,
     "comments": null,
     "caption": "Late night drives hit differently when the energy is this calm. ✨🖤\nAre you a pas"
@@ -1992,14 +2000,6 @@
     "likes": null,
     "comments": null,
     "caption": "Little moments that feel like home. 🤍\n\nWho is your favorite person to match with"
-   },
-   {
-    "url": "https://www.facebook.com/reel/2097405250949209/",
-    "at": "2026-12-27T13:33:27+0000",
-    "views": 2,
-    "likes": null,
-    "comments": null,
-    "caption": "Surrounding myself with soft colors and quiet moments today ✨\nWhat made you smil"
    }
   ],
   "gta/facebook": [
@@ -2297,5 +2297,5 @@
    }
   ]
  },
- "updated": "2027-01-02T20:47:58+05:30"
+ "updated": "2027-01-02T21:16:33+05:30"
 }

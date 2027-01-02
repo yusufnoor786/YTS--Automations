@@ -21341,7 +21341,7 @@
      "shares": 0,
      "saved": 0,
      "views": 0,
-     "views_checked": "2027-01-02T20:48:04+05:30",
+     "views_checked": "2027-01-02T21:16:45+05:30",
      "dead": true,
      "dead_at": "2027-01-01T22:09:24+05:30"
     },
@@ -21632,7 +21632,7 @@
      "shares": 2,
      "saved": 0,
      "views": 136,
-     "views_checked": "2027-01-02T20:48:00+05:30",
+     "views_checked": "2027-01-02T21:16:33+05:30",
      "dead": false
     },
     "facebook": {
@@ -21647,7 +21647,7 @@
      "url": "https://www.facebook.com/reel/1516809827324783/",
      "story_id": "1716095689980978",
      "views": 32,
-     "views_checked": "2027-01-02T20:48:01+05:30"
+     "views_checked": "2027-01-02T21:16:36+05:30"
     }
    },
    "variant": {
@@ -21727,7 +21727,7 @@
      "shares": 0,
      "saved": 0,
      "views": 126,
-     "views_checked": "2027-01-02T20:48:02+05:30",
+     "views_checked": "2027-01-02T21:16:39+05:30",
      "dead": false
     },
     "facebook": {
@@ -21742,7 +21742,7 @@
      "url": "https://www.facebook.com/reel/2563144284177345/",
      "story_id": "3255651261292333",
      "views": 335,
-     "views_checked": "2027-01-02T20:48:03+05:30"
+     "views_checked": "2027-01-02T21:16:42+05:30"
     }
    },
    "variant": {
@@ -21815,7 +21815,8 @@
      "url": "https://www.facebook.com/reel/1156755900515908/",
      "story_id": "1697466208742981",
      "views": 0,
-     "views_checked": "2027-01-02T20:48:06+05:30"
+     "views_checked": "2027-01-02T21:16:49+05:30",
+     "views_48h": 0
     },
     "instagram": {
      "status": "posted",
@@ -21832,7 +21833,7 @@
      "shares": 0,
      "saved": 0,
      "views": 138,
-     "views_checked": "2027-01-02T20:48:04+05:30",
+     "views_checked": "2027-01-02T21:16:46+05:30",
      "dead": false
     }
    },
@@ -21914,7 +21915,7 @@
      "shares": 0,
      "saved": 0,
      "views": 161,
-     "views_checked": "2027-01-02T20:48:05+05:30",
+     "views_checked": "2027-01-02T21:16:47+05:30",
      "dead": false
     },
     "facebook": {
@@ -21929,7 +21930,7 @@
      "url": "https://www.facebook.com/reel/1846624639893090/",
      "story_id": "1737461384753826",
      "views": 0,
-     "views_checked": "2027-01-02T20:48:06+05:30"
+     "views_checked": "2027-01-02T21:16:50+05:30"
     }
    },
    "variant": {
@@ -22009,7 +22010,7 @@
      "shares": 1,
      "saved": 0,
      "views": 176,
-     "views_checked": "2027-01-02T20:48:05+05:30",
+     "views_checked": "2027-01-02T21:16:47+05:30",
      "dead": false
     },
     "facebook": {
@@ -22024,7 +22025,7 @@
      "url": "https://www.facebook.com/reel/1727437615682896/",
      "story_id": "1260018400035097",
      "views": 0,
-     "views_checked": "2027-01-02T20:48:06+05:30"
+     "views_checked": "2027-01-02T21:16:51+05:30"
     }
    },
    "variant": {
@@ -22106,7 +22107,7 @@
      "shares": 0,
      "saved": 0,
      "views": 127,
-     "views_checked": "2027-01-02T20:48:06+05:30"
+     "views_checked": "2027-01-02T21:16:48+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -22120,7 +22121,7 @@
      "url": "https://www.facebook.com/reel/2256754528296992/",
      "story_id": "1204839495564652",
      "views": 0,
-     "views_checked": "2027-01-02T20:48:07+05:30"
+     "views_checked": "2027-01-02T21:16:51+05:30"
     }
    },
    "variant": {
@@ -22202,7 +22203,7 @@
      "shares": 0,
      "saved": 0,
      "views": 119,
-     "views_checked": "2027-01-02T20:48:02+05:30"
+     "views_checked": "2027-01-02T21:16:40+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -22216,7 +22217,7 @@
      "url": "https://www.facebook.com/reel/1153636870804944/",
      "story_id": "1665861795222907",
      "views": 224,
-     "views_checked": "2027-01-02T20:48:03+05:30"
+     "views_checked": "2027-01-02T21:16:43+05:30"
     }
    },
    "variant": {
@@ -22293,7 +22294,7 @@
      "shares": 0,
      "saved": 0,
      "views": 129,
-     "views_checked": "2027-01-02T20:48:00+05:30"
+     "views_checked": "2027-01-02T21:16:34+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -22307,7 +22308,7 @@
      "url": "https://www.facebook.com/reel/1011082218472492/",
      "story_id": "1198385999244074",
      "views": 187,
-     "views_checked": "2027-01-02T20:48:01+05:30"
+     "views_checked": "2027-01-02T21:16:37+05:30"
     }
    },
    "variant": {
@@ -22387,7 +22388,7 @@
      "shares": 0,
      "saved": 0,
      "views": 116,
-     "views_checked": "2027-01-02T20:48:03+05:30"
+     "views_checked": "2027-01-02T21:16:40+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -22401,7 +22402,7 @@
      "url": "https://www.facebook.com/reel/1533315348669229/",
      "story_id": "2091079071556510",
      "views": 91,
-     "views_checked": "2027-01-02T20:48:03+05:30"
+     "views_checked": "2027-01-02T21:16:43+05:30"
     }
    },
    "variant": {
@@ -22479,7 +22480,7 @@
      "shares": 0,
      "saved": 0,
      "views": 143,
-     "views_checked": "2027-01-02T20:48:01+05:30"
+     "views_checked": "2027-01-02T21:16:35+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -22492,8 +22493,8 @@
      "id": "1185424120514804",
      "url": "https://www.facebook.com/reel/1185424120514804/",
      "story_id": "29614368904892857",
-     "views": 35,
-     "views_checked": "2027-01-02T20:48:01+05:30"
+     "views": 36,
+     "views_checked": "2027-01-02T21:16:38+05:30"
     }
    },
    "variant": {
@@ -22557,10 +22558,59 @@
     "v": 2
    },
    "duplicate_of": null,
-   "platforms": {},
+   "platforms": {
+    "instagram": {
+     "status": "posted",
+     "attempts": 0,
+     "updated": "2027-01-02T21:08:12+05:30",
+     "container_id": "17928543378529906",
+     "at": "2027-01-02T21:08:12+05:30",
+     "day": "2027-01-02",
+     "id": "18134232658845912",
+     "url": "https://www.instagram.com/reel/Dhst0dTNNtu/",
+     "story_id": "17916424878598971",
+     "reach": 0,
+     "watch_s": 0.0,
+     "skip": 0.0,
+     "shares": 0,
+     "saved": 0,
+     "views": 0,
+     "views_checked": "2027-01-02T21:16:36+05:30"
+    },
+    "facebook": {
+     "status": "posted",
+     "attempts": 0,
+     "updated": "2027-01-02T21:09:14+05:30",
+     "video_id": "1498246595064467",
+     "finished": true,
+     "at": "2027-01-02T21:09:14+05:30",
+     "day": "2027-01-02",
+     "id": "1498246595064467",
+     "url": "https://www.facebook.com/reel/1498246595064467/",
+     "story_id": "2158836938091936",
+     "views": 0,
+     "views_checked": "2027-01-02T21:16:38+05:30"
+    }
+   },
    "variant": {
     "style": "relatable",
-    "tags": 10
+    "tags": 10,
+    "hour": 21,
+    "trend": {
+     "tags": [
+      "aestheticreels",
+      "selfcare"
+     ],
+     "style": false,
+     "hour": false,
+     "tag_count": false,
+     "research": "2027-01-02"
+    },
+    "edit": {
+     "max_s": 12.0,
+     "hook": "HOMEMADE ICED COFFEE THERAPY",
+     "trimmed": false
+    }
    },
    "prepared_at": "2027-01-02T12:10:03+05:30"
   },
@@ -22619,7 +22669,7 @@
      "shares": 0,
      "saved": 0,
      "views": 0,
-     "views_checked": "2027-01-02T20:48:06+05:30"
+     "views_checked": "2027-01-02T21:16:49+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -22633,7 +22683,7 @@
      "url": "https://www.facebook.com/reel/4602560773240822/",
      "story_id": "1908719553905668",
      "views": 0,
-     "views_checked": "2027-01-02T20:48:07+05:30"
+     "views_checked": "2027-01-02T21:16:52+05:30"
     }
    },
    "variant": {
@@ -22706,13 +22756,13 @@
      "id": "18228420589344087",
      "url": "https://www.instagram.com/reel/DhsmpABMTO-/",
      "story_id": "17918125818605600",
-     "reach": 11,
-     "watch_s": 5.4,
-     "skip": 5.9,
+     "reach": 100,
+     "watch_s": 11.5,
+     "skip": 24.1,
      "shares": 0,
      "saved": 0,
-     "views": 75,
-     "views_checked": "2027-01-02T20:48:03+05:30"
+     "views": 128,
+     "views_checked": "2027-01-02T21:16:41+05:30"
     },
     "facebook": {
      "status": "posted",
@@ -22726,7 +22776,7 @@
      "url": "https://www.facebook.com/reel/1525140692908382/",
      "story_id": "2393361668079820",
      "views": 0,
-     "views_checked": "2027-01-02T20:48:04+05:30"
+     "views_checked": "2027-01-02T21:16:44+05:30"
     }
    },
    "variant": {
@@ -22839,46 +22889,54 @@
     "tags": 5
    },
    "prepared_at": "2027-01-02T20:12:30+05:30"
+  },
+  "95c2ea30d69c6aedad919615ab16a2e3": {
+   "file_id": "1DTO6OnaoDboF7CfQTKhuCQ0NCdkg50yF",
+   "name": "LEB32D~1.MP4",
+   "niche": "aesthetic",
+   "first_seen": "2027-01-02T21:09:24+05:30",
+   "phash": [
+    2929762062550360256,
+    6420050671032899696,
+    5843594316901817392
+   ],
+   "caption": {
+    "ig_caption": "It’s always the gentle quiet moments for me 🤍✨\nWhat is your favorite love language?\n.\n.\n#cozyvibes #aestheticreels #softlife",
+    "yt_title": "The sweetest car ride moments 🤍 #shorts",
+    "yt_description": "It is always the soft, unspoken gestures that mean the most. What is your favorite love language?\n\n#lovelanguage #carrideaesthetic #aestheticcouple #softlife #cozyvibes",
+    "yt_tags": [
+     "lovelanguage",
+     "carrideaesthetic",
+     "aestheticcouple",
+     "softlife",
+     "cozyvibes",
+     "relationshipgoals",
+     "aestheticreels",
+     "romanticaesthetic",
+     "holdinghands",
+     "aesthetic",
+     "thatgirl",
+     "glowup",
+     "aestheticvibes",
+     "reels",
+     "explorepage"
+    ],
+    "screen_hook": "HIS HAND OVER YOURS",
+    "summary": "A driver shifts gears and tenderly places his hand over his partner's hand during a peaceful car ride.",
+    "best_start": 0.0,
+    "source": "gemini-video",
+    "v": 2
+   },
+   "duplicate_of": null,
+   "platforms": {},
+   "variant": {
+    "style": "question",
+    "tags": 3
+   },
+   "prepared_at": "2027-01-02T21:15:17+05:30"
   }
  },
  "runs": [
-  {
-   "type": "post",
-   "errors": 1,
-   "rows": [
-    [
-     "aesthetic",
-     "all",
-     "—",
-     "daily limit reached (2)"
-    ],
-    [
-     "gta",
-     "facebook",
-     "—",
-     "daily limit reached (2)"
-    ],
-    [
-     "gta",
-     "next",
-     "Assetsgalaxy (381).mp4",
-     "🧠 AI watched it — hook: THIS FIRE WILL NOT STOP"
-    ],
-    [
-     "horror",
-     "instagram",
-     "—",
-     "❌ IGError: video upload to Meta failed: 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
-    ],
-    [
-     "horror",
-     "facebook",
-     "—",
-     "next slot 9pm"
-    ]
-   ],
-   "at": "2026-12-31T20:39:24+05:30"
-  },
   {
    "type": "post",
    "errors": 1,
@@ -28231,34 +28289,83 @@
     ]
    ],
    "at": "2027-01-02T20:47:26+05:30"
+  },
+  {
+   "type": "post",
+   "errors": 0,
+   "rows": [
+    [
+     "aesthetic",
+     "instagram",
+     "LEF8AA~1.MP4",
+     "✅ https://www.instagram.com/reel/Dhst0dTNNtu/"
+    ],
+    [
+     "aesthetic",
+     "instagram story",
+     "LEF8AA~1.MP4",
+     "✅ shared to Story"
+    ],
+    [
+     "aesthetic",
+     "facebook",
+     "LEF8AA~1.MP4",
+     "✅ https://www.facebook.com/reel/1498246595064467/"
+    ],
+    [
+     "aesthetic",
+     "facebook story",
+     "LEF8AA~1.MP4",
+     "✅ shared to Story"
+    ],
+    [
+     "aesthetic",
+     "next",
+     "LEB32D~1.MP4",
+     "🧠 AI watched it — hook: HIS HAND OVER YOURS"
+    ],
+    [
+     "gta",
+     "all",
+     "—",
+     "daily limit reached (2)"
+    ],
+    [
+     "horror",
+     "all",
+     "—",
+     "daily limit reached (2)"
+    ]
+   ],
+   "at": "2027-01-02T21:15:26+05:30"
   }
  ],
  "stock": {
-  "aesthetic": 1958,
+  "aesthetic": 1957,
   "gta": 527,
   "horror": 786
  },
  "inventory": {
   "aesthetic": {
-   "at": "2027-01-02T20:47:34+05:30",
+   "at": "2027-01-02T21:15:29+05:30",
    "in_drive": 2041,
-   "inbox": 1958,
-   "posted_folder": 78,
+   "inbox": 1957,
+   "posted_folder": 79,
    "duplicates": 0,
    "failed": 5,
-   "new": 1958,
+   "new": 1957,
    "left": {
-    "instagram": 1958,
-    "facebook": 1958
+    "instagram": 1957,
+    "facebook": 1957
    },
    "posted": {
-    "instagram": 78,
-    "facebook": 78,
+    "instagram": 79,
+    "facebook": 79,
     "youtube": 0
    },
    "posted_today": {
-    "instagram": 1,
-    "facebook": 1,
+    "instagram": 2,
+    "facebook": 2,
     "youtube": 0
    },
    "per_day": 2,
@@ -28266,16 +28373,16 @@
     "instagram",
     "facebook"
    ],
-   "days_left": 979,
+   "days_left": 978,
    "plan_today": [
     12,
     21
    ],
-   "next_hour": 21,
+   "next_hour": null,
    "due_now": false
   },
   "gta": {
-   "at": "2027-01-02T20:47:37+05:30",
+   "at": "2027-01-02T21:15:31+05:30",
    "in_drive": 617,
    "inbox": 535,
    "posted_folder": 81,
@@ -28310,7 +28417,7 @@
    "due_now": false
   },
   "horror": {
-   "at": "2027-01-02T20:47:41+05:30",
+   "at": "2027-01-02T21:15:33+05:30",
    "in_drive": 866,
    "inbox": 787,
    "posted_folder": 78,
