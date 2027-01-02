@@ -1607,7 +1607,7 @@
    },
    "gta/instagram": {
     "followers": 7,
-    "posts": 81,
+    "posts": 82,
     "username": "wanted_level_yts"
    },
    "gta/facebook": {
@@ -1620,7 +1620,7 @@
    },
    "horror/instagram": {
     "followers": 4,
-    "posts": 77,
+    "posts": 78,
     "username": "darrdiaries_yts"
    },
    "horror/facebook": {
@@ -1638,7 +1638,7 @@
    "followers": 2,
    "posts": 86,
    "username": "bliss_nglow",
-   "at": "2027-01-02T19:47:19+05:30",
+   "at": "2027-01-02T20:12:41+05:30",
    "ok": true
   },
   "aesthetic/youtube": {
@@ -1647,14 +1647,14 @@
    "videos": 0,
    "handle": "@blissnglowshorts",
    "title": "Bliss N Glow",
-   "at": "2027-01-02T19:47:23+05:30",
+   "at": "2027-01-02T20:12:44+05:30",
    "ok": true
   },
   "gta/instagram": {
    "followers": 7,
-   "posts": 81,
+   "posts": 82,
    "username": "wanted_level_yts",
-   "at": "2027-01-02T19:47:26+05:30",
+   "at": "2027-01-02T20:12:47+05:30",
    "ok": true
   },
   "gta/youtube": {
@@ -1663,7 +1663,7 @@
    "videos": 0,
    "handle": "@wantedlevel-yts",
    "title": "Wanted Level",
-   "at": "2027-01-02T19:47:30+05:30",
+   "at": "2027-01-02T20:12:51+05:30",
    "ok": true
   },
   "horror/youtube": {
@@ -1672,35 +1672,35 @@
    "videos": 0,
    "handle": "@darrdiaries-yts",
    "title": "Darr Diaries",
-   "at": "2027-01-02T19:47:39+05:30",
+   "at": "2027-01-02T20:12:57+05:30",
    "ok": true
   },
   "aesthetic/facebook": {
    "followers": 0,
    "name": "Bliss N Glow",
    "url": "https://www.facebook.com/1363246033549819",
-   "at": "2027-01-02T19:47:22+05:30",
+   "at": "2027-01-02T20:12:44+05:30",
    "ok": true
   },
   "gta/facebook": {
    "followers": 1,
    "name": "Wanted Level",
    "url": "https://www.facebook.com/1381962041676039",
-   "at": "2027-01-02T19:47:30+05:30",
+   "at": "2027-01-02T20:12:50+05:30",
    "ok": true
   },
   "horror/instagram": {
    "followers": 4,
-   "posts": 77,
+   "posts": 78,
    "username": "darrdiaries_yts",
-   "at": "2027-01-02T19:47:34+05:30",
+   "at": "2027-01-02T20:12:53+05:30",
    "ok": true
   },
   "horror/facebook": {
    "followers": 166,
    "name": "Darr Diaries",
    "url": "https://www.facebook.com/728218937273915",
-   "at": "2027-01-02T19:47:39+05:30",
+   "at": "2027-01-02T20:12:57+05:30",
    "ok": true
   }
  },
@@ -1806,6 +1806,14 @@
   "aesthetic/youtube": [],
   "gta/instagram": [
    {
+    "url": "https://www.instagram.com/reel/DhsmpABMTO-/",
+    "at": "2027-01-02T14:35:26+0000",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "caption": "POV: When the side mission takes you through the most luxury resort in Vice City"
+   },
+   {
     "url": "https://www.instagram.com/reel/Dhr2uMIhIuS/",
     "at": "2027-01-02T07:47:23+0000",
     "likes": 0,
@@ -1892,14 +1900,6 @@
     "comments": 0,
     "views": 128,
     "caption": "Absolute chaos on the rift when both teams decide to fight at once.\n\nWould you h"
-   },
-   {
-    "url": "https://www.instagram.com/reel/Dhc8NA2x7W6/",
-    "at": "2026-12-27T12:36:02+0000",
-    "likes": 0,
-    "comments": 0,
-    "views": 109,
-    "caption": "POV: you have zero clue where you're going on the mini-map 💀\nWould you survive t"
    }
   ],
   "gta/youtube": [],
@@ -2004,9 +2004,17 @@
   ],
   "gta/facebook": [
    {
+    "url": "https://www.facebook.com/reel/1525140692908382/",
+    "at": "2027-01-02T14:36:22+0000",
+    "views": 0,
+    "likes": null,
+    "comments": null,
+    "caption": "POV: When the side mission takes you through the most luxury resort in Vice City"
+   },
+   {
     "url": "https://www.facebook.com/reel/1533315348669229/",
     "at": "2027-01-02T07:37:54+0000",
-    "views": 90,
+    "views": 91,
     "likes": null,
     "comments": null,
     "caption": "POV: You finally hit save after grinding GTA 6 all night. 🎮💾\nWhat's the very fir"
@@ -2090,17 +2098,17 @@
     "likes": null,
     "comments": null,
     "caption": "Absolute chaos on the rift when both teams decide to fight at once.\n\nWould you h"
-   },
-   {
-    "url": "https://www.facebook.com/reel/1739480984466570/",
-    "at": "2026-12-27T11:37:13+0000",
-    "views": 195,
-    "likes": null,
-    "comments": null,
-    "caption": "POV: you have zero clue where you're going on the mini-map 💀\nWould you survive t"
    }
   ],
   "horror/instagram": [
+   {
+    "url": "https://www.instagram.com/reel/DhsnHJgMgiT/",
+    "at": "2027-01-02T14:39:25+0000",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "caption": "POV: You boarded the last 2 AM metro alone and she whispered from the window. 😱\n"
+   },
    {
     "url": "https://www.instagram.com/reel/DhrwX64osYT/",
     "at": "2027-01-02T06:41:10+0000",
@@ -2188,17 +2196,17 @@
     "comments": 0,
     "views": 1,
     "caption": "POV: You decide to explore the abandoned hostel wing after midnight. 🕯️\nWould yo"
-   },
-   {
-    "url": "https://www.instagram.com/reel/DhcSqRPB9kA/",
-    "at": "2026-12-27T06:32:57+0000",
-    "likes": 0,
-    "comments": 0,
-    "views": 2,
-    "caption": "Raat ke 1:45 par galat train coach mein pair rakh diya... 😱👻\nSabki gardan jhuki "
    }
   ],
   "horror/facebook": [
+   {
+    "url": "https://www.facebook.com/reel/4602560773240822/",
+    "at": "2027-01-02T14:40:19+0000",
+    "views": 0,
+    "likes": null,
+    "comments": null,
+    "caption": "POV: You boarded the last 2 AM metro alone and she whispered from the window. 😱\n"
+   },
    {
     "url": "https://www.facebook.com/reel/2256754528296992/",
     "at": "2027-01-02T06:42:16+0000",
@@ -2286,16 +2294,8 @@
     "likes": null,
     "comments": null,
     "caption": "POV: You decide to explore the abandoned hostel wing after midnight. 🕯️\nWould yo"
-   },
-   {
-    "url": "https://www.facebook.com/reel/1789105948853346/",
-    "at": "2026-12-27T06:33:47+0000",
-    "views": 0,
-    "likes": null,
-    "comments": null,
-    "caption": "Raat ke 1:45 par galat train coach mein pair rakh diya... 😱👻\nSabki gardan jhuki "
    }
   ]
  },
- "updated": "2027-01-02T19:47:39+05:30"
+ "updated": "2027-01-02T20:12:57+05:30"
 }
